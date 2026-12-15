@@ -52,6 +52,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const num=(v,d=2)=>v==null||isNaN(v)?"—":Number(v).toLocaleString("zh-TW",{minimumFractionDigits:d,maximumFractionDigits:d});
 const sign=v=>v==null?"flat":v>0?"up":v<0?"down":"flat";
 const stanceMap={bullish:["偏多","b-bull"],bearish:["偏空","b-bear"],neutral:["中性","b-neu"]};
+const toList=v=>Array.isArray(v)?v.map(x=>String(x).trim()).filter(Boolean)
+  :typeof v==="string"?v.split(/\n+/).map(x=>x.replace(/^\s*(?:[-*•]|\d+[.、)])\s*/,"").trim()).filter(x=>x&&x!=="---"):[];
 const horizons=[["very_short","非常短期（盤前）"],["short","短期（MA5）"],["mid","中期（MA20）"],["long","長期（MA60）"]];
 
 function trendRows(m){
@@ -89,7 +91,7 @@ function render(d){
   // alerts
   if(d.alerts&&d.alerts.length){
     h+='<section class="card"><h2>突發警示</h2>';
-    for(const a of d.alerts) h+=`<div class="alert"><b>${esc(a.level||"")} ${esc(a.title||"")}</b><div>${esc(a.detail||"")}</div><div class="muted">${esc(a.time||"")}</div></div>`;
+    for(const a of d.alerts) h+=typeof a==="string"?`<div class="alert">${esc(a)}</div>`:`<div class="alert"><b>${esc(a.level||"")} ${esc(a.title||"")}</b><div>${esc(a.detail||"")}</div><div class="muted">${esc(a.time||"")}</div></div>`;
     h+="</section>";
   }
 
@@ -97,9 +99,9 @@ function render(d){
   const b=d.brief||{};
   h+='<section class="card"><h2>盤前早報</h2>';
   h+=b.conclusion?`<p class="conclusion">${esc(b.conclusion)}</p>`:'<p class="muted">結論尚未產出</p>';
-  if(b.top3&&b.top3.length){h+="<b>今天看這 3 件事</b><ul>"+b.top3.map(x=>`<li>${esc(x)}</li>`).join("")+"</ul>";}
+  const top3=toList(b.top3);if(top3.length){h+="<b>今天看這 3 件事</b><ul>"+top3.map(x=>`<li>${esc(x)}</li>`).join("")+"</ul>";}
   if(b.max_risk) h+=`<div class="risk"><b>最大風險</b><br>${esc(b.max_risk)}</div>`;
-  if(b.key_events&&b.key_events.length){h+="<p><b>今日關鍵事件</b></p><ul>"+b.key_events.map(x=>`<li>${esc(x)}</li>`).join("")+"</ul>";}
+  const kev=toList(b.key_events);if(kev.length){h+="<p><b>今日關鍵事件</b></p><ul>"+kev.map(x=>`<li>${esc(x)}</li>`).join("")+"</ul>";}
   h+="</section>";
 
   // market
@@ -141,12 +143,17 @@ function render(d){
   // accuracy
   const a=d.accuracy||{};
   h+='<section class="card"><h2>歷史命中率</h2>';
-  const accRow=(label,x)=>x?`<tr><td>${label}</td><td>${x.hit_rate==null?"—":Math.round(x.hit_rate*100)+"%"}</td><td class="muted">${esc(x.n||"")}</td></tr>`:"";
   let rows="";
-  if(a.rules) rows+=accRow("規則・短期",a.rules.short)+accRow("規則・中期",a.rules.mid)+accRow("規則・長期",a.rules.long);
-  if(a.claude) rows+=accRow("Claude・短期",a.claude.short)+accRow("Claude・中期",a.claude.mid)+accRow("Claude・長期",a.claude.long);
+  const accGroups=[["規則",a.rules],["Claude",a.llm||a.claude],["推薦",a.recommend]];
+  const hzLabel={short:"短期",mid:"中期",long:"長期"};
+  for(const [gname,g] of accGroups){ if(!g) continue;
+    for(const hz of ["short","mid","long"]){ const node=g[hz]; if(!node) continue;
+      if(node.hit_rate!==undefined){ rows+=`<tr><td>${gname}・${hzLabel[hz]}</td><td>${node.hit_rate==null?"樣本不足":Math.round(node.hit_rate*100)+"%"}</td><td class="muted">${esc(node.samples??node.n??"")}</td></tr>`; continue; }
+      for(const [metric,x] of Object.entries(node)){ if(!x||typeof x!=="object") continue;
+        rows+=`<tr><td>${gname}・${hzLabel[hz]}（${esc(metric)}）</td><td>${x.hit_rate==null?"樣本不足":Math.round(x.hit_rate*100)+"%"}</td><td class="muted">${esc(x.samples??"")}</td></tr>`; }
+    }
+  }
   h+=rows?`<table><tr><th>模型／尺度</th><th>命中率</th><th>樣本</th></tr>${rows}</table>`:'<p class="muted">命中率資料尚未產出</p>';
-  if(a.calibration_high_confidence) h+=`<p class="muted">高信心時命中率：規則 ${Math.round((a.calibration_high_confidence.rules||0)*100)}%・Claude ${Math.round((a.calibration_high_confidence.claude||0)*100)}%</p>`;
   if(a.source) h+=`<p class="muted">來源：${esc(a.source)}</p>`;
   h+="</section>";
 
@@ -159,7 +166,7 @@ function render(d){
 
   app.innerHTML=h;
   const gen=d.generated_at?new Date(d.generated_at).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}):"—";
-  const dq=(d.data_quality&&d.data_quality.length)?"<br>資料品質註記："+d.data_quality.map(esc).join("；"):"";
+  const dql=toList(d.data_quality);const dq=dql.length?"<br>資料品質註記："+dql.map(esc).join("；"):"";
   document.getElementById("foot").innerHTML=
     `資料時間：${esc(gen)}（台北時間）${dq}<br>${esc(d.disclaimer||"試行中，僅供參考，非投資建議。")}`;
 }
