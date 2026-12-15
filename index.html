@@ -164,9 +164,12 @@ function render(d){
     `資料時間：${esc(gen)}（台北時間）${dq}<br>${esc(d.disclaimer||"試行中，僅供參考，非投資建議。")}`;
 }
 
-fetch(URL_JSON+"?t="+Date.now(),{cache:"no-store"})
-  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(render)
+function loadJson(u){return fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});}
+loadJson("dashboard.json").catch(()=>loadJson(URL_JSON))
+  .then(d=>{render(d);
+    const today=new Date().toLocaleDateString("en-CA",{timeZone:"Asia/Taipei"});
+    if(d.date&&d.date!==today){const b=document.createElement("div");b.className="empty";b.innerHTML="<h2>這是 "+d.date+" 的研判</h2><p>今日研判尚未產出，以下為最近一份，請勿當作今日盤前研判。</p>";document.getElementById("app").prepend(b);}
+  })
   .catch(()=>{
     document.getElementById("app").innerHTML='<div class="empty"><h2>資料尚未產出</h2><p>今日研判還沒生成，請稍後再重新整理。</p></div>';
     document.getElementById("foot").textContent="試行中，僅供參考，非投資建議。";
