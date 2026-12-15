@@ -63,8 +63,9 @@ function trendRows(m){
     const t=m[key];
     if(!t){h+=`<tr><td>${label}</td><td colspan="3" class="muted">${key==="very_short"?"盤前尺度建置中":"—"}</td></tr>`;continue;}
     const [txt,cls]=stanceMap[t.stance]||[esc(t.stance||"—"),"b-neu"];
-    const conf=t.confidence==null?"—":Math.round(t.confidence*100)+"%";
-    h+=`<tr><td>${label}</td><td><span class="badge ${cls}">${txt}</span></td><td>${conf}</td><td>${esc(t.flip_conditions||"—")}</td></tr>`;
+    const conf=t.confidence==null?"—":Number(t.confidence).toFixed(2);
+    const cal=t.calibrated_probability==null?"":`<div class="rec-sub">→ 歷史同信心命中 ${Math.round(t.calibrated_probability*100)}%</div>`;
+    h+=`<tr><td>${label}</td><td><span class="badge ${cls}">${txt}</span></td><td>${conf}${cal}</td><td>${esc(t.flip_conditions||"—")}</td></tr>`;
     if(t.reasons) h+=`<tr><td></td><td colspan="3" class="rec-sub">理由：${esc(Array.isArray(t.reasons)?t.reasons.join("；"):t.reasons)}</td></tr>`;
     if(t.risks) h+=`<tr><td></td><td colspan="3" class="rec-sub">風險：${esc(Array.isArray(t.risks)?t.risks.join("；"):t.risks)}</td></tr>`;
   }
@@ -125,7 +126,7 @@ function render(d){
 
   // trends
   h+='<section class="card"><h2>大盤四尺度趨勢</h2>'+trendRows(d.trends&&d.trends.market);
-  h+='<p class="muted">信心為模型分數、非機率，請對照下方歷史命中率。</p></section>';
+  h+='<p class="muted">信心為模型分數、不是勝率；有校準資料時顯示歷史同信心命中率，請對照下方歷史命中率。</p></section>';
 
   // recommendations
   const r=d.recommendations||{};
