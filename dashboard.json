@@ -1,13 +1,13 @@
 {
  "schema_version": "1.0",
  "date": "2026-12-16",
- "generated_at": "2026-12-16T00:09:27+08:00",
+ "generated_at": "2026-12-16T00:20:54+08:00",
  "data_dates": null,
  "brief": {
-  "conclusion": "偏空，信心中等：大盤收 36,102（-2.50%）、跌破月線與季線，外資與投信同步賣；36,000 整數關與前一日低點是今天最該守的位置，站回 MA5 37,492 前不追價。",
-  "top3": "1. 籌碼是主要壓力：外資 5 日 -782.9 億、投信單日 -198.7 億，外資期貨淨空 93,429 口，中線分數 -65.7（信心 0.99）。\n2. 隔夜美股對台股是小幅支撐：費半 +0.77%、美光 +3.77%，但 TSM ADR -1.28%、VIX 24.99，反彈力道有限。\n3. 美光財報在今晚美股盤後（待確認），結果會直接牽動明天記憶體與 AI 族群情緒。",
-  "max_risk": "外資現貨與期貨同步偏空，中線分數 -65.7 且 MACD 柱體仍在擴大，尚無止跌訊號；夜盤資料缺失，開盤方向不確定。",
-  "key_events": "- 美光（MU）財報，預計美股 12/16 盤後，台北時間約 12/17 凌晨（時間待確認；來源：news.json 新聞）\n- 台股 11 月營收公布期已過，關注清單 22 檔中 13 檔營收創歷史新高（如世芯 +520.9%、台光電 +226.1%），但股價仍跌，基本面與籌碼背離。\n- 資料缺漏：尚無最新一場台指期夜盤資料（新聞稱夜盤收復 36K，未能驗證）。\n\n---"
+  "conclusion": null,
+  "top3": null,
+  "max_risk": null,
+  "key_events": null
  },
  "market": {
   "taiex": null,
@@ -248,14 +248,14 @@
     "1d_direction": {
      "samples": 20,
      "hits": 17,
-     "pending": 0,
+     "pending": 36,
      "hit_rate": 0.85,
      "status": "ok"
     },
     "5d_band": {
      "samples": 20,
      "hits": 15,
-     "pending": 144,
+     "pending": 180,
      "hit_rate": 0.75,
      "status": "ok"
     }
@@ -264,7 +264,7 @@
     "20d_band": {
      "samples": 20,
      "hits": 14,
-     "pending": 661,
+     "pending": 697,
      "hit_rate": 0.7,
      "status": "ok"
     }
@@ -273,7 +273,7 @@
     "60d_band": {
      "samples": 0,
      "hits": 0,
-     "pending": 936,
+     "pending": 972,
      "hit_rate": null,
      "status": "insufficient"
     }
@@ -320,14 +320,14 @@
     "1d_direction": {
      "samples": 4,
      "hits": 3,
-     "pending": 126,
+     "pending": 131,
      "hit_rate": null,
      "status": "insufficient"
     },
     "5d_band": {
      "samples": 4,
      "hits": 3,
-     "pending": 126,
+     "pending": 131,
      "hit_rate": null,
      "status": "insufficient"
     }
@@ -336,7 +336,7 @@
     "20d_band": {
      "samples": 0,
      "hits": 0,
-     "pending": 130,
+     "pending": 135,
      "hit_rate": null,
      "status": "insufficient"
     }
@@ -355,6 +355,7 @@
  "alerts": [],
  "news": null,
  "data_quality": [
+  "market.md 不存在，brief 欄位為 null",
   "predictions.json 不存在",
   "calibration: snapshot 無 prediction_history，calibration=null"
  ],
