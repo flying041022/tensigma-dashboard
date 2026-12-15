@@ -96,6 +96,21 @@ function render(d){
     h+="</section>";
   }
 
+  // intraday
+  const it=d.intraday;
+  if(it&&it.updated_at){
+    const label=it.mode==="premarket"?"盤前更新":"盤中更新";
+    const time=new Date(it.updated_at).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"});
+    h+=`<section class="card"><h2>${label}</h2><p class="muted">更新時間 ${esc(time)}（台北）・${esc(it.delay_note||"")}</p>`;
+    const vs=it.very_short||{};
+    if(vs.stance)h+=`<p class="conclusion">非常短期推估：${esc(vs.stance)}（${vs.score_pct==null?"—":(vs.score_pct>0?"+":"")+num(vs.score_pct)+"%"}，${esc(vs.basis||"")}）</p>`;
+    const row=x=>`<tr><td><b>${esc(x.symbol)}</b> ${esc(x.name||"")}</td><td>${x.price==null?"—":num(x.price)}</td><td class="${sign(x.change_pct)}">${x.change_pct==null?"—":(x.change_pct>0?"+":"")+num(x.change_pct)+"%"}</td><td>${esc(x.position||"")}</td></tr>`;
+    if(it.overnight&&it.overnight.length)h+=`<h3>隔夜美股</h3><table><tr><th>標的</th><th>價格</th><th>漲跌</th><th></th></tr>${it.overnight.map(row).join("")}</table>`;
+    if(it.proxies&&it.proxies.length)h+=`<h3>大盤代理</h3><table><tr><th>標的</th><th>價格</th><th>漲跌</th><th></th></tr>${it.proxies.map(row).join("")}</table>`;
+    if(it.recommendations&&it.recommendations.length)h+=`<h3>推薦股現價位置</h3><table><tr><th>標的</th><th>現價</th><th>漲跌</th><th>相對支撐／停損／停利</th></tr>${it.recommendations.map(row).join("")}</table>`;
+    h+="</section>";
+  }
+
   // brief
   const b=d.brief||{};
   h+='<section class="card"><h2>盤前早報</h2>';
