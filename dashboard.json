@@ -1453,7 +1453,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-16T09:30:35+08:00",
+    "updated_at": "2026-12-16T10:00:41+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -1465,14 +1465,14 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 83.3,
-        "change_pct": -1.83
+        "price": 82.35,
+        "change_pct": -2.95
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 1975.0,
-        "change_pct": -1.5
+        "price": 1965.0,
+        "change_pct": -2.0
       }
     ],
     "overnight": [],
@@ -1480,72 +1480,72 @@
       {
         "symbol": "5314",
         "name": "世紀*",
-        "price": null,
-        "change_pct": null,
+        "price": 21.15,
+        "change_pct": -2.76,
         "support": "20.15",
         "stop": "19.55",
         "take_profit": "22.25",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "8033",
         "name": "雷虎",
-        "price": 135.0,
-        "change_pct": 5.88,
+        "price": 128.0,
+        "change_pct": 0.39,
         "support": "116.5",
         "stop": "113",
         "take_profit": "130",
-        "position": "已到／超過停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "6418",
         "name": "詠昇",
-        "price": null,
-        "change_pct": null,
+        "price": 39.05,
+        "change_pct": 1.69,
         "support": "37.55",
         "stop": "36.4",
         "take_profit": "38.85",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "6874",
         "name": "倍力",
-        "price": null,
-        "change_pct": null,
+        "price": 82.3,
+        "change_pct": -0.84,
         "support": "75.1",
         "stop": "72.8",
         "take_profit": "85.6",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "2374",
         "name": "佳能",
-        "price": 51.9,
-        "change_pct": -5.12,
+        "price": 50.6,
+        "change_pct": -7.5,
         "support": "52.7",
         "stop": "51.1",
         "take_profit": "56.4",
-        "position": "跌破支撐、停損之上"
+        "position": "已跌破停損"
       },
       {
         "symbol": "3718",
         "name": "中光電投控",
-        "price": null,
-        "change_pct": null,
+        "price": 44.0,
+        "change_pct": -4.14,
         "support": "42.75",
         "stop": "41.5",
         "take_profit": "47",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "7767",
         "name": "仁大資訊",
-        "price": null,
-        "change_pct": null,
+        "price": 91.1,
+        "change_pct": 9.89,
         "support": "71.7",
         "stop": "69.6",
         "take_profit": "84.8",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "1215",
@@ -1560,8 +1560,8 @@
       {
         "symbol": "6416",
         "name": "瑞祺電通",
-        "price": 142.0,
-        "change_pct": -1.39,
+        "price": 138.5,
+        "change_pct": -3.82,
         "support": "130.5",
         "stop": "126.5",
         "take_profit": "152",
@@ -1570,12 +1570,12 @@
       {
         "symbol": "6620",
         "name": "漢達",
-        "price": null,
-        "change_pct": null,
+        "price": 86.9,
+        "change_pct": -6.26,
         "support": "85.1",
         "stop": "82.5",
         "take_profit": "96.6",
-        "position": "TenSigma 未給支撐／停損／停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "00875",
@@ -1590,8 +1590,8 @@
       {
         "symbol": "00969B",
         "name": "元大零息超長美債",
-        "price": null,
-        "change_pct": null,
+        "price": 8.56,
+        "change_pct": 0.35,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1600,8 +1600,8 @@
       {
         "symbol": "00931B",
         "name": "統一美債20年",
-        "price": null,
-        "change_pct": null,
+        "price": 13.67,
+        "change_pct": 0.37,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1610,8 +1610,8 @@
       {
         "symbol": "00696B",
         "name": "富邦美債20年",
-        "price": null,
-        "change_pct": null,
+        "price": 29.41,
+        "change_pct": 0.34,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1620,8 +1620,8 @@
       {
         "symbol": "00687B",
         "name": "國泰20年美債",
-        "price": null,
-        "change_pct": null,
+        "price": 28.04,
+        "change_pct": -0.74,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1630,8 +1630,8 @@
     ],
     "very_short": {
       "stance": "偏空",
-      "score_pct": -1.13,
-      "basis": "大盤代理60%＋推薦股40%"
+      "score_pct": -1.82,
+      "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
 }
