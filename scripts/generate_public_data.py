@@ -151,7 +151,8 @@ def gen_etfs(out):
                     nav_time = f"{roc_date(x['i'])} {x['j']}"
     except Exception as e:
         print(f"[warn] all_etf.txt: {e}（折溢價將缺值）")
-    codes = set(nav) or {c for c in sda if c.startswith("00")}
+    # 只上市：與 STOCK_DAY_ALL（集中市場）交集，排除上櫃 ETF（與空間版口徑一致）
+    codes = {c for c in nav if c in sda} or {c for c in sda if c.startswith("00")}
     etfs = []
     for code in sorted(codes):
         n = nav.get(code, {})
@@ -174,7 +175,7 @@ def gen_etfs(out):
         raise RuntimeError(f"ETF 筆數異常 {len(etfs)}")
     write_json(out, "etfs.json", {
         "generated_at": now_iso(), "data_date": data_date, "nav_time": nav_time,
-        "source": "證交所 STOCK_DAY_ALL＋ETF 預估淨值揭露（all_etf.txt）",
+        "source": "證交所 STOCK_DAY_ALL＋ETF 預估淨值揭露（all_etf.txt），僅上市 ETF",
         "note": "收盤/量/值為最近交易日；預估淨值為投信估算值。非投資建議。",
         "etfs": etfs})
     return etfs
@@ -196,7 +197,7 @@ def gen_dividends(out):
             cells = [re.sub(r"\s+", " ", c) for c in cells]
             if len(cells) >= 6 and re.match(r"^[0-9A-Z]{4,6}$", cells[0]):
                 ex, pay, amt = roc_date(cells[2]), roc_date(cells[4]), num(cells[5])
-                if ex and amt is not None:
+                if ex:  # 金額空白＝投信期前公告、實際金額待公告（空間版亦收錄）
                     rows.append({"code": cells[0], "name": cells[1], "ex_date": ex,
                                  "pay_date": pay, "amount": amt})
     if not rows:
@@ -213,14 +214,16 @@ def gen_dividends(out):
     upcoming = []
     for r in rows:
         ex = datetime.fromisoformat(r["ex_date"]).date()
-        if today - timedelta(days=3) <= ex <= today + timedelta(days=60):
+        if today <= ex <= today + timedelta(days=60):
             close = num((sda.get(r["code"]) or {}).get("ClosingPrice"))
             upcoming.append({**r,
                 "last_buy_date": prev_weekday(ex).isoformat(),
                 "frequency": freq(r["code"]),
                 "close": close,
-                "yield_percent": round(r["amount"] / close * 100, 2) if close else None,
-                "amount_status": "實際（e添富公告）"})
+                "yield_percent": round(r["amount"] / close * 100, 2)
+                    if close and r["amount"] is not None else None,
+                "amount_status": "實際（e添富公告）" if r["amount"] is not None
+                    else "預估（金額待投信公告）"})
     upcoming.sort(key=lambda x: (x["ex_date"], x["code"]))
     # 去重
     seen, dedup = set(), []
@@ -534,7 +537,7 @@ def gen_candidates(out, margin_enriched=None, margin_date=None, etfs=None):
         cands[key] = {"code": code, "name": name, "source": source, "signal": signal,
                       "strength": round(min(strength, 1.0), 2), "as_of": margin_date}
     for r in sorted([x for x in margin_enriched if x["margin_streak_up"] >= 5],
-                    key=lambda x: -x["margin_streak_up"])[:30]:
+                    key=lambda x: -x["margin_streak_up"]):
         add(r["code"], r["name"], "margin_streak_5d",
             f"融資連續增加 {r['margin_streak_up']} 日，今日增 {r['margin_change']:.0f} 張",
             0.5 + r["margin_streak_up"] * 0.05)
@@ -566,6 +569,9 @@ def gen_news(out):
     import xml.etree.ElementTree as ET
     items = []
     for url, src in [("https://feeds.feedburner.com/rsscna/finance", "中央社財經"),
+                     ("https://feeds.feedburner.com/rsscna/intworld", "中央社國際"),
+                     ("https://feeds.feedburner.com/rsscna/politics", "中央社政治"),
+                     ("https://feeds.feedburner.com/rsscna/mainland", "中央社兩岸"),
                      ("https://feeds.feedburner.com/rsscna/technology", "中央社科技")]:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -593,12 +599,25 @@ def gen_news(out):
         uniq.append(i)
     if not uniq:
         return False
-    uniq = uniq[:40]
+    from email.utils import parsedate_to_datetime
+    def pub_ts(i):
+        try:
+            return parsedate_to_datetime(i["published_at"]).timestamp()
+        except Exception:
+            return 0
+    uniq.sort(key=pub_ts, reverse=True)
+    # 突發命中保留 24 小時（與空間版一致）：合併舊 news.json alerts，避免 RSS 滾動後消失
+    cutoff = datetime.now(TAIPEI).timestamp() - 24 * 3600
+    merged = {i["title"]: i for i in uniq if i["level"]}
+    for i in (read_old(out, "news.json") or {}).get("alerts", []):
+        if i.get("title") and i["title"] not in merged and pub_ts(i) >= cutoff:
+            merged[i["title"]] = i
+    alerts = sorted(merged.values(), key=pub_ts, reverse=True)
     write_json(out, "news.json", {
-        "generated_at": now_iso(), "source": "中央社 RSS",
+        "generated_at": now_iso(), "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
         "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
-        "alerts": [i for i in uniq if i["level"]],
-        "items": uniq})
+        "alerts": alerts,
+        "items": uniq[:60]})
     return True
 
 
