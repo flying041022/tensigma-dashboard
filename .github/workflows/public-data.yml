@@ -1,0 +1,66 @@
+name: public-data
+
+# 產生公開版資料 JSON（etfs/dividends/sector/institutional/margin/candidates）
+# 排程為 UTC，換算台北時間（UTC+8）：
+#   23:40 UTC 前一日 = 台北 07:40（配息/ETF，週一至週五台北）
+#   07:20 UTC = 台北 15:20（類股）
+#   08:40 UTC = 台北 16:40（法人）
+#   13:50 UTC = 台北 21:50（融資/候選池）
+# 注意：GitHub schedule 可能延遲數十分鐘甚至更久，資料時間以 JSON 內 generated_at 為準。
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "只跑哪幾項（逗號分隔，空白=全部）"
+        required: false
+        default: ""
+  schedule:
+    - cron: "40 23 * * 0-4"   # 台北週一至週五 07:40
+    - cron: "20 7 * * 1-5"    # 台北 15:20
+    - cron: "40 8 * * 1-5"    # 台北 16:40
+    - cron: "50 13 * * 1-5"   # 台北 21:50
+
+permissions:
+  contents: write
+
+concurrency:
+  group: public-data
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 依時段決定產生項目
+        id: plan
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            echo "only=${{ inputs.only }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "only=" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              "40 23 * * 0-4") echo "only=etfs,dividends" >> "$GITHUB_OUTPUT" ;;
+              "20 7 * * 1-5")  echo "only=sector" >> "$GITHUB_OUTPUT" ;;
+              "40 8 * * 1-5")  echo "only=institutional" >> "$GITHUB_OUTPUT" ;;
+              "50 13 * * 1-5") echo "only=margin,candidates,etfs" >> "$GITHUB_OUTPUT" ;;
+              *) echo "only=" >> "$GITHUB_OUTPUT" ;;
+            esac
+          fi
+      - name: 產生 JSON
+        run: python3 scripts/generate_public_data.py --out . ${{ steps.plan.outputs.only && format('--only {0}', steps.plan.outputs.only) || '' }}
+      - name: Commit 回 repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add etfs.json dividends.json sector.json institutional.json margin.json candidates.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "無變更，不 commit"
+          else
+            git commit -m "public-data: update $(date -u +%FT%TZ)"
+            git push
+          fi
