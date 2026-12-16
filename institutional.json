@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T13:28:28+08:00",
+ "generated_at": "2026-12-16T13:40:23+08:00",
  "data_date": "2026-12-15",
  "source": "證交所三大法人買賣超日報 T86（上市）",
- "note": "單位：張。非投資建議。",
+ "note": "單位：張；連續天數為近 7 個交易日同向買賣超（負數＝連續賣超）。非投資建議。",
  "foreign_buy_top": [
   {
    "code": "00407A",
@@ -13,7 +13,10 @@
    "total_lots": 18003,
    "close": 6.48,
    "change_percent": -3.71,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "00981A",
@@ -24,7 +27,10 @@
    "total_lots": 9644,
    "close": 19.3,
    "change_percent": -3.4,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "2618",
@@ -35,7 +41,10 @@
    "total_lots": -9718,
    "close": 43.35,
    "change_percent": -3.34,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": 4,
+   "trust_streak": -4,
+   "total_streak": -2
   },
   {
    "code": "1303",
@@ -46,7 +55,10 @@
    "total_lots": 4556,
    "close": 186.5,
    "change_percent": -7.44,
-   "sector": "03"
+   "sector": "塑膠工業",
+   "foreign_streak": 1,
+   "trust_streak": -3,
+   "total_streak": 1
   },
   {
    "code": "00712",
@@ -57,7 +69,10 @@
    "total_lots": 14254,
    "close": 6.85,
    "change_percent": 0.88,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "6505",
@@ -68,7 +83,10 @@
    "total_lots": -1244,
    "close": 70.9,
    "change_percent": -3.01,
-   "sector": "23"
+   "sector": "油電燃氣",
+   "foreign_streak": 4,
+   "trust_streak": -4,
+   "total_streak": -1
   },
   {
    "code": "3189",
@@ -79,7 +97,10 @@
    "total_lots": 4380,
    "close": 389.0,
    "change_percent": -6.94,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 2,
+   "trust_streak": -2,
+   "total_streak": 2
   },
   {
    "code": "00632R",
@@ -90,7 +111,10 @@
    "total_lots": 104020,
    "close": 12.09,
    "change_percent": 2.11,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "4958",
@@ -101,7 +125,10 @@
    "total_lots": 2102,
    "close": 269.5,
    "change_percent": -5.93,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 4,
+   "trust_streak": -7,
+   "total_streak": 2
   },
   {
    "code": "3231",
@@ -112,7 +139,10 @@
    "total_lots": -1313,
    "close": 141.0,
    "change_percent": -3.75,
-   "sector": "25"
+   "sector": "電腦及週邊設備",
+   "foreign_streak": 2,
+   "trust_streak": -2,
+   "total_streak": -1
   },
   {
    "code": "2412",
@@ -123,7 +153,10 @@
    "total_lots": 8035,
    "close": 172.5,
    "change_percent": 2.07,
-   "sector": "27"
+   "sector": "通信網路",
+   "foreign_streak": 7,
+   "trust_streak": 7,
+   "total_streak": 7
   },
   {
    "code": "00990A",
@@ -134,7 +167,10 @@
    "total_lots": 29252,
    "close": 12.21,
    "change_percent": -0.57,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "8046",
@@ -145,7 +181,10 @@
    "total_lots": 1761,
    "close": 483.5,
    "change_percent": -6.3,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 7,
+   "trust_streak": -7,
+   "total_streak": 3
   },
   {
    "code": "4763",
@@ -156,7 +195,10 @@
    "total_lots": 682,
    "close": 28.5,
    "change_percent": -5.16,
-   "sector": "21"
+   "sector": "化學工業",
+   "foreign_streak": 4,
+   "trust_streak": -5,
+   "total_streak": 2
   },
   {
    "code": "2891",
@@ -167,7 +209,10 @@
    "total_lots": -5330,
    "close": 55.3,
    "change_percent": -3.32,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": -5
   },
   {
    "code": "6278",
@@ -178,7 +223,10 @@
    "total_lots": 1007,
    "close": 157.5,
    "change_percent": -3.37,
-   "sector": "26"
+   "sector": "光電業",
+   "foreign_streak": 2,
+   "trust_streak": -4,
+   "total_streak": 2
   },
   {
    "code": "00403A",
@@ -189,7 +237,10 @@
    "total_lots": -4730,
    "close": 7.24,
    "change_percent": -2.69,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00988A",
@@ -200,7 +251,10 @@
    "total_lots": 5512,
    "close": 12.14,
    "change_percent": -0.82,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "2368",
@@ -211,7 +265,10 @@
    "total_lots": -606,
    "close": 623.0,
    "change_percent": -2.66,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 7,
+   "trust_streak": -7,
+   "total_streak": -1
   },
   {
    "code": "1301",
@@ -222,7 +279,10 @@
    "total_lots": -5221,
    "close": 54.1,
    "change_percent": -3.57,
-   "sector": "03"
+   "sector": "塑膠工業",
+   "foreign_streak": 6,
+   "trust_streak": -1,
+   "total_streak": -1
   }
  ],
  "foreign_sell_top": [
@@ -235,7 +295,10 @@
    "total_lots": -452711,
    "close": 5.92,
    "change_percent": -2.79,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00631L",
@@ -246,7 +309,10 @@
    "total_lots": -157496,
    "close": 21.15,
    "change_percent": -4.86,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "0050",
@@ -257,7 +323,10 @@
    "total_lots": -102057,
    "close": 85.0,
    "change_percent": -2.35,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": -1,
+   "total_streak": -7
   },
   {
    "code": "00919",
@@ -268,7 +337,10 @@
    "total_lots": -256512,
    "close": 25.96,
    "change_percent": -2.04,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -3,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "2887",
@@ -279,7 +351,10 @@
    "total_lots": 6162,
    "close": 29.25,
    "change_percent": -2.99,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 7,
+   "total_streak": 1
   },
   {
    "code": "1802",
@@ -290,7 +365,10 @@
    "total_lots": -18970,
    "close": 54.1,
    "change_percent": -6.4,
-   "sector": "08"
+   "sector": "玻璃陶瓷",
+   "foreign_streak": -3,
+   "trust_streak": -3,
+   "total_streak": -3
   },
   {
    "code": "2883",
@@ -301,7 +379,10 @@
    "total_lots": 2465,
    "close": 26.95,
    "change_percent": -3.41,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -5,
+   "trust_streak": 7,
+   "total_streak": 3
   },
   {
    "code": "2330",
@@ -312,7 +393,10 @@
    "total_lots": -8858,
    "close": 2000.0,
    "change_percent": -2.44,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": -1,
+   "trust_streak": -2,
+   "total_streak": -1
   },
   {
    "code": "2890",
@@ -323,7 +407,10 @@
    "total_lots": -833,
    "close": 35.65,
    "change_percent": -3.12,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -7,
+   "trust_streak": 3,
+   "total_streak": -1
   },
   {
    "code": "2610",
@@ -334,7 +421,10 @@
    "total_lots": -7482,
    "close": 21.5,
    "change_percent": -3.15,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": -1,
+   "trust_streak": 2,
+   "total_streak": -1
   },
   {
    "code": "2324",
@@ -345,7 +435,10 @@
    "total_lots": -6989,
    "close": 23.35,
    "change_percent": -2.71,
-   "sector": "25"
+   "sector": "電腦及週邊設備",
+   "foreign_streak": -5,
+   "trust_streak": 1,
+   "total_streak": -5
   },
   {
    "code": "00405A",
@@ -356,7 +449,10 @@
    "total_lots": -4882,
    "close": 5.86,
    "change_percent": -3.3,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "2002",
@@ -367,7 +463,10 @@
    "total_lots": -6449,
    "close": 16.95,
    "change_percent": -0.88,
-   "sector": "10"
+   "sector": "鋼鐵工業",
+   "foreign_streak": -3,
+   "trust_streak": -1,
+   "total_streak": -3
   },
   {
    "code": "00881",
@@ -378,7 +477,10 @@
    "total_lots": -6964,
    "close": 36.82,
    "change_percent": -2.8,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "2884",
@@ -389,7 +491,10 @@
    "total_lots": -2493,
    "close": 37.6,
    "change_percent": -1.7,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 6,
+   "total_streak": -3
   },
   {
    "code": "2882",
@@ -400,7 +505,10 @@
    "total_lots": -4268,
    "close": 90.6,
    "change_percent": -3.1,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 3,
+   "total_streak": -1
   },
   {
    "code": "2801",
@@ -411,7 +519,10 @@
    "total_lots": -5757,
    "close": 23.85,
    "change_percent": -3.83,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": -1,
+   "total_streak": -3
   },
   {
    "code": "2313",
@@ -422,7 +533,10 @@
    "total_lots": -3059,
    "close": 167.0,
    "change_percent": -8.99,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": -6,
+   "trust_streak": 4,
+   "total_streak": -6
   },
   {
    "code": "00685L",
@@ -433,7 +547,10 @@
    "total_lots": -209365,
    "close": 6.83,
    "change_percent": -4.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   },
   {
    "code": "1402",
@@ -444,7 +561,10 @@
    "total_lots": -2412,
    "close": 25.05,
    "change_percent": -0.79,
-   "sector": "04"
+   "sector": "紡織纖維",
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   }
  ],
  "trust_buy_top": [
@@ -457,7 +577,10 @@
    "total_lots": 6162,
    "close": 29.25,
    "change_percent": -2.99,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 7,
+   "total_streak": 1
   },
   {
    "code": "2883",
@@ -468,7 +591,10 @@
    "total_lots": 2465,
    "close": 26.95,
    "change_percent": -3.41,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -5,
+   "trust_streak": 7,
+   "total_streak": 3
   },
   {
    "code": "2890",
@@ -479,7 +605,10 @@
    "total_lots": -833,
    "close": 35.65,
    "change_percent": -3.12,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -7,
+   "trust_streak": 3,
+   "total_streak": -1
   },
   {
    "code": "2603",
@@ -490,7 +619,10 @@
    "total_lots": -667,
    "close": 247.0,
    "change_percent": -1.79,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": -4,
+   "trust_streak": 7,
+   "total_streak": -4
   },
   {
    "code": "2347",
@@ -501,7 +633,10 @@
    "total_lots": 246,
    "close": 72.0,
    "change_percent": 1.12,
-   "sector": "29"
+   "sector": "電子通路",
+   "foreign_streak": -3,
+   "trust_streak": 1,
+   "total_streak": 2
   },
   {
    "code": "6285",
@@ -512,7 +647,10 @@
    "total_lots": 3200,
    "close": 211.5,
    "change_percent": 3.42,
-   "sector": "27"
+   "sector": "通信網路",
+   "foreign_streak": -3,
+   "trust_streak": 7,
+   "total_streak": 2
   },
   {
    "code": "4938",
@@ -523,7 +661,10 @@
    "total_lots": -212,
    "close": 78.8,
    "change_percent": -1.5,
-   "sector": "25"
+   "sector": "電腦及週邊設備",
+   "foreign_streak": -5,
+   "trust_streak": 4,
+   "total_streak": -1
   },
   {
    "code": "0056",
@@ -534,7 +675,10 @@
    "total_lots": -40198,
    "close": 43.3,
    "change_percent": -2.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 2,
+   "total_streak": -7
   },
   {
    "code": "00685L",
@@ -545,7 +689,10 @@
    "total_lots": -209365,
    "close": 6.83,
    "change_percent": -4.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   },
   {
    "code": "1402",
@@ -556,7 +703,10 @@
    "total_lots": -2412,
    "close": 25.05,
    "change_percent": -0.79,
-   "sector": "04"
+   "sector": "紡織纖維",
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   },
   {
    "code": "2542",
@@ -567,7 +717,10 @@
    "total_lots": 1047,
    "close": 38.85,
    "change_percent": -1.4,
-   "sector": "14"
+   "sector": "建材營造",
+   "foreign_streak": -1,
+   "trust_streak": 3,
+   "total_streak": 7
   },
   {
    "code": "2610",
@@ -578,7 +731,10 @@
    "total_lots": -7482,
    "close": 21.5,
    "change_percent": -3.15,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": -1,
+   "trust_streak": 2,
+   "total_streak": -1
   },
   {
    "code": "2313",
@@ -589,7 +745,10 @@
    "total_lots": -3059,
    "close": 167.0,
    "change_percent": -8.99,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": -6,
+   "trust_streak": 4,
+   "total_streak": -6
   },
   {
    "code": "5871",
@@ -600,7 +759,10 @@
    "total_lots": 596,
    "close": 93.9,
    "change_percent": 0.32,
-   "sector": "20"
+   "sector": "其他",
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": 2
   },
   {
    "code": "2606",
@@ -611,7 +773,10 @@
    "total_lots": -1046,
    "close": 64.2,
    "change_percent": -3.89,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": -3,
+   "trust_streak": 5,
+   "total_streak": -3
   },
   {
    "code": "2412",
@@ -622,7 +787,10 @@
    "total_lots": 8035,
    "close": 172.5,
    "change_percent": 2.07,
-   "sector": "27"
+   "sector": "通信網路",
+   "foreign_streak": 7,
+   "trust_streak": 7,
+   "total_streak": 7
   },
   {
    "code": "009804",
@@ -633,7 +801,10 @@
    "total_lots": 200,
    "close": 17.4,
    "change_percent": -2.68,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": 2
   },
   {
    "code": "3045",
@@ -644,7 +815,10 @@
    "total_lots": 1485,
    "close": 131.0,
    "change_percent": 0.77,
-   "sector": "27"
+   "sector": "通信網路",
+   "foreign_streak": 1,
+   "trust_streak": 2,
+   "total_streak": 2
   },
   {
    "code": "2467",
@@ -655,7 +829,10 @@
    "total_lots": 45,
    "close": 249.0,
    "change_percent": 2.47,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": -1,
+   "trust_streak": 2,
+   "total_streak": 2
   },
   {
    "code": "2451",
@@ -666,7 +843,10 @@
    "total_lots": 19,
    "close": 219.0,
    "change_percent": 0.23,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": -3,
+   "trust_streak": 5,
+   "total_streak": 2
   }
  ],
  "trust_sell_top": [
@@ -679,7 +859,10 @@
    "total_lots": -9718,
    "close": 43.35,
    "change_percent": -3.34,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": 4,
+   "trust_streak": -4,
+   "total_streak": -2
   },
   {
    "code": "2891",
@@ -690,7 +873,10 @@
    "total_lots": -5330,
    "close": 55.3,
    "change_percent": -3.32,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": -5
   },
   {
    "code": "6505",
@@ -701,7 +887,10 @@
    "total_lots": -1244,
    "close": 70.9,
    "change_percent": -3.01,
-   "sector": "23"
+   "sector": "油電燃氣",
+   "foreign_streak": 4,
+   "trust_streak": -4,
+   "total_streak": -1
   },
   {
    "code": "1301",
@@ -712,7 +901,10 @@
    "total_lots": -5221,
    "close": 54.1,
    "change_percent": -3.57,
-   "sector": "03"
+   "sector": "塑膠工業",
+   "foreign_streak": 6,
+   "trust_streak": -1,
+   "total_streak": -1
   },
   {
    "code": "1303",
@@ -723,7 +915,10 @@
    "total_lots": 4556,
    "close": 186.5,
    "change_percent": -7.44,
-   "sector": "03"
+   "sector": "塑膠工業",
+   "foreign_streak": 1,
+   "trust_streak": -3,
+   "total_streak": 1
   },
   {
    "code": "3231",
@@ -734,7 +929,10 @@
    "total_lots": -1313,
    "close": 141.0,
    "change_percent": -3.75,
-   "sector": "25"
+   "sector": "電腦及週邊設備",
+   "foreign_streak": 2,
+   "trust_streak": -2,
+   "total_streak": -1
   },
   {
    "code": "1101",
@@ -745,7 +943,10 @@
    "total_lots": -5137,
    "close": 23.0,
    "change_percent": -2.13,
-   "sector": "01"
+   "sector": "水泥工業",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": -3
   },
   {
    "code": "4958",
@@ -756,7 +957,10 @@
    "total_lots": 2102,
    "close": 269.5,
    "change_percent": -5.93,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 4,
+   "trust_streak": -7,
+   "total_streak": 2
   },
   {
    "code": "3189",
@@ -767,7 +971,10 @@
    "total_lots": 4380,
    "close": 389.0,
    "change_percent": -6.94,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 2,
+   "trust_streak": -2,
+   "total_streak": 2
   },
   {
    "code": "2303",
@@ -778,7 +985,10 @@
    "total_lots": -8870,
    "close": 79.7,
    "change_percent": -3.39,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": -1,
+   "trust_streak": -1,
+   "total_streak": -1
   },
   {
    "code": "2368",
@@ -789,7 +999,10 @@
    "total_lots": -606,
    "close": 623.0,
    "change_percent": -2.66,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 7,
+   "trust_streak": -7,
+   "total_streak": -1
   },
   {
    "code": "4763",
@@ -800,7 +1013,10 @@
    "total_lots": 682,
    "close": 28.5,
    "change_percent": -5.16,
-   "sector": "21"
+   "sector": "化學工業",
+   "foreign_streak": 4,
+   "trust_streak": -5,
+   "total_streak": 2
   },
   {
    "code": "2880",
@@ -811,7 +1027,10 @@
    "total_lots": 438,
    "close": 40.35,
    "change_percent": -3.35,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": 3
   },
   {
    "code": "6278",
@@ -822,7 +1041,10 @@
    "total_lots": 1007,
    "close": 157.5,
    "change_percent": -3.37,
-   "sector": "26"
+   "sector": "光電業",
+   "foreign_streak": 2,
+   "trust_streak": -4,
+   "total_streak": 2
   },
   {
    "code": "2379",
@@ -833,7 +1055,10 @@
    "total_lots": -70,
    "close": 629.0,
    "change_percent": -4.26,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 3,
+   "trust_streak": -3,
+   "total_streak": -1
   },
   {
    "code": "8046",
@@ -844,7 +1069,10 @@
    "total_lots": 1761,
    "close": 483.5,
    "change_percent": -6.3,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 7,
+   "trust_streak": -7,
+   "total_streak": 3
   },
   {
    "code": "2609",
@@ -855,7 +1083,10 @@
    "total_lots": 625,
    "close": 56.5,
    "change_percent": -0.88,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": 2,
+   "trust_streak": -1,
+   "total_streak": 2
   },
   {
    "code": "4915",
@@ -866,7 +1097,10 @@
    "total_lots": -659,
    "close": 40.5,
    "change_percent": -1.82,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 4,
+   "trust_streak": -7,
+   "total_streak": -5
   },
   {
    "code": "2308",
@@ -877,7 +1111,10 @@
    "total_lots": -496,
    "close": 919.0,
    "change_percent": -2.23,
-   "sector": "28"
+   "sector": "電子零組件",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": -6
   },
   {
    "code": "2886",
@@ -888,7 +1125,10 @@
    "total_lots": -333,
    "close": 47.0,
    "change_percent": -0.21,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -4,
+   "trust_streak": -1,
+   "total_streak": -2
   }
  ],
  "dealer_buy_top": [
@@ -901,7 +1141,10 @@
    "total_lots": 104020,
    "close": 12.09,
    "change_percent": 2.11,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00990A",
@@ -912,7 +1155,10 @@
    "total_lots": 29252,
    "close": 12.21,
    "change_percent": -0.57,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "00664R",
@@ -923,7 +1169,10 @@
    "total_lots": 22739,
    "close": 1.94,
    "change_percent": 2.11,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00676R",
@@ -934,7 +1183,10 @@
    "total_lots": 10099,
    "close": 6.66,
    "change_percent": 2.3,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00673R",
@@ -945,7 +1197,10 @@
    "total_lots": 8468,
    "close": 11.91,
    "change_percent": 0.08,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "088433",
@@ -956,7 +1211,10 @@
    "total_lots": 8038,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "2887",
@@ -967,7 +1225,10 @@
    "total_lots": 6162,
    "close": 29.25,
    "change_percent": -2.99,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 7,
+   "total_streak": 1
   },
   {
    "code": "00680L",
@@ -978,7 +1239,10 @@
    "total_lots": 8153,
    "close": 6.48,
    "change_percent": 0.78,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "00953B",
@@ -989,7 +1253,10 @@
    "total_lots": 1461,
    "close": 9.55,
    "change_percent": 0.0,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -6,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00669R",
@@ -1000,7 +1267,10 @@
    "total_lots": 5005,
    "close": 5.74,
    "change_percent": 0.53,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "00712",
@@ -1011,7 +1281,10 @@
    "total_lots": 14254,
    "close": 6.85,
    "change_percent": 0.88,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "2891",
@@ -1022,7 +1295,10 @@
    "total_lots": -5330,
    "close": 55.3,
    "change_percent": -3.32,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": -5
   },
   {
    "code": "077799",
@@ -1033,7 +1309,10 @@
    "total_lots": 4477,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "2344",
@@ -1044,7 +1323,10 @@
    "total_lots": 4578,
    "close": 93.5,
    "change_percent": -3.01,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": 1
   },
   {
    "code": "00882",
@@ -1055,7 +1337,10 @@
    "total_lots": 7321,
    "close": 15.32,
    "change_percent": 2.75,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "068242",
@@ -1066,7 +1351,10 @@
    "total_lots": 4183,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "04045T",
@@ -1077,7 +1365,10 @@
    "total_lots": 3988,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "00686R",
@@ -1088,7 +1379,10 @@
    "total_lots": 3856,
    "close": 1.2,
    "change_percent": 1.69,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "2883",
@@ -1099,7 +1393,10 @@
    "total_lots": 2465,
    "close": 26.95,
    "change_percent": -3.41,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -5,
+   "trust_streak": 7,
+   "total_streak": 3
   },
   {
    "code": "03737B",
@@ -1110,7 +1407,10 @@
    "total_lots": 3533,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   }
  ],
  "dealer_sell_top": [
@@ -1123,7 +1423,10 @@
    "total_lots": -452711,
    "close": 5.92,
    "change_percent": -2.79,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00919",
@@ -1134,7 +1437,10 @@
    "total_lots": -256512,
    "close": 25.96,
    "change_percent": -2.04,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -3,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00685L",
@@ -1145,7 +1451,10 @@
    "total_lots": -209365,
    "close": 6.83,
    "change_percent": -4.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   },
   {
    "code": "00631L",
@@ -1156,7 +1465,10 @@
    "total_lots": -157496,
    "close": 21.15,
    "change_percent": -4.86,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "009816",
@@ -1167,7 +1479,10 @@
    "total_lots": -91178,
    "close": 12.51,
    "change_percent": -2.57,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00878",
@@ -1178,7 +1493,10 @@
    "total_lots": -70761,
    "close": 26.79,
    "change_percent": -2.48,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "0050",
@@ -1189,7 +1507,10 @@
    "total_lots": -102057,
    "close": 85.0,
    "change_percent": -2.35,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": -1,
+   "total_streak": -7
   },
   {
    "code": "00918",
@@ -1200,7 +1521,10 @@
    "total_lots": -46199,
    "close": 27.88,
    "change_percent": -2.42,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "0056",
@@ -1211,7 +1535,10 @@
    "total_lots": -40198,
    "close": 43.3,
    "change_percent": -2.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 2,
+   "total_streak": -7
   },
   {
    "code": "00929",
@@ -1222,7 +1549,10 @@
    "total_lots": -25753,
    "close": 21.68,
    "change_percent": -1.9,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "009828",
@@ -1233,7 +1563,10 @@
    "total_lots": -23052,
    "close": 6.08,
    "change_percent": -3.18,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "040144",
@@ -1244,7 +1577,10 @@
    "total_lots": -8655,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00403A",
@@ -1255,7 +1591,10 @@
    "total_lots": -4730,
    "close": 7.24,
    "change_percent": -2.69,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00992A",
@@ -1266,7 +1605,10 @@
    "total_lots": -6268,
    "close": 11.11,
    "change_percent": -3.31,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00404A",
@@ -1277,7 +1619,10 @@
    "total_lots": -7321,
    "close": 7.24,
    "change_percent": -2.82,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00671R",
@@ -1288,7 +1633,10 @@
    "total_lots": -6182,
    "close": 2.69,
    "change_percent": 0.0,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": -3
   },
   {
    "code": "00985B",
@@ -1299,7 +1647,10 @@
    "total_lots": -6817,
    "close": 10.43,
    "change_percent": 0.1,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -2,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00981A",
@@ -1310,7 +1661,10 @@
    "total_lots": 9644,
    "close": 19.3,
    "change_percent": -3.4,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "077378",
@@ -1321,7 +1675,10 @@
    "total_lots": -4909,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "0053",
@@ -1332,7 +1689,10 @@
    "total_lots": -4317,
    "close": 23.04,
    "change_percent": -2.37,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -6
   }
  ],
  "total_buy_top": [
@@ -1345,7 +1705,10 @@
    "total_lots": 104020,
    "close": 12.09,
    "change_percent": 2.11,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00990A",
@@ -1356,7 +1719,10 @@
    "total_lots": 29252,
    "close": 12.21,
    "change_percent": -0.57,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "00664R",
@@ -1367,7 +1733,10 @@
    "total_lots": 22739,
    "close": 1.94,
    "change_percent": 2.11,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00407A",
@@ -1378,7 +1747,10 @@
    "total_lots": 18003,
    "close": 6.48,
    "change_percent": -3.71,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "00712",
@@ -1389,7 +1761,10 @@
    "total_lots": 14254,
    "close": 6.85,
    "change_percent": 0.88,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "00676R",
@@ -1400,7 +1775,10 @@
    "total_lots": 10099,
    "close": 6.66,
    "change_percent": 2.3,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "00981A",
@@ -1411,7 +1789,10 @@
    "total_lots": 9644,
    "close": 19.3,
    "change_percent": -3.4,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 2
   },
   {
    "code": "00673R",
@@ -1422,7 +1803,10 @@
    "total_lots": 8468,
    "close": 11.91,
    "change_percent": 0.08,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "00680L",
@@ -1433,7 +1817,10 @@
    "total_lots": 8153,
    "close": 6.48,
    "change_percent": 0.78,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "088433",
@@ -1444,7 +1831,10 @@
    "total_lots": 8038,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "2412",
@@ -1455,7 +1845,10 @@
    "total_lots": 8035,
    "close": 172.5,
    "change_percent": 2.07,
-   "sector": "27"
+   "sector": "通信網路",
+   "foreign_streak": 7,
+   "trust_streak": 7,
+   "total_streak": 7
   },
   {
    "code": "00882",
@@ -1466,7 +1859,10 @@
    "total_lots": 7321,
    "close": 15.32,
    "change_percent": 2.75,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 4,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "2887",
@@ -1477,7 +1873,10 @@
    "total_lots": 6162,
    "close": 29.25,
    "change_percent": -2.99,
-   "sector": "17"
+   "sector": "金融保險",
+   "foreign_streak": -3,
+   "trust_streak": 7,
+   "total_streak": 1
   },
   {
    "code": "00988A",
@@ -1488,7 +1887,10 @@
    "total_lots": 5512,
    "close": 12.14,
    "change_percent": -0.82,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": 7
   },
   {
    "code": "00669R",
@@ -1499,7 +1901,10 @@
    "total_lots": 5005,
    "close": 5.74,
    "change_percent": 0.53,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 4
   },
   {
    "code": "2344",
@@ -1510,7 +1915,10 @@
    "total_lots": 4578,
    "close": 93.5,
    "change_percent": -3.01,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 1,
+   "trust_streak": -1,
+   "total_streak": 1
   },
   {
    "code": "1303",
@@ -1521,7 +1929,10 @@
    "total_lots": 4556,
    "close": 186.5,
    "change_percent": -7.44,
-   "sector": "03"
+   "sector": "塑膠工業",
+   "foreign_streak": 1,
+   "trust_streak": -3,
+   "total_streak": 1
   },
   {
    "code": "077799",
@@ -1532,7 +1943,10 @@
    "total_lots": 4477,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 1
   },
   {
    "code": "3189",
@@ -1543,7 +1957,10 @@
    "total_lots": 4380,
    "close": 389.0,
    "change_percent": -6.94,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": 2,
+   "trust_streak": -2,
+   "total_streak": 2
   },
   {
    "code": "068242",
@@ -1554,7 +1971,10 @@
    "total_lots": 4183,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": 2
   }
  ],
  "total_sell_top": [
@@ -1567,7 +1987,10 @@
    "total_lots": -452711,
    "close": 5.92,
    "change_percent": -2.79,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00919",
@@ -1578,7 +2001,10 @@
    "total_lots": -256512,
    "close": 25.96,
    "change_percent": -2.04,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -3,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00685L",
@@ -1589,7 +2015,10 @@
    "total_lots": -209365,
    "close": 6.83,
    "change_percent": -4.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 1,
+   "total_streak": -1
   },
   {
    "code": "00631L",
@@ -1600,7 +2029,10 @@
    "total_lots": -157496,
    "close": 21.15,
    "change_percent": -4.86,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "0050",
@@ -1611,7 +2043,10 @@
    "total_lots": -102057,
    "close": 85.0,
    "change_percent": -2.35,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": -1,
+   "total_streak": -7
   },
   {
    "code": "009816",
@@ -1622,7 +2057,10 @@
    "total_lots": -91178,
    "close": 12.51,
    "change_percent": -2.57,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "00878",
@@ -1633,7 +2071,10 @@
    "total_lots": -70761,
    "close": 26.79,
    "change_percent": -2.48,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "00918",
@@ -1644,7 +2085,10 @@
    "total_lots": -46199,
    "close": 27.88,
    "change_percent": -2.42,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "0056",
@@ -1655,7 +2099,10 @@
    "total_lots": -40198,
    "close": 43.3,
    "change_percent": -2.74,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 1,
+   "trust_streak": 2,
+   "total_streak": -7
   },
   {
    "code": "00929",
@@ -1666,7 +2113,10 @@
    "total_lots": -25753,
    "close": 21.68,
    "change_percent": -1.9,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "009828",
@@ -1677,7 +2127,10 @@
    "total_lots": -23052,
    "close": 6.08,
    "change_percent": -3.18,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 2,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "1802",
@@ -1688,7 +2141,10 @@
    "total_lots": -18970,
    "close": 54.1,
    "change_percent": -6.4,
-   "sector": "08"
+   "sector": "玻璃陶瓷",
+   "foreign_streak": -3,
+   "trust_streak": -3,
+   "total_streak": -3
   },
   {
    "code": "2618",
@@ -1699,7 +2155,10 @@
    "total_lots": -9718,
    "close": 43.35,
    "change_percent": -3.34,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": 4,
+   "trust_streak": -4,
+   "total_streak": -2
   },
   {
    "code": "2303",
@@ -1710,7 +2169,10 @@
    "total_lots": -8870,
    "close": 79.7,
    "change_percent": -3.39,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": -1,
+   "trust_streak": -1,
+   "total_streak": -1
   },
   {
    "code": "2330",
@@ -1721,7 +2183,10 @@
    "total_lots": -8858,
    "close": 2000.0,
    "change_percent": -2.44,
-   "sector": "24"
+   "sector": "半導體",
+   "foreign_streak": -1,
+   "trust_streak": -2,
+   "total_streak": -1
   },
   {
    "code": "040144",
@@ -1732,7 +2197,10 @@
    "total_lots": -8655,
    "close": null,
    "change_percent": null,
-   "sector": null
+   "sector": null,
+   "foreign_streak": 0,
+   "trust_streak": 0,
+   "total_streak": -1
   },
   {
    "code": "2610",
@@ -1743,7 +2211,10 @@
    "total_lots": -7482,
    "close": 21.5,
    "change_percent": -3.15,
-   "sector": "15"
+   "sector": "航運業",
+   "foreign_streak": -1,
+   "trust_streak": 2,
+   "total_streak": -1
   },
   {
    "code": "00404A",
@@ -1754,7 +2225,10 @@
    "total_lots": -7321,
    "close": 7.24,
    "change_percent": -2.82,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -7
   },
   {
    "code": "2324",
@@ -1765,7 +2239,10 @@
    "total_lots": -6989,
    "close": 23.35,
    "change_percent": -2.71,
-   "sector": "25"
+   "sector": "電腦及週邊設備",
+   "foreign_streak": -5,
+   "trust_streak": 1,
+   "total_streak": -5
   },
   {
    "code": "00881",
@@ -1776,140 +2253,143 @@
    "total_lots": -6964,
    "close": 36.82,
    "change_percent": -2.8,
-   "sector": null
+   "sector": null,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "total_streak": -1
   }
  ],
  "sector_net_lots": [
   {
-   "sector": "27",
+   "sector": "通信網路",
    "total_lots": 12975
   },
   {
-   "sector": "28",
+   "sector": "電子零組件",
    "total_lots": 4723
   },
   {
-   "sector": "26",
+   "sector": "光電業",
    "total_lots": 2229
   },
   {
-   "sector": "21",
+   "sector": "化學工業",
    "total_lots": 2098
   },
   {
-   "sector": "02",
+   "sector": "食品工業",
    "total_lots": 350
   },
   {
-   "sector": "14",
+   "sector": "建材營造",
    "total_lots": -151
   },
   {
-   "sector": "36",
+   "sector": "數位雲端",
    "total_lots": -151
   },
   {
-   "sector": "20",
+   "sector": "其他",
    "total_lots": -240
   },
   {
-   "sector": "38",
+   "sector": "居家生活",
    "total_lots": -327
   },
   {
-   "sector": "16",
+   "sector": "觀光餐旅",
    "total_lots": -337
   },
   {
-   "sector": "35",
+   "sector": "綠能環保",
    "total_lots": -467
   },
   {
-   "sector": "09",
+   "sector": "造紙工業",
    "total_lots": -793
   },
   {
-   "sector": "29",
+   "sector": "電子通路",
    "total_lots": -939
   },
   {
-   "sector": "12",
+   "sector": "汽車工業",
    "total_lots": -1041
   },
   {
-   "sector": "23",
+   "sector": "油電燃氣",
    "total_lots": -1092
   },
   {
-   "sector": "18",
+   "sector": "貿易百貨",
    "total_lots": -1405
   },
   {
-   "sector": "91",
+   "sector": "存託憑證",
    "total_lots": -1424
   },
   {
-   "sector": "22",
+   "sector": "生技醫療",
    "total_lots": -1487
   },
   {
-   "sector": "31",
+   "sector": "其他電子",
    "total_lots": -1580
   },
   {
-   "sector": "11",
+   "sector": "橡膠工業",
    "total_lots": -2307
   },
   {
-   "sector": "05",
+   "sector": "電機機械",
    "total_lots": -2410
   },
   {
-   "sector": "30",
+   "sector": "資訊服務",
    "total_lots": -3218
   },
   {
-   "sector": "37",
+   "sector": "運動休閒",
    "total_lots": -3922
   },
   {
-   "sector": "06",
+   "sector": "電器電纜",
    "total_lots": -4671
   },
   {
-   "sector": "04",
+   "sector": "紡織纖維",
    "total_lots": -4710
   },
   {
-   "sector": "03",
+   "sector": "塑膠工業",
    "total_lots": -5749
   },
   {
-   "sector": "01",
+   "sector": "水泥工業",
    "total_lots": -6308
   },
   {
-   "sector": "25",
+   "sector": "電腦及週邊設備",
    "total_lots": -8281
   },
   {
-   "sector": "10",
+   "sector": "鋼鐵工業",
    "total_lots": -9123
   },
   {
-   "sector": "24",
+   "sector": "半導體",
    "total_lots": -18686
   },
   {
-   "sector": "08",
+   "sector": "玻璃陶瓷",
    "total_lots": -19129
   },
   {
-   "sector": "15",
+   "sector": "航運業",
    "total_lots": -28129
   },
   {
-   "sector": "17",
+   "sector": "金融保險",
    "total_lots": -28560
   }
  ]
