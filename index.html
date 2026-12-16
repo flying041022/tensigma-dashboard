@@ -339,6 +339,7 @@ function viewDividend(){
 function divCalc(){
   const d=store.dividends;if(!d||!divState.code)return '<p class="muted">先選一檔 ETF。</p>';
   const r=(d.dividends||[]).find(x=>x.code===divState.code);if(!r)return "";
+  if(r.amount==null)return '<p class="muted">此檔配息金額待投信公告（預估階段），公告後才能試算。</p>';
   const price=Number(divState.price)||r.close;
   if(!price)return '<p class="muted">缺買進價，請自行輸入。</p>';
   const units=Number(divState.amount)>0?Math.floor(Number(divState.amount)/price):(Number(divState.lots)||0)*1000;

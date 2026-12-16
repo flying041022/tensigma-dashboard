@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T13:28:12+08:00",
+ "generated_at": "2026-12-16T15:34:24+08:00",
  "data_date": "2026-12-15",
- "nav_time": "2026-12-16 13:27:16",
- "source": "證交所 STOCK_DAY_ALL＋ETF 預估淨值揭露（all_etf.txt）",
+ "nav_time": "2026-12-16 15:33:46",
+ "source": "證交所 STOCK_DAY_ALL＋ETF 預估淨值揭露（all_etf.txt），僅上市 ETF",
  "note": "收盤/量/值為最近交易日；預估淨值為投信估算值。非投資建議。",
  "etfs": [
   {
@@ -11,8 +11,8 @@
    "close": 10.07,
    "change": -0.36,
    "change_percent": -3.45,
-   "nav": 10.53,
-   "premium_percent": 0.38,
+   "nav": 10.52,
+   "premium_percent": 0.29,
    "volume_lots": 18698.1,
    "value_yi": 1.9,
    "tags": [
@@ -26,8 +26,8 @@
    "close": 10.27,
    "change": -0.26,
    "change_percent": -2.47,
-   "nav": 10.53,
-   "premium_percent": 0.26,
+   "nav": 10.51,
+   "premium_percent": 0.71,
    "volume_lots": 6665.2,
    "value_yi": 0.69,
    "tags": [
@@ -40,7 +40,7 @@
    "close": 8.37,
    "change": -0.05,
    "change_percent": -0.59,
-   "nav": 8.24,
+   "nav": 8.23,
    "premium_percent": 1.82,
    "volume_lots": 622.3,
    "value_yi": 0.05,
@@ -55,7 +55,7 @@
    "close": 7.24,
    "change": -0.2,
    "change_percent": -2.69,
-   "nav": 7.51,
+   "nav": 7.5,
    "premium_percent": 0.13,
    "volume_lots": 86028.7,
    "value_yi": 6.26,
@@ -69,8 +69,8 @@
    "close": 7.24,
    "change": -0.21,
    "change_percent": -2.82,
-   "nav": 7.1236,
-   "premium_percent": -0.19,
+   "nav": 7.1172,
+   "premium_percent": -0.38,
    "volume_lots": 15575.4,
    "value_yi": 1.13,
    "tags": [
@@ -97,8 +97,8 @@
    "close": 5.92,
    "change": -0.17,
    "change_percent": -2.79,
-   "nav": 6.15,
-   "premium_percent": 0.16,
+   "nav": 6.14,
+   "premium_percent": 0.33,
    "volume_lots": 885798.0,
    "value_yi": 52.83,
    "tags": [
@@ -111,8 +111,8 @@
    "close": 6.48,
    "change": -0.25,
    "change_percent": -3.71,
-   "nav": 6.79,
-   "premium_percent": 0.15,
+   "nav": 6.78,
+   "premium_percent": 0.29,
    "volume_lots": 50097.6,
    "value_yi": 3.26,
    "tags": [
@@ -125,8 +125,8 @@
    "close": 6.79,
    "change": -0.19,
    "change_percent": -2.72,
-   "nav": 6.99,
-   "premium_percent": 0.14,
+   "nav": 6.98,
+   "premium_percent": 1.0,
    "volume_lots": 588.6,
    "value_yi": 0.04,
    "tags": [
@@ -140,8 +140,8 @@
    "close": 6.64,
    "change": -0.08,
    "change_percent": -1.19,
-   "nav": 6.81,
-   "premium_percent": 0.0,
+   "nav": 6.79,
+   "premium_percent": 0.59,
    "volume_lots": 4023.5,
    "value_yi": 0.27,
    "tags": [
@@ -154,24 +154,10 @@
    "close": 9.02,
    "change": -0.24,
    "change_percent": -2.59,
-   "nav": 9.38,
-   "premium_percent": 0.11,
+   "nav": 9.37,
+   "premium_percent": 0.21,
    "volume_lots": 6953.9,
    "value_yi": 0.63,
-   "tags": [
-    "主動式"
-   ]
-  },
-  {
-   "code": "00411A",
-   "name": "主動統一前沿科技",
-   "close": 9.0,
-   "change": null,
-   "change_percent": null,
-   "nav": 8.93,
-   "premium_percent": 0.78,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "主動式"
    ]
@@ -182,8 +168,8 @@
    "close": 6.6,
    "change": -0.12,
    "change_percent": -1.79,
-   "nav": 6.77,
-   "premium_percent": 0.15,
+   "nav": 6.74,
+   "premium_percent": 0.59,
    "volume_lots": 7288.7,
    "value_yi": 0.48,
    "tags": [
@@ -197,7 +183,7 @@
    "change": -0.28,
    "change_percent": -3.27,
    "nav": 8.66,
-   "premium_percent": -0.23,
+   "premium_percent": 0.0,
    "volume_lots": 2537.3,
    "value_yi": 0.21,
    "tags": [
@@ -210,8 +196,8 @@
    "close": 6.25,
    "change": -0.19,
    "change_percent": -2.95,
-   "nav": 6.56,
-   "premium_percent": 0.3,
+   "nav": 6.55,
+   "premium_percent": 0.31,
    "volume_lots": 19404.9,
    "value_yi": 1.22,
    "tags": [
@@ -238,8 +224,8 @@
    "close": 7.43,
    "change": -0.29,
    "change_percent": -3.76,
-   "nav": 7.74,
-   "premium_percent": 0.26,
+   "nav": 7.73,
+   "premium_percent": 0.39,
    "volume_lots": 14368.7,
    "value_yi": 1.08,
    "tags": [
@@ -252,8 +238,8 @@
    "close": 9.29,
    "change": -0.32,
    "change_percent": -3.33,
-   "nav": 9.68,
-   "premium_percent": 0.0,
+   "nav": 9.67,
+   "premium_percent": 0.41,
    "volume_lots": 1162.8,
    "value_yi": 0.11,
    "tags": [
@@ -266,8 +252,8 @@
    "close": 9.35,
    "change": -0.32,
    "change_percent": -3.31,
-   "nav": 9.68,
-   "premium_percent": -0.1,
+   "nav": 9.62,
+   "premium_percent": 0.42,
    "volume_lots": 3716.8,
    "value_yi": 0.35,
    "tags": [
@@ -280,8 +266,8 @@
    "close": 9.61,
    "change": -0.1,
    "change_percent": -1.03,
-   "nav": 9.54,
-   "premium_percent": -0.46,
+   "nav": 9.51,
+   "premium_percent": 0.1,
    "volume_lots": 521.5,
    "value_yi": 0.05,
    "tags": [
@@ -294,8 +280,8 @@
    "close": 9.69,
    "change": -0.1,
    "change_percent": -1.02,
-   "nav": 9.62,
-   "premium_percent": -0.16,
+   "nav": 9.61,
+   "premium_percent": -0.1,
    "volume_lots": 662.6,
    "value_yi": 0.06,
    "tags": [
@@ -308,8 +294,8 @@
    "close": 9.75,
    "change": -0.04,
    "change_percent": -0.41,
-   "nav": 9.5748,
-   "premium_percent": 1.31,
+   "nav": 9.561,
+   "premium_percent": 1.56,
    "volume_lots": 695.2,
    "value_yi": 0.07,
    "tags": [
@@ -323,8 +309,8 @@
    "close": 9.84,
    "change": -0.03,
    "change_percent": -0.3,
-   "nav": 9.8481,
-   "premium_percent": 0.53,
+   "nav": 9.8219,
+   "premium_percent": 0.8,
    "volume_lots": 665.3,
    "value_yi": 0.07,
    "tags": [
@@ -337,8 +323,8 @@
    "close": 85.0,
    "change": -2.05,
    "change_percent": -2.35,
-   "nav": 86.25,
-   "premium_percent": 0.23,
+   "nav": 86.28,
+   "premium_percent": 0.25,
    "volume_lots": 210794.1,
    "value_yi": 179.44,
    "tags": []
@@ -349,8 +335,8 @@
    "close": 106.95,
    "change": -1.85,
    "change_percent": -1.7,
-   "nav": 109.99,
-   "premium_percent": 0.55,
+   "nav": 109.77,
+   "premium_percent": 0.98,
    "volume_lots": 156.9,
    "value_yi": 0.17,
    "tags": []
@@ -361,8 +347,8 @@
    "close": 49.19,
    "change": -1.16,
    "change_percent": -2.3,
-   "nav": 50.25,
-   "premium_percent": -0.1,
+   "nav": 50.3,
+   "premium_percent": -0.2,
    "volume_lots": 16655.2,
    "value_yi": 8.21,
    "tags": []
@@ -373,8 +359,8 @@
    "close": 23.04,
    "change": -0.56,
    "change_percent": -2.37,
-   "nav": 23.59,
-   "premium_percent": 0.3,
+   "nav": 23.6,
+   "premium_percent": 0.13,
    "volume_lots": 6703.9,
    "value_yi": 1.55,
    "tags": []
@@ -385,8 +371,8 @@
    "close": 37.65,
    "change": -1.15,
    "change_percent": -2.96,
-   "nav": 37.85,
-   "premium_percent": -0.03,
+   "nav": 37.7,
+   "premium_percent": 0.5,
    "volume_lots": 1999.3,
    "value_yi": 0.76,
    "tags": []
@@ -397,8 +383,8 @@
    "close": 43.3,
    "change": -1.22,
    "change_percent": -2.74,
-   "nav": 44.06,
-   "premium_percent": 0.14,
+   "nav": 43.92,
+   "premium_percent": 0.57,
    "volume_lots": 70737.2,
    "value_yi": 30.78,
    "tags": [
@@ -411,8 +397,8 @@
    "close": 251.7,
    "change": -7.6,
    "change_percent": -2.93,
-   "nav": 256.71,
-   "premium_percent": -0.08,
+   "nav": 256.81,
+   "premium_percent": -0.12,
    "volume_lots": 25.4,
    "value_yi": 0.06,
    "tags": []
@@ -423,22 +409,10 @@
    "close": 22.14,
    "change": -0.08,
    "change_percent": -0.36,
-   "nav": 22.32,
-   "premium_percent": -0.76,
+   "nav": 22.28,
+   "premium_percent": -0.49,
    "volume_lots": 20.7,
    "value_yi": 0.0,
-   "tags": []
-  },
-  {
-   "code": "006201",
-   "name": "元大富櫃50",
-   "close": 29.61,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.45,
-   "premium_percent": 0.54,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": []
   },
   {
@@ -447,8 +421,8 @@
    "close": 153.35,
    "change": -4.8,
    "change_percent": -3.04,
-   "nav": 155.96,
-   "premium_percent": 0.38,
+   "nav": 156.03,
+   "premium_percent": 0.33,
    "volume_lots": 6.1,
    "value_yi": 0.01,
    "tags": []
@@ -459,8 +433,8 @@
    "close": 182.7,
    "change": -4.9,
    "change_percent": -2.61,
-   "nav": 186.02,
-   "premium_percent": -0.76,
+   "nav": 185.94,
+   "premium_percent": -0.72,
    "volume_lots": 4.1,
    "value_yi": 0.01,
    "tags": []
@@ -471,8 +445,8 @@
    "close": 39.11,
    "change": -0.27,
    "change_percent": -0.69,
-   "nav": 39.25,
-   "premium_percent": -0.18,
+   "nav": 39.12,
+   "premium_percent": 0.15,
    "volume_lots": 346.4,
    "value_yi": 0.14,
    "tags": []
@@ -483,8 +457,8 @@
    "close": 37.46,
    "change": -0.39,
    "change_percent": -1.03,
-   "nav": 37.53,
-   "premium_percent": -0.03,
+   "nav": 37.41,
+   "premium_percent": 0.0,
    "volume_lots": 100.5,
    "value_yi": 0.04,
    "tags": []
@@ -495,8 +469,8 @@
    "close": 29.31,
    "change": -0.21,
    "change_percent": -0.71,
-   "nav": 29.53,
-   "premium_percent": -0.27,
+   "nav": 29.41,
+   "premium_percent": 0.14,
    "volume_lots": 667.3,
    "value_yi": 0.2,
    "tags": []
@@ -507,8 +481,8 @@
    "close": 191.4,
    "change": -4.55,
    "change_percent": -2.32,
-   "nav": 194.06,
-   "premium_percent": 0.1,
+   "nav": 194.1,
+   "premium_percent": 0.08,
    "volume_lots": 4547.3,
    "value_yi": 8.71,
    "tags": []
@@ -519,8 +493,8 @@
    "close": 8.01,
    "change": 0.0,
    "change_percent": null,
-   "nav": 7.96,
-   "premium_percent": 0.63,
+   "nav": 7.94,
+   "premium_percent": 0.88,
    "volume_lots": null,
    "value_yi": null,
    "tags": []
@@ -532,7 +506,7 @@
    "change": -1.08,
    "change_percent": -4.86,
    "nav": 21.88,
-   "premium_percent": 0.46,
+   "premium_percent": 0.55,
    "volume_lots": 444368.4,
    "value_yi": 94.91,
    "tags": [
@@ -545,8 +519,8 @@
    "close": 12.09,
    "change": 0.25,
    "change_percent": 2.11,
-   "nav": 11.86,
-   "premium_percent": -0.25,
+   "nav": 11.87,
+   "premium_percent": -0.17,
    "volume_lots": 301365.7,
    "value_yi": 36.27,
    "tags": [
@@ -559,8 +533,8 @@
    "close": 38.25,
    "change": -0.25,
    "change_percent": -0.65,
-   "nav": 38.69,
-   "premium_percent": 0.0,
+   "nav": 38.56,
+   "premium_percent": 0.16,
    "volume_lots": 664.7,
    "value_yi": 0.25,
    "tags": [
@@ -587,8 +561,8 @@
    "close": 37.92,
    "change": 0.01,
    "change_percent": 0.03,
-   "nav": 37.72,
-   "premium_percent": 0.16,
+   "nav": 37.67,
+   "premium_percent": 0.27,
    "volume_lots": 1088.7,
    "value_yi": 0.41,
    "tags": [
@@ -601,8 +575,8 @@
    "close": 24.89,
    "change": -0.17,
    "change_percent": -0.68,
-   "nav": 25.06,
-   "premium_percent": -0.48,
+   "nav": 24.97,
+   "premium_percent": -0.08,
    "volume_lots": 526.7,
    "value_yi": 0.13,
    "tags": []
@@ -613,8 +587,8 @@
    "close": 7.52,
    "change": -0.07,
    "change_percent": -0.92,
-   "nav": 7.56,
-   "premium_percent": -0.13,
+   "nav": 7.54,
+   "premium_percent": 0.13,
    "volume_lots": 0.2,
    "value_yi": 0.0,
    "tags": []
@@ -625,8 +599,8 @@
    "close": 16.01,
    "change": -0.1,
    "change_percent": -0.62,
-   "nav": 16.23,
-   "premium_percent": -0.12,
+   "nav": 16.12,
+   "premium_percent": 0.25,
    "volume_lots": 4587.8,
    "value_yi": 0.73,
    "tags": [
@@ -639,8 +613,8 @@
    "close": 7.58,
    "change": 0.03,
    "change_percent": 0.4,
-   "nav": 7.56,
-   "premium_percent": -0.53,
+   "nav": 7.58,
+   "premium_percent": -0.79,
    "volume_lots": 5.0,
    "value_yi": 0.0,
    "tags": [
@@ -653,8 +627,8 @@
    "close": 12.93,
    "change": 0.01,
    "change_percent": 0.08,
-   "nav": 13.07,
-   "premium_percent": -0.38,
+   "nav": 12.99,
+   "premium_percent": 0.46,
    "volume_lots": 573.7,
    "value_yi": 0.07,
    "tags": []
@@ -665,8 +639,8 @@
    "close": 91.75,
    "change": -1.2,
    "change_percent": -1.29,
-   "nav": 90.2,
-   "premium_percent": 0.06,
+   "nav": 89.35,
+   "premium_percent": 0.78,
    "volume_lots": 14.8,
    "value_yi": 0.01,
    "tags": [
@@ -679,8 +653,8 @@
    "close": 3.92,
    "change": 0.0,
    "change_percent": 0.0,
-   "nav": 3.93,
-   "premium_percent": -0.76,
+   "nav": 3.95,
+   "premium_percent": -1.01,
    "volume_lots": 1557.2,
    "value_yi": 0.06,
    "tags": [
@@ -693,8 +667,8 @@
    "close": 27.92,
    "change": -0.04,
    "change_percent": -0.14,
-   "nav": 27.51,
-   "premium_percent": -0.04,
+   "nav": 27.47,
+   "premium_percent": 0.15,
    "volume_lots": 458.1,
    "value_yi": 0.13,
    "tags": []
@@ -705,8 +679,8 @@
    "close": 15.22,
    "change": -0.09,
    "change_percent": -0.59,
-   "nav": 15.44,
-   "premium_percent": -0.71,
+   "nav": 15.33,
+   "premium_percent": 0.0,
    "volume_lots": 1979.3,
    "value_yi": 0.3,
    "tags": []
@@ -717,8 +691,8 @@
    "close": 3.07,
    "change": 0.0,
    "change_percent": null,
-   "nav": 3.12,
-   "premium_percent": -1.6,
+   "nav": 3.11,
+   "premium_percent": -1.29,
    "volume_lots": null,
    "value_yi": null,
    "tags": []
@@ -729,8 +703,8 @@
    "close": 53.9,
    "change": -0.3,
    "change_percent": -0.55,
-   "nav": 53.39,
-   "premium_percent": -0.07,
+   "nav": 53.2,
+   "premium_percent": 0.38,
    "volume_lots": 52.6,
    "value_yi": 0.03,
    "tags": []
@@ -741,8 +715,8 @@
    "close": 73.4,
    "change": -0.5,
    "change_percent": -0.68,
-   "nav": 72.32,
-   "premium_percent": 0.25,
+   "nav": 72.21,
+   "premium_percent": 0.4,
    "volume_lots": 2323.4,
    "value_yi": 1.7,
    "tags": []
@@ -753,8 +727,8 @@
    "close": 117.65,
    "change": -1.5,
    "change_percent": -1.26,
-   "nav": 114.14,
-   "premium_percent": -0.12,
+   "nav": 113.75,
+   "premium_percent": 0.31,
    "volume_lots": 23.0,
    "value_yi": 0.03,
    "tags": [
@@ -767,8 +741,8 @@
    "close": 4.29,
    "change": 0.02,
    "change_percent": 0.47,
-   "nav": 4.37,
-   "premium_percent": -0.23,
+   "nav": 4.38,
+   "premium_percent": -0.68,
    "volume_lots": 1399.8,
    "value_yi": 0.06,
    "tags": [
@@ -781,8 +755,8 @@
    "close": 13.15,
    "change": -0.29,
    "change_percent": -2.16,
-   "nav": 13.07,
-   "premium_percent": -0.15,
+   "nav": 13.03,
+   "premium_percent": 0.38,
    "volume_lots": 1791.5,
    "value_yi": 0.24,
    "tags": [
@@ -796,7 +770,7 @@
    "change": 0.05,
    "change_percent": 0.86,
    "nav": 5.97,
-   "premium_percent": -1.34,
+   "premium_percent": -1.01,
    "volume_lots": 228.3,
    "value_yi": 0.01,
    "tags": [
@@ -809,8 +783,8 @@
    "close": 37.87,
    "change": 0.18,
    "change_percent": 0.48,
-   "nav": 38.12,
-   "premium_percent": -0.63,
+   "nav": 38.02,
+   "premium_percent": -0.55,
    "volume_lots": 433.1,
    "value_yi": 0.16,
    "tags": []
@@ -821,8 +795,8 @@
    "close": 52.5,
    "change": -0.1,
    "change_percent": -0.19,
-   "nav": 52.29,
-   "premium_percent": -0.17,
+   "nav": 52.03,
+   "premium_percent": 0.04,
    "volume_lots": 244.3,
    "value_yi": 0.13,
    "tags": [
@@ -835,8 +809,8 @@
    "close": 6.38,
    "change": -0.01,
    "change_percent": -0.16,
-   "nav": 6.4,
-   "premium_percent": -0.31,
+   "nav": 6.41,
+   "premium_percent": 0.16,
    "volume_lots": 145.2,
    "value_yi": 0.01,
    "tags": [
@@ -849,8 +823,8 @@
    "close": 26.58,
    "change": -0.1,
    "change_percent": -0.37,
-   "nav": 26.85,
-   "premium_percent": -0.11,
+   "nav": 26.73,
+   "premium_percent": 0.11,
    "volume_lots": 536.1,
    "value_yi": 0.14,
    "tags": [
@@ -863,8 +837,8 @@
    "close": 6.68,
    "change": 0.02,
    "change_percent": 0.3,
-   "nav": 6.69,
-   "premium_percent": -0.9,
+   "nav": 6.7,
+   "premium_percent": -1.04,
    "volume_lots": 55.1,
    "value_yi": 0.0,
    "tags": [
@@ -877,8 +851,8 @@
    "close": 69.35,
    "change": -0.35,
    "change_percent": -0.5,
-   "nav": 69.3,
-   "premium_percent": 0.0,
+   "nav": 68.95,
+   "premium_percent": 0.51,
    "volume_lots": 8.1,
    "value_yi": 0.01,
    "tags": []
@@ -889,8 +863,8 @@
    "close": 20.84,
    "change": -0.24,
    "change_percent": -1.14,
-   "nav": 20.9,
-   "premium_percent": -0.19,
+   "nav": 20.83,
+   "premium_percent": 0.14,
    "volume_lots": 0.2,
    "value_yi": 0.0,
    "tags": []
@@ -901,8 +875,8 @@
    "close": 44.14,
    "change": -0.12,
    "change_percent": -0.27,
-   "nav": 43.97,
-   "premium_percent": -0.16,
+   "nav": 43.93,
+   "premium_percent": -0.48,
    "volume_lots": 1.6,
    "value_yi": 0.0,
    "tags": []
@@ -913,8 +887,8 @@
    "close": 75.65,
    "change": -0.6,
    "change_percent": -0.79,
-   "nav": 75.76,
-   "premium_percent": 0.12,
+   "nav": 75.37,
+   "premium_percent": 0.57,
    "volume_lots": 27.7,
    "value_yi": 0.02,
    "tags": []
@@ -925,8 +899,8 @@
    "close": 22.2,
    "change": -0.12,
    "change_percent": -0.54,
-   "nav": 21.82,
-   "premium_percent": 1.37,
+   "nav": 21.83,
+   "premium_percent": 1.24,
    "volume_lots": 9707.3,
    "value_yi": 2.14,
    "tags": []
@@ -937,8 +911,8 @@
    "close": 59.05,
    "change": -3.05,
    "change_percent": -4.91,
-   "nav": 61.39,
-   "premium_percent": 0.42,
+   "nav": 61.66,
+   "premium_percent": -0.42,
    "volume_lots": 9758.9,
    "value_yi": 5.82,
    "tags": [
@@ -951,8 +925,8 @@
    "close": 1.94,
    "change": 0.04,
    "change_percent": 2.11,
-   "nav": 1.91,
-   "premium_percent": -0.52,
+   "nav": 1.9,
+   "premium_percent": 0.0,
    "volume_lots": 46708.1,
    "value_yi": 0.9,
    "tags": [
@@ -965,8 +939,8 @@
    "close": 7.58,
    "change": -0.1,
    "change_percent": -1.3,
-   "nav": 7.54,
-   "premium_percent": -0.13,
+   "nav": 7.52,
+   "premium_percent": 0.13,
    "volume_lots": 7559.4,
    "value_yi": 0.57,
    "tags": [
@@ -993,8 +967,8 @@
    "close": 59.15,
    "change": -0.45,
    "change_percent": -0.76,
-   "nav": 57.8,
-   "premium_percent": 0.35,
+   "nav": 57.69,
+   "premium_percent": 0.54,
    "volume_lots": 151.3,
    "value_yi": 0.09,
    "tags": [
@@ -1021,8 +995,8 @@
    "close": 5.74,
    "change": 0.03,
    "change_percent": 0.53,
-   "nav": 5.89,
-   "premium_percent": -0.34,
+   "nav": 5.88,
+   "premium_percent": 0.0,
    "volume_lots": 5403.2,
    "value_yi": 0.31,
    "tags": [
@@ -1036,8 +1010,8 @@
    "close": 150.1,
    "change": -2.35,
    "change_percent": -1.54,
-   "nav": 148.7,
-   "premium_percent": 0.07,
+   "nav": 147.84,
+   "premium_percent": 0.51,
    "volume_lots": 393.8,
    "value_yi": 0.59,
    "tags": [
@@ -1050,8 +1024,8 @@
    "close": 2.69,
    "change": 0.0,
    "change_percent": 0.0,
-   "nav": 2.72,
-   "premium_percent": -0.74,
+   "nav": 2.73,
+   "premium_percent": -1.1,
    "volume_lots": 10159.0,
    "value_yi": 0.28,
    "tags": [
@@ -1065,7 +1039,7 @@
    "change": 0.01,
    "change_percent": 0.08,
    "nav": 12.12,
-   "premium_percent": -0.33,
+   "premium_percent": -0.25,
    "volume_lots": 11874.8,
    "value_yi": 1.42,
    "tags": [
@@ -1078,7 +1052,7 @@
    "close": 33.09,
    "change": 0.12,
    "change_percent": 0.36,
-   "nav": 33.18,
+   "nav": 33.2,
    "premium_percent": 0.06,
    "volume_lots": 387.6,
    "value_yi": 0.13,
@@ -1093,8 +1067,8 @@
    "close": 177.6,
    "change": -8.75,
    "change_percent": -4.7,
-   "nav": 184.17,
-   "premium_percent": 0.37,
+   "nav": 183.72,
+   "premium_percent": 0.18,
    "volume_lots": 2144.7,
    "value_yi": 3.83,
    "tags": [
@@ -1107,8 +1081,8 @@
    "close": 6.66,
    "change": 0.15,
    "change_percent": 2.3,
-   "nav": 6.52,
-   "premium_percent": -0.31,
+   "nav": 6.53,
+   "premium_percent": -0.46,
    "volume_lots": 21071.6,
    "value_yi": 1.39,
    "tags": [
@@ -1121,7 +1095,7 @@
    "close": 47.45,
    "change": -0.01,
    "change_percent": -0.02,
-   "nav": 46.52,
+   "nav": 46.44,
    "premium_percent": 1.25,
    "volume_lots": 397.3,
    "value_yi": 0.19,
@@ -1130,27 +1104,13 @@
    ]
   },
   {
-   "code": "00679B",
-   "name": "元大美債20年",
-   "close": 26.95,
-   "change": null,
-   "change_percent": null,
-   "nav": 26.9599,
-   "premium_percent": -0.04,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
    "code": "00680L",
    "name": "元大美債20正2",
    "close": 6.48,
    "change": 0.05,
    "change_percent": 0.78,
-   "nav": 6.4876,
-   "premium_percent": -0.27,
+   "nav": 6.508,
+   "premium_percent": -0.58,
    "volume_lots": 10578.1,
    "value_yi": 0.69,
    "tags": [
@@ -1164,8 +1124,8 @@
    "close": 21.83,
    "change": -0.17,
    "change_percent": -0.77,
-   "nav": 22.0294,
-   "premium_percent": -0.68,
+   "nav": 21.9664,
+   "premium_percent": -0.39,
    "volume_lots": 16.2,
    "value_yi": 0.0,
    "tags": [
@@ -1206,7 +1166,7 @@
    "change": 0.0,
    "change_percent": 0.0,
    "nav": 14.25,
-   "premium_percent": -0.35,
+   "premium_percent": -0.28,
    "volume_lots": 62.0,
    "value_yi": 0.01,
    "tags": [
@@ -1219,8 +1179,8 @@
    "close": 6.83,
    "change": -0.34,
    "change_percent": -4.74,
-   "nav": 7.07,
-   "premium_percent": 0.57,
+   "nav": 7.05,
+   "premium_percent": 0.85,
    "volume_lots": 512842.1,
    "value_yi": 35.22,
    "tags": [
@@ -1242,41 +1202,13 @@
    ]
   },
   {
-   "code": "00687B",
-   "name": "國泰20年美債(基金之配息來源可能為收益平準金)",
-   "close": 27.94,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.9681,
-   "premium_percent": -0.1,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00687C",
-   "name": "國泰20年美債+櫃U(基金之配息來源可能為收益平準金)",
-   "close": 9.2,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.2038,
-   "premium_percent": -0.04,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
    "code": "00688L",
    "name": "國泰20年美債正2",
    "close": 6.46,
    "change": 0.05,
    "change_percent": 0.78,
-   "nav": 6.4663,
-   "premium_percent": -0.25,
+   "nav": 6.4884,
+   "premium_percent": -0.44,
    "volume_lots": 2465.2,
    "value_yi": 0.16,
    "tags": [
@@ -1290,8 +1222,8 @@
    "close": 22.98,
    "change": -0.13,
    "change_percent": -0.56,
-   "nav": 23.1129,
-   "premium_percent": -0.4,
+   "nav": 23.0732,
+   "premium_percent": -0.19,
    "volume_lots": 200.2,
    "value_yi": 0.05,
    "tags": [
@@ -1305,8 +1237,8 @@
    "close": 56.75,
    "change": -1.45,
    "change_percent": -2.49,
-   "nav": 58.64,
-   "premium_percent": -0.24,
+   "nav": 58.55,
+   "premium_percent": -0.09,
    "volume_lots": 219.4,
    "value_yi": 0.12,
    "tags": []
@@ -1317,8 +1249,8 @@
    "close": 72.3,
    "change": -1.85,
    "change_percent": -2.49,
-   "nav": 73.53,
-   "premium_percent": 0.3,
+   "nav": 73.5,
+   "premium_percent": 0.2,
    "volume_lots": 840.3,
    "value_yi": 0.61,
    "tags": []
@@ -1330,67 +1262,11 @@
    "change": -0.22,
    "change_percent": -0.96,
    "nav": 22.53,
-   "premium_percent": -0.18,
+   "premium_percent": 0.0,
    "volume_lots": 322.7,
    "value_yi": 0.07,
    "tags": [
     "美國"
-   ]
-  },
-  {
-   "code": "00694B",
-   "name": "富邦美債1-3",
-   "close": 43.39,
-   "change": null,
-   "change_percent": null,
-   "nav": 43.3768,
-   "premium_percent": 0.03,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00695B",
-   "name": "富邦美債7-10",
-   "close": 36.0,
-   "change": null,
-   "change_percent": null,
-   "nav": 35.96,
-   "premium_percent": 0.11,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00696B",
-   "name": "富邦美債20年",
-   "close": 29.32,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.2788,
-   "premium_percent": 0.14,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00697B",
-   "name": "元大美債7-10",
-   "close": 36.63,
-   "change": null,
-   "change_percent": null,
-   "nav": 36.6483,
-   "premium_percent": -0.05,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -1399,8 +1275,8 @@
    "close": 16.23,
    "change": -0.14,
    "change_percent": -0.86,
-   "nav": 16.2,
-   "premium_percent": -0.49,
+   "nav": 16.18,
+   "premium_percent": -0.19,
    "volume_lots": 22.0,
    "value_yi": 0.0,
    "tags": []
@@ -1411,8 +1287,8 @@
    "close": 38.14,
    "change": -0.51,
    "change_percent": -1.32,
-   "nav": 38.24,
-   "premium_percent": -0.03,
+   "nav": 38.07,
+   "premium_percent": 0.53,
    "volume_lots": 462.5,
    "value_yi": 0.18,
    "tags": []
@@ -1423,8 +1299,8 @@
    "close": 25.15,
    "change": -0.08,
    "change_percent": -0.32,
-   "nav": 24.83,
-   "premium_percent": 0.36,
+   "nav": 24.78,
+   "premium_percent": 0.73,
    "volume_lots": 5.3,
    "value_yi": 0.0,
    "tags": [
@@ -1438,8 +1314,8 @@
    "close": 17.54,
    "change": -0.13,
    "change_percent": -0.74,
-   "nav": 17.55,
-   "premium_percent": -0.44,
+   "nav": 17.5,
+   "premium_percent": -0.15,
    "volume_lots": 26.9,
    "value_yi": 0.0,
    "tags": []
@@ -1450,8 +1326,8 @@
    "close": 18.1,
    "change": -0.09,
    "change_percent": -0.49,
-   "nav": 18.04,
-   "premium_percent": 0.06,
+   "nav": 18.03,
+   "premium_percent": -0.11,
    "volume_lots": 884.0,
    "value_yi": 0.16,
    "tags": [
@@ -1478,8 +1354,8 @@
    "close": 55.35,
    "change": -0.05,
    "change_percent": -0.09,
-   "nav": 54.81,
-   "premium_percent": 0.35,
+   "nav": 54.65,
+   "premium_percent": 0.55,
    "volume_lots": 1745.4,
    "value_yi": 0.96,
    "tags": [
@@ -1493,8 +1369,8 @@
    "close": 39.25,
    "change": 0.13,
    "change_percent": 0.33,
-   "nav": 38.76,
-   "premium_percent": 0.08,
+   "nav": 38.71,
+   "premium_percent": 0.21,
    "volume_lots": 31.1,
    "value_yi": 0.01,
    "tags": []
@@ -1505,8 +1381,8 @@
    "close": 18.98,
    "change": 0.04,
    "change_percent": 0.21,
-   "nav": 18.95,
-   "premium_percent": 0.05,
+   "nav": 18.93,
+   "premium_percent": 0.16,
    "volume_lots": 212.5,
    "value_yi": 0.04,
    "tags": [
@@ -1519,8 +1395,8 @@
    "close": 15.53,
    "change": 0.06,
    "change_percent": 0.39,
-   "nav": 15.54,
-   "premium_percent": -0.13,
+   "nav": 15.53,
+   "premium_percent": -0.06,
    "volume_lots": 114.7,
    "value_yi": 0.02,
    "tags": [
@@ -1547,8 +1423,8 @@
    "close": 58.45,
    "change": -0.8,
    "change_percent": -1.35,
-   "nav": 58.42,
-   "premium_percent": 0.31,
+   "nav": 58.26,
+   "premium_percent": 0.58,
    "volume_lots": 3960.7,
    "value_yi": 2.32,
    "tags": [
@@ -1561,8 +1437,8 @@
    "close": 22.32,
    "change": 0.03,
    "change_percent": 0.13,
-   "nav": 22.17,
-   "premium_percent": 0.14,
+   "nav": 22.12,
+   "premium_percent": 0.27,
    "volume_lots": 112.3,
    "value_yi": 0.03,
    "tags": [
@@ -1575,8 +1451,8 @@
    "close": 54.55,
    "change": -0.55,
    "change_percent": -1.0,
-   "nav": 52.84,
-   "premium_percent": 0.39,
+   "nav": 52.68,
+   "premium_percent": 0.41,
    "volume_lots": 1509.1,
    "value_yi": 0.81,
    "tags": [
@@ -1598,125 +1474,13 @@
    ]
   },
   {
-   "code": "00719B",
-   "name": "元大美債1-3",
-   "close": 32.31,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.3646,
-   "premium_percent": -0.17,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00720B",
-   "name": "元大投資級公司債",
-   "close": 32.52,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.6291,
-   "premium_percent": -0.33,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00722B",
-   "name": "群益投資級電信債",
-   "close": 34.5,
-   "change": null,
-   "change_percent": null,
-   "nav": 34.6069,
-   "premium_percent": -0.31,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00723B",
-   "name": "群益投資級科技債",
-   "close": 29.23,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.2962,
-   "premium_percent": -0.23,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00724B",
-   "name": "群益投資級金融債",
-   "close": 33.32,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.4474,
-   "premium_percent": -0.38,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00725B",
-   "name": "國泰投資級公司債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
-   "close": 34.42,
-   "change": null,
-   "change_percent": null,
-   "nav": 34.4664,
-   "premium_percent": -0.13,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00726B",
-   "name": "國泰新興投等債(基金之配息來源可能為收益平準金且並無保證收益及配息)",
-   "close": 32.33,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.3426,
-   "premium_percent": -0.04,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00727B",
-   "name": "國泰優選非投等債",
-   "close": 39.69,
-   "change": null,
-   "change_percent": null,
-   "nav": 39.6152,
-   "premium_percent": 0.19,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
    "code": "00728",
    "name": "第一金工業30",
    "close": 48.12,
    "change": -1.37,
    "change_percent": -2.77,
-   "nav": 49.33,
-   "premium_percent": 0.24,
+   "nav": 49.32,
+   "premium_percent": 0.22,
    "volume_lots": 2899.8,
    "value_yi": 1.4,
    "tags": []
@@ -1727,8 +1491,8 @@
    "close": 24.69,
    "change": -0.61,
    "change_percent": -2.41,
-   "nav": 25.22,
-   "premium_percent": -0.04,
+   "nav": 25.17,
+   "premium_percent": -0.16,
    "volume_lots": 673.5,
    "value_yi": 0.17,
    "tags": [
@@ -1741,8 +1505,8 @@
    "close": 81.6,
    "change": -1.55,
    "change_percent": -1.86,
-   "nav": 82.7,
-   "premium_percent": -0.48,
+   "nav": 82.4,
+   "premium_percent": -0.18,
    "volume_lots": 254.2,
    "value_yi": 0.21,
    "tags": [
@@ -1755,25 +1519,11 @@
    "close": 47.96,
    "change": -1.35,
    "change_percent": -2.74,
-   "nav": 50.28,
-   "premium_percent": 0.24,
+   "nav": 50.23,
+   "premium_percent": 0.74,
    "volume_lots": 749.5,
    "value_yi": 0.36,
    "tags": []
-  },
-  {
-   "code": "00734B",
-   "name": "台新摩根大通新興市場投資等級美元債券ETF基金",
-   "close": 15.45,
-   "change": null,
-   "change_percent": null,
-   "nav": 15.56,
-   "premium_percent": -0.68,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00735",
@@ -1781,8 +1531,8 @@
    "close": 76.45,
    "change": -2.8,
    "change_percent": -3.53,
-   "nav": 79.01,
-   "premium_percent": -0.27,
+   "nav": 78.66,
+   "premium_percent": 0.56,
    "volume_lots": 583.7,
    "value_yi": 0.45,
    "tags": []
@@ -1793,8 +1543,8 @@
    "close": 28.6,
    "change": -0.28,
    "change_percent": -0.97,
-   "nav": 28.96,
-   "premium_percent": -1.14,
+   "nav": 28.92,
+   "premium_percent": -1.0,
    "volume_lots": 81.1,
    "value_yi": 0.02,
    "tags": []
@@ -1805,8 +1555,8 @@
    "close": 36.87,
    "change": -0.17,
    "change_percent": -0.46,
-   "nav": 36.74,
-   "premium_percent": 0.33,
+   "nav": 36.63,
+   "premium_percent": 0.52,
    "volume_lots": 102.0,
    "value_yi": 0.04,
    "tags": []
@@ -1817,8 +1567,8 @@
    "close": 33.33,
    "change": -0.55,
    "change_percent": -1.62,
-   "nav": 33.49,
-   "premium_percent": 0.21,
+   "nav": 33.32,
+   "premium_percent": 0.54,
    "volume_lots": 1987.8,
    "value_yi": 0.66,
    "tags": [
@@ -1832,95 +1582,11 @@
    "close": 24.77,
    "change": -0.21,
    "change_percent": -0.84,
-   "nav": 25.05,
-   "premium_percent": -0.36,
+   "nav": 24.91,
+   "premium_percent": 0.2,
    "volume_lots": 48.1,
    "value_yi": 0.01,
    "tags": []
-  },
-  {
-   "code": "00740B",
-   "name": "富邦全球投等債",
-   "close": 37.51,
-   "change": null,
-   "change_percent": null,
-   "nav": 37.5606,
-   "premium_percent": -0.13,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00741B",
-   "name": "富邦全球非投等債",
-   "close": 37.21,
-   "change": null,
-   "change_percent": null,
-   "nav": 37.2096,
-   "premium_percent": 0.0,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00746B",
-   "name": "富邦A級公司債",
-   "close": 35.37,
-   "change": null,
-   "change_percent": null,
-   "nav": 35.4025,
-   "premium_percent": -0.09,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00749B",
-   "name": "凱基新興債10+",
-   "close": 30.7,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.77,
-   "premium_percent": -0.22,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00750B",
-   "name": "凱基科技債10+",
-   "close": 31.8,
-   "change": null,
-   "change_percent": null,
-   "nav": 31.91,
-   "premium_percent": -0.34,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00751B",
-   "name": "元大AAA至A公司債",
-   "close": 31.24,
-   "change": null,
-   "change_percent": null,
-   "nav": 31.3479,
-   "premium_percent": -0.34,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00752",
@@ -1928,8 +1594,8 @@
    "close": 20.41,
    "change": -0.21,
    "change_percent": -1.02,
-   "nav": 20.5,
-   "premium_percent": -0.78,
+   "nav": 20.45,
+   "premium_percent": -0.88,
    "volume_lots": 1413.1,
    "value_yi": 0.29,
    "tags": []
@@ -1940,54 +1606,12 @@
    "close": 6.94,
    "change": -0.11,
    "change_percent": -1.56,
-   "nav": 6.92,
-   "premium_percent": -0.29,
+   "nav": 6.87,
+   "premium_percent": 0.44,
    "volume_lots": 4457.9,
    "value_yi": 0.31,
    "tags": [
     "槓桿"
-   ]
-  },
-  {
-   "code": "00754B",
-   "name": "群益AAA-AA公司債",
-   "close": 32.13,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.2312,
-   "premium_percent": -0.31,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00755B",
-   "name": "群益投資級公用債",
-   "close": 32.54,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.6153,
-   "premium_percent": -0.23,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00756B",
-   "name": "群益投等新興公債",
-   "close": 29.73,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.8542,
-   "premium_percent": -0.42,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -1996,67 +1620,11 @@
    "close": 128.0,
    "change": -1.65,
    "change_percent": -1.27,
-   "nav": 127.5,
-   "premium_percent": 0.0,
+   "nav": 127.3,
+   "premium_percent": 0.24,
    "volume_lots": 481.3,
    "value_yi": 0.61,
    "tags": []
-  },
-  {
-   "code": "00758B",
-   "name": "復華能源債",
-   "close": 51.25,
-   "change": null,
-   "change_percent": null,
-   "nav": 51.22,
-   "premium_percent": 0.06,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00759B",
-   "name": "復華製藥債",
-   "close": 54.6,
-   "change": null,
-   "change_percent": null,
-   "nav": 54.59,
-   "premium_percent": 0.02,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00760B",
-   "name": "復華新興企業債",
-   "close": 51.7,
-   "change": null,
-   "change_percent": null,
-   "nav": 51.74,
-   "premium_percent": -0.08,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00761B",
-   "name": "國泰A級公司債(基金之配息來源可能為收益平準金)",
-   "close": 33.97,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.9801,
-   "premium_percent": -0.03,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00762",
@@ -2064,8 +1632,8 @@
    "close": 91.1,
    "change": -0.7,
    "change_percent": -0.76,
-   "nav": 91.56,
-   "premium_percent": 0.1,
+   "nav": 91.15,
+   "premium_percent": 0.6,
    "volume_lots": 137.2,
    "value_yi": 0.12,
    "tags": []
@@ -2076,40 +1644,12 @@
    "close": 27.47,
    "change": -0.59,
    "change_percent": -2.1,
-   "nav": 27.7,
-   "premium_percent": -0.04,
+   "nav": 27.66,
+   "premium_percent": 0.1,
    "volume_lots": 391.8,
    "value_yi": 0.11,
    "tags": [
     "美國"
-   ]
-  },
-  {
-   "code": "00764B",
-   "name": "群益25年美債",
-   "close": 27.92,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.9177,
-   "premium_percent": 0.01,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00768B",
-   "name": "復華20年美債",
-   "close": 49.76,
-   "change": null,
-   "change_percent": null,
-   "nav": 49.8471,
-   "premium_percent": -0.17,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -2118,8 +1658,8 @@
    "close": 55.35,
    "change": -0.65,
    "change_percent": -1.16,
-   "nav": 54.59,
-   "premium_percent": 1.39,
+   "nav": 54.48,
+   "premium_percent": 1.51,
    "volume_lots": 93.4,
    "value_yi": 0.05,
    "tags": []
@@ -2130,40 +1670,12 @@
    "close": 14.54,
    "change": 0.01,
    "change_percent": 0.07,
-   "nav": 14.66,
-   "premium_percent": -0.95,
+   "nav": 14.63,
+   "premium_percent": -0.75,
    "volume_lots": 6.6,
    "value_yi": 0.0,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00772B",
-   "name": "中信高評級公司債",
-   "close": 33.27,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.3565,
-   "premium_percent": -0.26,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00773B",
-   "name": "中信優先金融債",
-   "close": 35.37,
-   "change": null,
-   "change_percent": null,
-   "nav": 35.4576,
-   "premium_percent": -0.25,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -2172,94 +1684,10 @@
    "close": 31.9,
    "change": 0.14,
    "change_percent": 0.44,
-   "nav": 31.98,
-   "premium_percent": -0.41,
+   "nav": 31.9,
+   "premium_percent": -0.17,
    "volume_lots": 81.0,
    "value_yi": 0.03,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00777B",
-   "name": "凱基AAA至A公司債",
-   "close": 32.0,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.08,
-   "premium_percent": -0.25,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00778B",
-   "name": "凱基金融債20+",
-   "close": 33.7,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.8,
-   "premium_percent": -0.3,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00779B",
-   "name": "凱基美債25+",
-   "close": 28.12,
-   "change": null,
-   "change_percent": null,
-   "nav": 28.14,
-   "premium_percent": -0.07,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00780B",
-   "name": "國泰A級金融債",
-   "close": 37.27,
-   "change": null,
-   "change_percent": null,
-   "nav": 37.3335,
-   "premium_percent": -0.17,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00781B",
-   "name": "國泰A級科技債",
-   "close": 27.09,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.0506,
-   "premium_percent": 0.15,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00782B",
-   "name": "國泰A級公用債",
-   "close": 30.13,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.1663,
-   "premium_percent": -0.12,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "債券"
    ]
@@ -2270,138 +1698,11 @@
    "close": 24.54,
    "change": -0.03,
    "change_percent": -0.12,
-   "nav": 24.96,
-   "premium_percent": -1.24,
+   "nav": 24.77,
+   "premium_percent": -0.16,
    "volume_lots": 107.4,
    "value_yi": 0.03,
    "tags": []
-  },
-  {
-   "code": "00785B",
-   "name": "富邦金融投等債",
-   "close": 34.72,
-   "change": null,
-   "change_percent": null,
-   "nav": 34.6861,
-   "premium_percent": 0.1,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00786B",
-   "name": "元大10年IG銀行債",
-   "close": 32.4,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.5583,
-   "premium_percent": -0.49,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00787B",
-   "name": "元大10年IG醫療債",
-   "close": 32.88,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.9428,
-   "premium_percent": -0.19,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00788B",
-   "name": "元大10年IG電能債",
-   "close": 30.05,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.1917,
-   "premium_percent": -0.47,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00789B",
-   "name": "復華公司債A3",
-   "close": 47.38,
-   "change": null,
-   "change_percent": null,
-   "nav": 47.4685,
-   "premium_percent": -0.19,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00791B",
-   "name": "復華信用債1-5",
-   "close": 58.45,
-   "change": null,
-   "change_percent": null,
-   "nav": 58.3847,
-   "premium_percent": 0.11,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00792B",
-   "name": "群益A級公司債",
-   "close": 31.23,
-   "change": null,
-   "change_percent": null,
-   "nav": 31.2578,
-   "premium_percent": -0.09,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00795B",
-   "name": "中信美國公債20年",
-   "close": 27.02,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.061,
-   "premium_percent": -0.15,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券",
-    "美國"
-   ]
-  },
-  {
-   "code": "00799B",
-   "name": "國泰A級醫療債",
-   "close": 29.45,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.5191,
-   "premium_percent": -0.23,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00830",
@@ -2409,150 +1710,12 @@
    "close": 65.75,
    "change": -0.95,
    "change_percent": -1.42,
-   "nav": 64.88,
-   "premium_percent": 2.65,
+   "nav": 64.75,
+   "premium_percent": 2.86,
    "volume_lots": 4521.5,
    "value_yi": 2.96,
    "tags": [
     "美國"
-   ]
-  },
-  {
-   "code": "00834B",
-   "name": "第一金金融債10+",
-   "close": 33.88,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.9204,
-   "premium_percent": -0.12,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00836B",
-   "name": "永豐10年A公司債",
-   "close": 28.54,
-   "change": null,
-   "change_percent": null,
-   "nav": 28.63,
-   "premium_percent": -0.31,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00840B",
-   "name": "凱基IG精選15+",
-   "close": 29.38,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.48,
-   "premium_percent": -0.33,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": []
-  },
-  {
-   "code": "00841B",
-   "name": "凱基AAA-AA公司債",
-   "close": 28.09,
-   "change": null,
-   "change_percent": null,
-   "nav": 28.15,
-   "premium_percent": -0.21,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00842B",
-   "name": "台新美元銀行債券15年期以上ETF基金",
-   "close": 29.53,
-   "change": null,
-   "change_percent": null,
-   "nav": 29.72,
-   "premium_percent": -0.65,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00844B",
-   "name": "台新15年期（以上）美元金融債券ETF基金（原名稱：新光15年期（以上）美元金融債券ETF基金）",
-   "close": 30.86,
-   "change": null,
-   "change_percent": null,
-   "nav": 31.17,
-   "premium_percent": -1.02,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00845B",
-   "name": "富邦新興投等債",
-   "close": 32.92,
-   "change": null,
-   "change_percent": null,
-   "nav": 32.9024,
-   "premium_percent": 0.05,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00846B",
-   "name": "富邦歐洲銀行債",
-   "close": 35.76,
-   "change": null,
-   "change_percent": null,
-   "nav": 35.8446,
-   "premium_percent": -0.24,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00848B",
-   "name": "中信新興亞洲債",
-   "close": 33.57,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.5571,
-   "premium_percent": 0.04,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00849B",
-   "name": "中信EM主權債0-5",
-   "close": 38.79,
-   "change": null,
-   "change_percent": null,
-   "nav": 38.764,
-   "premium_percent": 0.07,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -2561,8 +1724,8 @@
    "close": 70.55,
    "change": -1.9,
    "change_percent": -2.62,
-   "nav": 72.09,
-   "premium_percent": 0.08,
+   "nav": 71.99,
+   "premium_percent": 0.5,
    "volume_lots": 828.5,
    "value_yi": 0.59,
    "tags": []
@@ -2573,8 +1736,8 @@
    "close": 60.1,
    "change": -1.45,
    "change_percent": -2.36,
-   "nav": 60.45,
-   "premium_percent": -0.66,
+   "nav": 60.16,
+   "premium_percent": -0.19,
    "volume_lots": 27.3,
    "value_yi": 0.02,
    "tags": []
@@ -2585,8 +1748,8 @@
    "close": 29.52,
    "change": -0.56,
    "change_percent": -1.86,
-   "nav": 28.36,
-   "premium_percent": 0.0,
+   "nav": 28.4,
+   "premium_percent": -0.11,
    "volume_lots": 28.0,
    "value_yi": 0.01,
    "tags": [
@@ -2595,143 +1758,16 @@
    ]
   },
   {
-   "code": "00853B",
-   "name": "統一美債10年Aa-A",
-   "close": 27.22,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.29,
-   "premium_percent": -0.29,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00856B",
-   "name": "永豐1-3年美公債",
-   "close": 39.38,
-   "change": null,
-   "change_percent": null,
-   "nav": 39.35,
-   "premium_percent": 0.08,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00857B",
-   "name": "永豐20年美公債",
-   "close": 23.53,
-   "change": null,
-   "change_percent": null,
-   "nav": 23.56,
-   "premium_percent": -0.13,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00858",
-   "name": "永豐美國500大",
-   "close": 33.58,
-   "change": null,
-   "change_percent": null,
-   "nav": 33.29,
-   "premium_percent": 0.87,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "00859B",
-   "name": "群益0-1年美債",
-   "close": 42.11,
-   "change": null,
-   "change_percent": null,
-   "nav": 42.1518,
-   "premium_percent": -0.1,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00860B",
-   "name": "群益1-5Y投資級債",
-   "close": 39.23,
-   "change": null,
-   "change_percent": null,
-   "nav": 39.2392,
-   "premium_percent": -0.02,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
    "code": "00861",
    "name": "元大全球未來通訊",
    "close": 72.45,
    "change": -0.75,
    "change_percent": -1.02,
-   "nav": 72.93,
-   "premium_percent": -0.25,
+   "nav": 72.65,
+   "premium_percent": 0.07,
    "volume_lots": 18.0,
    "value_yi": 0.01,
    "tags": []
-  },
-  {
-   "code": "00862B",
-   "name": "中信投資級公司債",
-   "close": 30.73,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.7778,
-   "premium_percent": -0.16,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00863B",
-   "name": "中信全球電信債",
-   "close": 30.89,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.9396,
-   "premium_percent": -0.16,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00864B",
-   "name": "中信美國公債0-1",
-   "close": 47.87,
-   "change": null,
-   "change_percent": null,
-   "nav": 47.9418,
-   "premium_percent": -0.15,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券",
-    "美國"
-   ]
   },
   {
    "code": "00865B",
@@ -2739,38 +1775,10 @@
    "close": 51.4,
    "change": 0.05,
    "change_percent": 0.1,
-   "nav": 51.3575,
-   "premium_percent": -0.21,
+   "nav": 51.2542,
+   "premium_percent": -0.01,
    "volume_lots": 1949.3,
    "value_yi": 1.0,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00867B",
-   "name": "台新15年期（以上）A-BBB美元電信債券ETF基金（原名稱：新光15年期（以上）A-BBB美元電信債券ETF基金）",
-   "close": 29.91,
-   "change": null,
-   "change_percent": null,
-   "nav": 30.06,
-   "premium_percent": -0.51,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00870B",
-   "name": "元大15年EM主權債",
-   "close": 27.29,
-   "change": null,
-   "change_percent": null,
-   "nav": 27.4575,
-   "premium_percent": -0.61,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "債券"
    ]
@@ -2781,8 +1789,8 @@
    "close": 67.2,
    "change": -0.55,
    "change_percent": -0.81,
-   "nav": 68.23,
-   "premium_percent": 1.42,
+   "nav": 68.12,
+   "premium_percent": 1.59,
    "volume_lots": 653.1,
    "value_yi": 0.44,
    "tags": []
@@ -2793,22 +1801,10 @@
    "close": 67.4,
    "change": -1.6,
    "change_percent": -2.32,
-   "nav": 68.29,
-   "premium_percent": -0.13,
+   "nav": 67.95,
+   "premium_percent": 0.29,
    "volume_lots": 50.0,
    "value_yi": 0.03,
-   "tags": []
-  },
-  {
-   "code": "00877",
-   "name": "復華中國5G",
-   "close": 24.3,
-   "change": null,
-   "change_percent": null,
-   "nav": 24.46,
-   "premium_percent": -0.65,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": []
   },
   {
@@ -2817,8 +1813,8 @@
    "close": 26.79,
    "change": -0.68,
    "change_percent": -2.48,
-   "nav": 27.24,
-   "premium_percent": 0.18,
+   "nav": 27.14,
+   "premium_percent": 0.33,
    "volume_lots": 101655.0,
    "value_yi": 27.55,
    "tags": [
@@ -2831,8 +1827,8 @@
    "close": 36.82,
    "change": -1.06,
    "change_percent": -2.8,
-   "nav": 36.36,
-   "premium_percent": 0.03,
+   "nav": 36.35,
+   "premium_percent": 0.06,
    "volume_lots": 16614.2,
    "value_yi": 6.14,
    "tags": []
@@ -2843,26 +1839,12 @@
    "close": 15.32,
    "change": 0.41,
    "change_percent": 2.75,
-   "nav": 15.38,
-   "premium_percent": -0.52,
+   "nav": 15.34,
+   "premium_percent": -0.26,
    "volume_lots": 8932.4,
    "value_yi": 1.37,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00884B",
-   "name": "中信低碳新興債",
-   "close": 28.48,
-   "change": null,
-   "change_percent": null,
-   "nav": 28.4764,
-   "premium_percent": 0.01,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -2871,63 +1853,11 @@
    "close": 17.11,
    "change": -0.09,
    "change_percent": -0.52,
-   "nav": 17.19,
-   "premium_percent": -0.7,
+   "nav": 17.14,
+   "premium_percent": -0.47,
    "volume_lots": 1342.1,
    "value_yi": 0.23,
    "tags": []
-  },
-  {
-   "code": "00886",
-   "name": "永豐美國科技",
-   "close": 45.98,
-   "change": null,
-   "change_percent": null,
-   "nav": 45.27,
-   "premium_percent": 1.57,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "00887",
-   "name": "永豐中國科技50大",
-   "close": 12.95,
-   "change": null,
-   "change_percent": null,
-   "nav": 13.04,
-   "premium_percent": -0.69,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": []
-  },
-  {
-   "code": "00888",
-   "name": "永豐台灣ESG",
-   "close": 24.92,
-   "change": null,
-   "change_percent": null,
-   "nav": 24.89,
-   "premium_percent": 0.12,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": []
-  },
-  {
-   "code": "00890B",
-   "name": "凱基ESG BBB債15+",
-   "close": 31.43,
-   "change": null,
-   "change_percent": null,
-   "nav": 31.53,
-   "premium_percent": -0.32,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00891",
@@ -2935,8 +1865,8 @@
    "close": 25.57,
    "change": -0.69,
    "change_percent": -2.63,
-   "nav": 26.42,
-   "premium_percent": 0.23,
+   "nav": 26.45,
+   "premium_percent": 0.19,
    "volume_lots": 13267.5,
    "value_yi": 3.42,
    "tags": []
@@ -2947,8 +1877,8 @@
    "close": 26.73,
    "change": -1.04,
    "change_percent": -3.75,
-   "nav": 27.95,
-   "premium_percent": 0.0,
+   "nav": 28.01,
+   "premium_percent": 0.07,
    "volume_lots": 6926.4,
    "value_yi": 1.86,
    "tags": []
@@ -2959,8 +1889,8 @@
    "close": 36.06,
    "change": -0.36,
    "change_percent": -0.99,
-   "nav": 35.93,
-   "premium_percent": 1.14,
+   "nav": 35.84,
+   "premium_percent": 1.28,
    "volume_lots": 371.1,
    "value_yi": 0.13,
    "tags": []
@@ -2971,8 +1901,8 @@
    "close": 33.1,
    "change": -0.78,
    "change_percent": -2.3,
-   "nav": 34.17,
-   "premium_percent": -0.09,
+   "nav": 34.13,
+   "premium_percent": 0.03,
    "volume_lots": 776.0,
    "value_yi": 0.26,
    "tags": []
@@ -2983,8 +1913,8 @@
    "close": 40.7,
    "change": -0.51,
    "change_percent": -1.24,
-   "nav": 40.25,
-   "premium_percent": 0.99,
+   "nav": 40.2,
+   "premium_percent": 1.12,
    "volume_lots": 152.1,
    "value_yi": 0.06,
    "tags": []
@@ -2995,8 +1925,8 @@
    "close": 20.59,
    "change": -0.5,
    "change_percent": -2.37,
-   "nav": 21.05,
-   "premium_percent": -0.52,
+   "nav": 21.02,
+   "premium_percent": -0.38,
    "volume_lots": 2238.3,
    "value_yi": 0.46,
    "tags": []
@@ -3007,8 +1937,8 @@
    "close": 13.49,
    "change": -0.15,
    "change_percent": -1.1,
-   "nav": 13.32,
-   "premium_percent": 0.53,
+   "nav": 13.3,
+   "premium_percent": 0.68,
    "volume_lots": 741.2,
    "value_yi": 0.1,
    "tags": []
@@ -3019,8 +1949,8 @@
    "close": 10.5,
    "change": -0.01,
    "change_percent": -0.1,
-   "nav": 10.54,
-   "premium_percent": -0.38,
+   "nav": 10.51,
+   "premium_percent": -0.1,
    "volume_lots": 344.9,
    "value_yi": 0.04,
    "tags": []
@@ -3031,8 +1961,8 @@
    "close": 20.63,
    "change": 0.09,
    "change_percent": 0.44,
-   "nav": 20.72,
-   "premium_percent": -0.58,
+   "nav": 20.68,
+   "premium_percent": -0.39,
    "volume_lots": 23.4,
    "value_yi": 0.0,
    "tags": []
@@ -3043,8 +1973,8 @@
    "close": 16.05,
    "change": -0.35,
    "change_percent": -2.13,
-   "nav": 16.17,
-   "premium_percent": -0.4,
+   "nav": 16.1,
+   "premium_percent": -0.28,
    "volume_lots": 1807.4,
    "value_yi": 0.29,
    "tags": [
@@ -3057,8 +1987,8 @@
    "close": 26.7,
    "change": -0.8,
    "change_percent": -2.91,
-   "nav": 27.8,
-   "premium_percent": -0.22,
+   "nav": 27.79,
+   "premium_percent": -0.14,
    "volume_lots": 682.1,
    "value_yi": 0.18,
    "tags": []
@@ -3069,8 +1999,8 @@
    "close": 10.53,
    "change": -0.07,
    "change_percent": -0.66,
-   "nav": 10.72,
-   "premium_percent": -0.19,
+   "nav": 10.66,
+   "premium_percent": 0.56,
    "volume_lots": 243.7,
    "value_yi": 0.03,
    "tags": []
@@ -3081,8 +2011,8 @@
    "close": 16.76,
    "change": -0.21,
    "change_percent": -1.24,
-   "nav": 16.46,
-   "premium_percent": 1.15,
+   "nav": 16.45,
+   "premium_percent": 1.22,
    "volume_lots": 243.5,
    "value_yi": 0.04,
    "tags": []
@@ -3093,8 +2023,8 @@
    "close": 29.13,
    "change": -0.73,
    "change_percent": -2.44,
-   "nav": 30.17,
-   "premium_percent": 0.25,
+   "nav": 30.22,
+   "premium_percent": 0.09,
    "volume_lots": 668.6,
    "value_yi": 0.2,
    "tags": []
@@ -3105,8 +2035,8 @@
    "close": 19.42,
    "change": -0.58,
    "change_percent": -2.9,
-   "nav": 19.93,
-   "premium_percent": -0.05,
+   "nav": 19.9,
+   "premium_percent": 0.45,
    "volume_lots": 858.3,
    "value_yi": 0.17,
    "tags": []
@@ -3117,8 +2047,8 @@
    "close": 15.74,
    "change": -0.44,
    "change_percent": -2.72,
-   "nav": 15.84,
-   "premium_percent": 0.0,
+   "nav": 15.8,
+   "premium_percent": 0.44,
    "volume_lots": 620.9,
    "value_yi": 0.1,
    "tags": [
@@ -3131,8 +2061,8 @@
    "close": 15.04,
    "change": 0.1,
    "change_percent": 0.67,
-   "nav": 14.91,
-   "premium_percent": 0.13,
+   "nav": 14.89,
+   "premium_percent": 0.2,
    "volume_lots": 194.3,
    "value_yi": 0.03,
    "tags": [
@@ -3145,8 +2075,8 @@
    "close": 26.8,
    "change": -0.94,
    "change_percent": -3.39,
-   "nav": 26.43,
-   "premium_percent": 1.36,
+   "nav": 26.37,
+   "premium_percent": 1.52,
    "volume_lots": 1380.8,
    "value_yi": 0.37,
    "tags": []
@@ -3157,8 +2087,8 @@
    "close": 48.39,
    "change": -0.51,
    "change_percent": -1.04,
-   "nav": 48.4782,
-   "premium_percent": -0.76,
+   "nav": 48.2834,
+   "premium_percent": -0.19,
    "volume_lots": 360.0,
    "value_yi": 0.17,
    "tags": []
@@ -3169,8 +2099,8 @@
    "close": 41.12,
    "change": -0.93,
    "change_percent": -2.21,
-   "nav": 40.57,
-   "premium_percent": 1.87,
+   "nav": 40.47,
+   "premium_percent": 2.13,
    "volume_lots": 50.5,
    "value_yi": 0.02,
    "tags": []
@@ -3181,8 +2111,8 @@
    "close": 24.62,
    "change": -0.83,
    "change_percent": -3.26,
-   "nav": 25.28,
-   "premium_percent": 0.16,
+   "nav": 25.32,
+   "premium_percent": 0.0,
    "volume_lots": 337.4,
    "value_yi": 0.08,
    "tags": []
@@ -3193,8 +2123,8 @@
    "close": 34.0,
    "change": -0.8,
    "change_percent": -2.3,
-   "nav": 35.31,
-   "premium_percent": -0.03,
+   "nav": 35.35,
+   "premium_percent": 0.0,
    "volume_lots": 296.9,
    "value_yi": 0.1,
    "tags": []
@@ -3205,8 +2135,8 @@
    "close": 27.34,
    "change": -0.6,
    "change_percent": -2.15,
-   "nav": 27.26,
-   "premium_percent": -0.22,
+   "nav": 27.14,
+   "premium_percent": -0.29,
    "volume_lots": 2011.1,
    "value_yi": 0.55,
    "tags": [
@@ -3219,8 +2149,8 @@
    "close": 26.84,
    "change": -0.2,
    "change_percent": -0.74,
-   "nav": 26.38,
-   "premium_percent": 0.64,
+   "nav": 26.32,
+   "premium_percent": 0.72,
    "volume_lots": 183.9,
    "value_yi": 0.05,
    "tags": []
@@ -3231,8 +2161,8 @@
    "close": 22.27,
    "change": -0.29,
    "change_percent": -1.29,
-   "nav": 21.71,
-   "premium_percent": 1.34,
+   "nav": 21.69,
+   "premium_percent": 1.43,
    "volume_lots": 323.3,
    "value_yi": 0.07,
    "tags": []
@@ -3243,8 +2173,8 @@
    "close": 27.88,
    "change": -0.69,
    "change_percent": -2.42,
-   "nav": 28.35,
-   "premium_percent": 0.18,
+   "nav": 28.23,
+   "premium_percent": 0.35,
    "volume_lots": 67388.0,
    "value_yi": 18.91,
    "tags": []
@@ -3255,8 +2185,8 @@
    "close": 25.96,
    "change": -0.54,
    "change_percent": -2.04,
-   "nav": 24.86,
-   "premium_percent": 0.08,
+   "nav": 24.79,
+   "premium_percent": 0.12,
    "volume_lots": 330142.3,
    "value_yi": 86.04,
    "tags": [
@@ -3269,8 +2199,8 @@
    "close": 20.72,
    "change": 0.03,
    "change_percent": 0.14,
-   "nav": 20.95,
-   "premium_percent": 0.14,
+   "nav": 20.9,
+   "premium_percent": 0.38,
    "volume_lots": 37.3,
    "value_yi": 0.01,
    "tags": []
@@ -3281,8 +2211,8 @@
    "close": 19.39,
    "change": -0.42,
    "change_percent": -2.12,
-   "nav": 18.97,
-   "premium_percent": -0.47,
+   "nav": 18.89,
+   "premium_percent": -0.21,
    "volume_lots": 671.1,
    "value_yi": 0.13,
    "tags": []
@@ -3293,8 +2223,8 @@
    "close": 30.8,
    "change": -0.72,
    "change_percent": -2.28,
-   "nav": 31.48,
-   "premium_percent": 0.06,
+   "nav": 31.46,
+   "premium_percent": 0.13,
    "volume_lots": 9012.4,
    "value_yi": 2.79,
    "tags": []
@@ -3305,8 +2235,8 @@
    "close": 30.46,
    "change": -0.79,
    "change_percent": -2.53,
-   "nav": 31.16,
-   "premium_percent": 0.29,
+   "nav": 31.13,
+   "premium_percent": 0.1,
    "volume_lots": 2195.9,
    "value_yi": 0.67,
    "tags": []
@@ -3317,8 +2247,8 @@
    "close": 30.14,
    "change": -0.23,
    "change_percent": -0.76,
-   "nav": 29.72,
-   "premium_percent": 0.44,
+   "nav": 29.67,
+   "premium_percent": 0.67,
    "volume_lots": 983.0,
    "value_yi": 0.29,
    "tags": []
@@ -3329,8 +2259,8 @@
    "close": 25.8,
    "change": -0.28,
    "change_percent": -1.07,
-   "nav": 23.72,
-   "premium_percent": -0.59,
+   "nav": 23.62,
+   "premium_percent": -0.17,
    "volume_lots": 3718.0,
    "value_yi": 0.96,
    "tags": []
@@ -3341,22 +2271,10 @@
    "close": 26.3,
    "change": -0.72,
    "change_percent": -2.66,
-   "nav": 27.37,
-   "premium_percent": 0.4,
+   "nav": 27.45,
+   "premium_percent": 0.0,
    "volume_lots": 12467.2,
    "value_yi": 3.29,
-   "tags": []
-  },
-  {
-   "code": "00928",
-   "name": "中信上櫃ESG30",
-   "close": 21.28,
-   "change": null,
-   "change_percent": null,
-   "nav": 21.4,
-   "premium_percent": -0.56,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": []
   },
   {
@@ -3365,8 +2283,8 @@
    "close": 21.68,
    "change": -0.42,
    "change_percent": -1.9,
-   "nav": 22.3,
-   "premium_percent": 0.27,
+   "nav": 22.31,
+   "premium_percent": 0.49,
    "volume_lots": 42803.4,
    "value_yi": 9.32,
    "tags": [
@@ -3380,25 +2298,11 @@
    "change": -0.27,
    "change_percent": -1.34,
    "nav": 20.3,
-   "premium_percent": -0.54,
+   "premium_percent": -0.59,
    "volume_lots": 606.6,
    "value_yi": 0.12,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00931B",
-   "name": "統一美債20年",
-   "close": 13.62,
-   "change": null,
-   "change_percent": null,
-   "nav": 13.63,
-   "premium_percent": -0.15,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -3407,26 +2311,12 @@
    "close": 14.7,
    "change": -0.29,
    "change_percent": -1.93,
-   "nav": 14.86,
-   "premium_percent": -0.34,
+   "nav": 14.84,
+   "premium_percent": -0.2,
    "volume_lots": 28.1,
    "value_yi": 0.0,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00933B",
-   "name": "國泰10Y+金融債(基金之配息來源可能為收益平準金)",
-   "close": 15.8,
-   "change": null,
-   "change_percent": null,
-   "nav": 15.8392,
-   "premium_percent": -0.25,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -3435,8 +2325,8 @@
    "close": 24.41,
    "change": -0.46,
    "change_percent": -1.85,
-   "nav": 24.6,
-   "premium_percent": 0.37,
+   "nav": 24.59,
+   "premium_percent": 0.45,
    "volume_lots": 3984.0,
    "value_yi": 0.97,
    "tags": [
@@ -3449,8 +2339,8 @@
    "close": 40.92,
    "change": -1.18,
    "change_percent": -2.8,
-   "nav": 42.28,
-   "premium_percent": 0.17,
+   "nav": 42.27,
+   "premium_percent": 0.05,
    "volume_lots": 10375.6,
    "value_yi": 4.27,
    "tags": []
@@ -3461,26 +2351,12 @@
    "close": 17.41,
    "change": 0.0,
    "change_percent": 0.0,
-   "nav": 18.19,
-   "premium_percent": 0.14,
+   "nav": 18.17,
+   "premium_percent": 0.29,
    "volume_lots": 534.9,
    "value_yi": 0.09,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00937B",
-   "name": "群益ESG投等債20+",
-   "close": 14.35,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.4189,
-   "premium_percent": -0.48,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -3489,8 +2365,8 @@
    "close": 21.68,
    "change": -0.5,
    "change_percent": -2.25,
-   "nav": 21.88,
-   "premium_percent": 0.32,
+   "nav": 21.86,
+   "premium_percent": 0.14,
    "volume_lots": 215.1,
    "value_yi": 0.05,
    "tags": []
@@ -3501,8 +2377,8 @@
    "close": 19.92,
    "change": -0.53,
    "change_percent": -2.59,
-   "nav": 20.09,
-   "premium_percent": -0.2,
+   "nav": 20.02,
+   "premium_percent": 0.15,
    "volume_lots": 3142.4,
    "value_yi": 0.63,
    "tags": [
@@ -3515,8 +2391,8 @@
    "close": 10.67,
    "change": -0.21,
    "change_percent": -1.93,
-   "nav": 10.92,
-   "premium_percent": -0.55,
+   "nav": 10.89,
+   "premium_percent": 0.0,
    "volume_lots": 6539.4,
    "value_yi": 0.7,
    "tags": [
@@ -3529,26 +2405,11 @@
    "close": 21.42,
    "change": -0.3,
    "change_percent": -1.38,
-   "nav": 21.28,
-   "premium_percent": 0.56,
+   "nav": 21.22,
+   "premium_percent": 0.85,
    "volume_lots": 242.4,
    "value_yi": 0.05,
    "tags": []
-  },
-  {
-   "code": "00942B",
-   "name": "台新美國20年期以上A級公司債券ETF基金",
-   "close": 14.08,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.13,
-   "premium_percent": -0.33,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券",
-    "美國"
-   ]
   },
   {
    "code": "00943",
@@ -3556,7 +2417,7 @@
    "close": 17.51,
    "change": -0.19,
    "change_percent": -1.07,
-   "nav": 17.52,
+   "nav": 17.51,
    "premium_percent": 0.0,
    "volume_lots": 352.3,
    "value_yi": 0.06,
@@ -3570,8 +2431,8 @@
    "close": 17.69,
    "change": -0.33,
    "change_percent": -1.83,
-   "nav": 17.79,
-   "premium_percent": 0.0,
+   "nav": 17.76,
+   "premium_percent": -0.28,
    "volume_lots": 133.1,
    "value_yi": 0.02,
    "tags": [
@@ -3584,8 +2445,8 @@
    "close": 14.59,
    "change": 0.02,
    "change_percent": 0.14,
-   "nav": 14.5,
-   "premium_percent": -0.05,
+   "nav": 14.47,
+   "premium_percent": 0.22,
    "volume_lots": 2078.2,
    "value_yi": 0.3,
    "tags": [
@@ -3600,7 +2461,7 @@
    "change": -0.21,
    "change_percent": -1.73,
    "nav": 12.44,
-   "premium_percent": 0.16,
+   "premium_percent": -0.08,
    "volume_lots": 1210.2,
    "value_yi": 0.14,
    "tags": [
@@ -3613,26 +2474,11 @@
    "close": 25.6,
    "change": -0.6,
    "change_percent": -2.29,
-   "nav": 27.49,
-   "premium_percent": 0.96,
+   "nav": 27.53,
+   "premium_percent": 1.13,
    "volume_lots": 5377.0,
    "value_yi": 1.39,
    "tags": []
-  },
-  {
-   "code": "00948B",
-   "name": "中信優息投資級債",
-   "close": 9.27,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.2922,
-   "premium_percent": -0.24,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "高息",
-    "債券"
-   ]
   },
   {
    "code": "00949",
@@ -3640,25 +2486,11 @@
    "close": 19.08,
    "change": -0.03,
    "change_percent": -0.16,
-   "nav": 18.74,
-   "premium_percent": 0.27,
+   "nav": 18.66,
+   "premium_percent": 0.59,
    "volume_lots": 1297.6,
    "value_yi": 0.25,
    "tags": []
-  },
-  {
-   "code": "00950B",
-   "name": "凱基A級公司債",
-   "close": 14.02,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.04,
-   "premium_percent": -0.13,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00951",
@@ -3666,8 +2498,8 @@
    "close": 10.47,
    "change": -0.1,
    "change_percent": -0.95,
-   "nav": 10.73,
-   "premium_percent": 0.15,
+   "nav": 10.59,
+   "premium_percent": 1.64,
    "volume_lots": 962.0,
    "value_yi": 0.1,
    "tags": []
@@ -3678,8 +2510,8 @@
    "close": 12.68,
    "change": -0.24,
    "change_percent": -1.86,
-   "nav": 12.99,
-   "premium_percent": 0.23,
+   "nav": 12.98,
+   "premium_percent": 0.39,
    "volume_lots": 1014.7,
    "value_yi": 0.13,
    "tags": []
@@ -3690,8 +2522,8 @@
    "close": 9.55,
    "change": 0.0,
    "change_percent": 0.0,
-   "nav": 9.5524,
-   "premium_percent": -0.03,
+   "nav": 9.5344,
+   "premium_percent": 0.16,
    "volume_lots": 25631.6,
    "value_yi": 2.45,
    "tags": [
@@ -3704,22 +2536,10 @@
    "close": 13.21,
    "change": -0.15,
    "change_percent": -1.12,
-   "nav": 13.52,
-   "premium_percent": 0.22,
+   "nav": 13.34,
+   "premium_percent": 1.57,
    "volume_lots": 510.6,
    "value_yi": 0.07,
-   "tags": []
-  },
-  {
-   "code": "00955",
-   "name": "中信日本商社",
-   "close": 14.28,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.24,
-   "premium_percent": 0.28,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": []
   },
   {
@@ -3728,54 +2548,12 @@
    "close": 13.13,
    "change": -0.13,
    "change_percent": -0.98,
-   "nav": 12.85,
-   "premium_percent": 0.39,
+   "nav": 12.81,
+   "premium_percent": 0.7,
    "volume_lots": 435.1,
    "value_yi": 0.06,
    "tags": [
     "高息"
-   ]
-  },
-  {
-   "code": "00957B",
-   "name": "兆豐US優選投等債",
-   "close": 13.15,
-   "change": null,
-   "change_percent": null,
-   "nav": 13.2,
-   "premium_percent": -0.4,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00958B",
-   "name": "永豐ESG銀行債15+",
-   "close": 9.14,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.16,
-   "premium_percent": -0.22,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00959B",
-   "name": "大華投等美債15Y+ (本基金之配息來源可能為收益平準金)",
-   "close": 9.11,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.14,
-   "premium_percent": -0.36,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -3784,8 +2562,8 @@
    "close": 20.63,
    "change": -0.73,
    "change_percent": -3.42,
-   "nav": 20.32,
-   "premium_percent": 0.1,
+   "nav": 20.28,
+   "premium_percent": 0.25,
    "volume_lots": 419.4,
    "value_yi": 0.09,
    "tags": []
@@ -3797,7 +2575,7 @@
    "change": -0.18,
    "change_percent": -1.57,
    "nav": 11.63,
-   "premium_percent": -0.09,
+   "premium_percent": -0.17,
    "volume_lots": 3252.4,
    "value_yi": 0.37,
    "tags": [
@@ -3811,7 +2589,7 @@
    "change": 0.0,
    "change_percent": 0.0,
    "nav": 11.42,
-   "premium_percent": -0.48,
+   "premium_percent": -0.46,
    "volume_lots": 1521.1,
    "value_yi": 0.17,
    "tags": [
@@ -3824,7 +2602,7 @@
    "close": 12.06,
    "change": -0.01,
    "change_percent": -0.08,
-   "nav": 11.7,
+   "nav": 11.69,
    "premium_percent": 0.94,
    "volume_lots": 736.8,
    "value_yi": 0.09,
@@ -3838,8 +2616,8 @@
    "close": 12.76,
    "change": -0.16,
    "change_percent": -1.24,
-   "nav": 12.73,
-   "premium_percent": -0.16,
+   "nav": 12.71,
+   "premium_percent": 0.08,
    "volume_lots": 1020.9,
    "value_yi": 0.13,
    "tags": [
@@ -3852,83 +2630,11 @@
    "close": 22.92,
    "change": -0.29,
    "change_percent": -1.25,
-   "nav": 22.77,
-   "premium_percent": -0.22,
+   "nav": 22.7,
+   "premium_percent": 0.13,
    "volume_lots": 768.0,
    "value_yi": 0.18,
    "tags": []
-  },
-  {
-   "code": "00966B",
-   "name": "統一ESG投等債15+",
-   "close": 13.66,
-   "change": null,
-   "change_percent": null,
-   "nav": 13.69,
-   "premium_percent": -0.22,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00967B",
-   "name": "元大優息美債",
-   "close": 9.26,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.2839,
-   "premium_percent": -0.26,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "高息",
-    "債券"
-   ]
-  },
-  {
-   "code": "00968B",
-   "name": "元大優息投等債",
-   "close": 9.14,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.1823,
-   "premium_percent": -0.46,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "高息",
-    "債券"
-   ]
-  },
-  {
-   "code": "00969B",
-   "name": "元大零息超長美債",
-   "close": 8.51,
-   "change": null,
-   "change_percent": null,
-   "nav": 8.5135,
-   "premium_percent": -0.04,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00970B",
-   "name": "台新20年期以上BBB美元投資等級公司債ETF基金（原名稱：新光20年期以上BBB美元投資等級公司債ETF基金）",
-   "close": 9.08,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.13,
-   "premium_percent": -0.55,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
   },
   {
    "code": "00971",
@@ -3936,8 +2642,8 @@
    "close": 16.52,
    "change": -0.13,
    "change_percent": -0.78,
-   "nav": 15.27,
-   "premium_percent": 1.05,
+   "nav": 15.24,
+   "premium_percent": 1.25,
    "volume_lots": 552.8,
    "value_yi": 0.09,
    "tags": [
@@ -3950,8 +2656,8 @@
    "close": 22.11,
    "change": -0.09,
    "change_percent": -0.41,
-   "nav": 21.44,
-   "premium_percent": -0.05,
+   "nav": 21.37,
+   "premium_percent": 0.28,
    "volume_lots": 188.9,
    "value_yi": 0.04,
    "tags": [
@@ -3964,8 +2670,8 @@
    "close": 12.04,
    "change": -0.11,
    "change_percent": -0.91,
-   "nav": 11.84,
-   "premium_percent": 1.44,
+   "nav": 11.83,
+   "premium_percent": 1.52,
    "volume_lots": 571.3,
    "value_yi": 0.07,
    "tags": []
@@ -3976,8 +2682,8 @@
    "close": 10.06,
    "change": -0.13,
    "change_percent": -1.28,
-   "nav": 9.89,
-   "premium_percent": 1.52,
+   "nav": 9.88,
+   "premium_percent": 1.72,
    "volume_lots": 220.1,
    "value_yi": 0.02,
    "tags": [
@@ -3990,8 +2696,8 @@
    "close": 14.72,
    "change": -0.36,
    "change_percent": -2.39,
-   "nav": 15.0,
-   "premium_percent": -0.34,
+   "nav": 14.97,
+   "premium_percent": 0.06,
    "volume_lots": 1629.4,
    "value_yi": 0.24,
    "tags": []
@@ -4002,8 +2708,8 @@
    "close": 16.03,
    "change": -0.39,
    "change_percent": -2.38,
-   "nav": 16.21,
-   "premium_percent": 0.12,
+   "nav": 16.2,
+   "premium_percent": -0.06,
    "volume_lots": 4798.4,
    "value_yi": 0.77,
    "tags": []
@@ -4014,8 +2720,8 @@
    "close": 17.4,
    "change": -0.48,
    "change_percent": -2.68,
-   "nav": 17.86,
-   "premium_percent": 0.34,
+   "nav": 17.83,
+   "premium_percent": 0.67,
    "volume_lots": 1779.3,
    "value_yi": 0.31,
    "tags": []
@@ -4026,38 +2732,10 @@
    "close": 13.6,
    "change": 0.08,
    "change_percent": 0.59,
-   "nav": 13.47,
-   "premium_percent": 0.3,
+   "nav": 13.44,
+   "premium_percent": 0.62,
    "volume_lots": 1724.6,
    "value_yi": 0.23,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "009806",
-   "name": "台新標普500 ETF基金",
-   "close": 12.45,
-   "change": null,
-   "change_percent": null,
-   "nav": 12.49,
-   "premium_percent": -0.34,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "009807",
-   "name": "台新標普科技精選ETF基金",
-   "close": 13.96,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.05,
-   "premium_percent": -0.66,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "美國"
    ]
@@ -4068,8 +2746,8 @@
    "close": 23.94,
    "change": -0.64,
    "change_percent": -2.6,
-   "nav": 24.45,
-   "premium_percent": -0.33,
+   "nav": 24.43,
+   "premium_percent": -0.12,
    "volume_lots": 75.8,
    "value_yi": 0.02,
    "tags": []
@@ -4080,8 +2758,8 @@
    "close": 14.57,
    "change": -0.29,
    "change_percent": -1.95,
-   "nav": 14.6,
-   "premium_percent": -0.03,
+   "nav": 14.59,
+   "premium_percent": 0.03,
    "volume_lots": 123.7,
    "value_yi": 0.02,
    "tags": []
@@ -4092,54 +2770,12 @@
    "close": 15.94,
    "change": -0.57,
    "change_percent": -3.45,
-   "nav": 16.64,
-   "premium_percent": 0.06,
+   "nav": 16.63,
+   "premium_percent": 0.18,
    "volume_lots": 8518.7,
    "value_yi": 1.37,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00980B",
-   "name": "台新10年期以上特選全球BBB美元投資等級公司債券ETF基金",
-   "close": 9.22,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.26,
-   "premium_percent": -0.39,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00980D",
-   "name": "主動聯博投等入息",
-   "close": 19.55,
-   "change": null,
-   "change_percent": null,
-   "nav": 19.5309,
-   "premium_percent": 0.1,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "主動式"
-   ]
-  },
-  {
-   "code": "00980T",
-   "name": "平衡凱基美國TOP",
-   "close": 10.73,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.77,
-   "premium_percent": -0.37,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "美國"
    ]
   },
   {
@@ -4148,8 +2784,8 @@
    "close": 19.61,
    "change": -0.23,
    "change_percent": -1.16,
-   "nav": 19.22,
-   "premium_percent": 0.36,
+   "nav": 19.2,
+   "premium_percent": 0.63,
    "volume_lots": 52.3,
    "value_yi": 0.01,
    "tags": []
@@ -4160,8 +2796,8 @@
    "close": 12.33,
    "change": -0.1,
    "change_percent": -0.8,
-   "nav": 12.14,
-   "premium_percent": 0.49,
+   "nav": 12.12,
+   "premium_percent": 0.83,
    "volume_lots": 621.1,
    "value_yi": 0.08,
    "tags": [
@@ -4174,8 +2810,8 @@
    "close": 12.27,
    "change": -0.05,
    "change_percent": -0.41,
-   "nav": 12.17,
-   "premium_percent": -0.25,
+   "nav": 12.09,
+   "premium_percent": 0.58,
    "volume_lots": 143.1,
    "value_yi": 0.02,
    "tags": []
@@ -4186,38 +2822,10 @@
    "close": 10.5,
    "change": -0.1,
    "change_percent": -0.94,
-   "nav": 10.35,
-   "premium_percent": 0.11,
+   "nav": 10.33,
+   "premium_percent": 0.38,
    "volume_lots": 995.4,
    "value_yi": 0.1,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "009814",
-   "name": "富邦標普500",
-   "close": 10.67,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.58,
-   "premium_percent": 0.85,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "009815",
-   "name": "大華美國MAG7+",
-   "close": 10.23,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.09,
-   "premium_percent": 1.39,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "美國"
    ]
@@ -4228,7 +2836,7 @@
    "close": 12.51,
    "change": -0.33,
    "change_percent": -2.57,
-   "nav": 12.72,
+   "nav": 12.71,
    "premium_percent": 0.31,
    "volume_lots": 149179.0,
    "value_yi": 18.75,
@@ -4240,8 +2848,8 @@
    "close": 8.52,
    "change": 0.09,
    "change_percent": 1.07,
-   "nav": 8.49,
-   "premium_percent": -0.12,
+   "nav": 8.46,
+   "premium_percent": 0.24,
    "volume_lots": 851.9,
    "value_yi": 0.07,
    "tags": [
@@ -4254,8 +2862,8 @@
    "close": 17.45,
    "change": -0.35,
    "change_percent": -1.97,
-   "nav": 17.3,
-   "premium_percent": 0.52,
+   "nav": 17.26,
+   "premium_percent": 0.75,
    "volume_lots": 237.5,
    "value_yi": 0.04,
    "tags": []
@@ -4266,8 +2874,8 @@
    "close": 8.88,
    "change": 0.06,
    "change_percent": 0.68,
-   "nav": 8.92,
-   "premium_percent": 1.12,
+   "nav": 8.91,
+   "premium_percent": 1.23,
    "volume_lots": 3518.0,
    "value_yi": 0.31,
    "tags": []
@@ -4278,41 +2886,12 @@
    "close": 19.3,
    "change": -0.68,
    "change_percent": -3.4,
-   "nav": 19.99,
-   "premium_percent": 0.05,
+   "nav": 19.96,
+   "premium_percent": 0.45,
    "volume_lots": 215142.1,
    "value_yi": 41.84,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00981B",
-   "name": "第一金優選非投債",
-   "close": 8.94,
-   "change": null,
-   "change_percent": null,
-   "nav": 8.9348,
-   "premium_percent": 0.06,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00981D",
-   "name": "主動中信非投等債",
-   "close": 10.02,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.0374,
-   "premium_percent": -0.17,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "主動式",
-    "債券"
    ]
   },
   {
@@ -4321,8 +2900,8 @@
    "close": 11.05,
    "change": -0.01,
    "change_percent": -0.09,
-   "nav": 10.95,
-   "premium_percent": 0.0,
+   "nav": 10.94,
+   "premium_percent": 0.18,
    "volume_lots": 4569.2,
    "value_yi": 0.5,
    "tags": []
@@ -4333,8 +2912,8 @@
    "close": 9.0,
    "change": -0.03,
    "change_percent": -0.33,
-   "nav": 8.95,
-   "premium_percent": 0.45,
+   "nav": 8.93,
+   "premium_percent": 0.67,
    "volume_lots": 1710.1,
    "value_yi": 0.15,
    "tags": []
@@ -4345,34 +2924,10 @@
    "close": 10.68,
    "change": -0.13,
    "change_percent": -1.2,
-   "nav": 10.64,
-   "premium_percent": -0.38,
+   "nav": 10.6,
+   "premium_percent": 0.0,
    "volume_lots": 1297.2,
    "value_yi": 0.14,
-   "tags": []
-  },
-  {
-   "code": "009822",
-   "name": "華南永昌未來金融",
-   "close": 7.53,
-   "change": null,
-   "change_percent": null,
-   "nav": 7.52,
-   "premium_percent": 0.13,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": []
-  },
-  {
-   "code": "009823",
-   "name": "群益S&P500",
-   "close": 9.82,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.79,
-   "premium_percent": 0.31,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": []
   },
   {
@@ -4381,24 +2936,10 @@
    "close": 8.8,
    "change": -0.1,
    "change_percent": -1.12,
-   "nav": 8.72,
-   "premium_percent": 0.34,
+   "nav": 8.7,
+   "premium_percent": 0.57,
    "volume_lots": 749.7,
    "value_yi": 0.07,
-   "tags": [
-    "美國"
-   ]
-  },
-  {
-   "code": "009825",
-   "name": "聯邦美國金融創新ETF證券投資信託基金",
-   "close": 8.7,
-   "change": null,
-   "change_percent": null,
-   "nav": 8.76,
-   "premium_percent": -0.68,
-   "volume_lots": null,
-   "value_yi": null,
    "tags": [
     "美國"
    ]
@@ -4409,8 +2950,8 @@
    "close": 9.56,
    "change": -0.05,
    "change_percent": -0.52,
-   "nav": 9.38,
-   "premium_percent": 0.68,
+   "nav": 9.36,
+   "premium_percent": 0.84,
    "volume_lots": 7902.9,
    "value_yi": 0.75,
    "tags": []
@@ -4421,8 +2962,8 @@
    "close": 8.98,
    "change": 0.04,
    "change_percent": 0.45,
-   "nav": 8.88,
-   "premium_percent": 1.46,
+   "nav": 8.87,
+   "premium_percent": 1.69,
    "volume_lots": 984.8,
    "value_yi": 0.09,
    "tags": []
@@ -4433,8 +2974,8 @@
    "close": 6.08,
    "change": -0.2,
    "change_percent": -3.18,
-   "nav": 6.27,
-   "premium_percent": 0.48,
+   "nav": 6.23,
+   "premium_percent": 1.28,
    "volume_lots": 63672.9,
    "value_yi": 3.88,
    "tags": []
@@ -4445,8 +2986,8 @@
    "close": 7.89,
    "change": -0.38,
    "change_percent": -4.59,
-   "nav": 8.04,
-   "premium_percent": 0.37,
+   "nav": 7.99,
+   "premium_percent": 0.63,
    "volume_lots": 10896.4,
    "value_yi": 0.86,
    "tags": []
@@ -4457,26 +2998,12 @@
    "close": 14.58,
    "change": -0.31,
    "change_percent": -2.08,
-   "nav": 15.17,
-   "premium_percent": 0.26,
+   "nav": 15.15,
+   "premium_percent": 0.33,
    "volume_lots": 17373.8,
    "value_yi": 2.54,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00982B",
-   "name": "FT投資級債20+",
-   "close": 9.49,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.69,
-   "premium_percent": -2.09,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -4485,8 +3012,8 @@
    "close": 9.68,
    "change": 0.03,
    "change_percent": 0.31,
-   "nav": 9.6443,
-   "premium_percent": -0.15,
+   "nav": 9.6393,
+   "premium_percent": -0.1,
    "volume_lots": 1125.0,
    "value_yi": 0.11,
    "tags": [
@@ -4499,8 +3026,8 @@
    "close": 12.44,
    "change": -0.01,
    "change_percent": -0.08,
-   "nav": 12.67,
-   "premium_percent": -0.75,
+   "nav": 12.66,
+   "premium_percent": -0.64,
    "volume_lots": 4.7,
    "value_yi": 0.0,
    "tags": [
@@ -4525,8 +3052,8 @@
    "close": 8.42,
    "change": 0.0,
    "change_percent": 0.0,
-   "nav": 8.34,
-   "premium_percent": 0.84,
+   "nav": 8.32,
+   "premium_percent": 1.2,
    "volume_lots": 1186.5,
    "value_yi": 0.1,
    "tags": []
@@ -4537,7 +3064,7 @@
    "close": 9.39,
    "change": -0.12,
    "change_percent": -1.26,
-   "nav": 9.29,
+   "nav": 9.27,
    "premium_percent": -0.32,
    "volume_lots": 3285.2,
    "value_yi": 0.31,
@@ -4552,8 +3079,8 @@
    "close": 9.82,
    "change": -0.38,
    "change_percent": -3.73,
-   "nav": 10.04,
-   "premium_percent": -0.1,
+   "nav": 9.95,
+   "premium_percent": 0.7,
    "volume_lots": 2755.1,
    "value_yi": 0.27,
    "tags": []
@@ -4564,8 +3091,8 @@
    "close": 14.97,
    "change": -0.2,
    "change_percent": -1.32,
-   "nav": 14.67,
-   "premium_percent": 0.3,
+   "nav": 14.63,
+   "premium_percent": 0.63,
    "volume_lots": 1821.3,
    "value_yi": 0.27,
    "tags": [
@@ -4578,8 +3105,8 @@
    "close": 14.49,
    "change": -0.38,
    "change_percent": -2.56,
-   "nav": 14.39,
-   "premium_percent": -0.17,
+   "nav": 14.36,
+   "premium_percent": 0.1,
    "volume_lots": 335.1,
    "value_yi": 0.05,
    "tags": []
@@ -4591,25 +3118,11 @@
    "change": -0.03,
    "change_percent": -0.28,
    "nav": 10.75,
-   "premium_percent": 1.21,
+   "premium_percent": 1.4,
    "volume_lots": 130.5,
    "value_yi": 0.01,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00983B",
-   "name": "大華優利美公債20(本基金並無保證收益及配息且配息來源可能為收益平準金)",
-   "close": 15.75,
-   "change": null,
-   "change_percent": null,
-   "nav": 15.79,
-   "premium_percent": -0.23,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -4618,8 +3131,8 @@
    "close": 9.98,
    "change": 0.03,
    "change_percent": 0.3,
-   "nav": 9.8982,
-   "premium_percent": 0.12,
+   "nav": 9.8904,
+   "premium_percent": 0.2,
    "volume_lots": 480.6,
    "value_yi": 0.05,
    "tags": [
@@ -4632,7 +3145,7 @@
    "close": 11.13,
    "change": -0.32,
    "change_percent": -2.79,
-   "nav": 11.41,
+   "nav": 11.39,
    "premium_percent": 0.09,
    "volume_lots": 2874.5,
    "value_yi": 0.32,
@@ -4642,27 +3155,13 @@
    ]
   },
   {
-   "code": "00984B",
-   "name": "大華優利美A債15(本基金並無保證收益及配息且配息來源可能為收益平準金)",
-   "close": 16.07,
-   "change": null,
-   "change_percent": null,
-   "nav": 16.11,
-   "premium_percent": -0.25,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
    "code": "00984D",
    "name": "主動聯博全球非投",
    "close": 9.52,
    "change": -0.01,
    "change_percent": -0.1,
-   "nav": 9.5188,
-   "premium_percent": 0.12,
+   "nav": 9.5122,
+   "premium_percent": 0.29,
    "volume_lots": 9887.6,
    "value_yi": 0.94,
    "tags": [
@@ -4675,7 +3174,7 @@
    "close": 15.55,
    "change": -0.47,
    "change_percent": -2.93,
-   "nav": 16.23,
+   "nav": 16.24,
    "premium_percent": 0.12,
    "volume_lots": 7852.7,
    "value_yi": 1.22,
@@ -4689,26 +3188,12 @@
    "close": 10.43,
    "change": 0.01,
    "change_percent": 0.1,
-   "nav": 10.4231,
-   "premium_percent": 0.16,
+   "nav": 10.4035,
+   "premium_percent": 0.35,
    "volume_lots": 11549.3,
    "value_yi": 1.21,
    "tags": [
     "債券"
-   ]
-  },
-  {
-   "code": "00985D",
-   "name": "主動貝萊德優投等",
-   "close": 9.99,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.03,
-   "premium_percent": -0.4,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "主動式"
    ]
   },
   {
@@ -4717,41 +3202,12 @@
    "close": 12.25,
    "change": -0.07,
    "change_percent": -0.57,
-   "nav": 12.38,
-   "premium_percent": -0.6,
+   "nav": 12.33,
+   "premium_percent": -0.03,
    "volume_lots": 129.1,
    "value_yi": 0.02,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00986B",
-   "name": "FT金融債10+",
-   "close": 9.75,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.88,
-   "premium_percent": -1.29,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00986D",
-   "name": "主動復華金融債息",
-   "close": 14.44,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.43,
-   "premium_percent": 0.07,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "主動式",
-    "債券"
    ]
   },
   {
@@ -4760,41 +3216,12 @@
    "close": 10.67,
    "change": -0.28,
    "change_percent": -2.56,
-   "nav": 11.02,
-   "premium_percent": 0.27,
+   "nav": 11.01,
+   "premium_percent": 0.72,
    "volume_lots": 1118.7,
    "value_yi": 0.12,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00987B",
-   "name": "野村10+澳洲公債",
-   "close": 15.5,
-   "change": null,
-   "change_percent": null,
-   "nav": 15.47,
-   "premium_percent": 0.19,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
-   ]
-  },
-  {
-   "code": "00987D",
-   "name": "主動統一美債量化",
-   "close": 10.16,
-   "change": null,
-   "change_percent": null,
-   "nav": 10.16,
-   "premium_percent": 0.0,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "主動式",
-    "債券"
    ]
   },
   {
@@ -4803,26 +3230,12 @@
    "close": 12.14,
    "change": -0.1,
    "change_percent": -0.82,
-   "nav": 12.52,
-   "premium_percent": 0.32,
+   "nav": 12.49,
+   "premium_percent": 0.56,
    "volume_lots": 10701.8,
    "value_yi": 1.3,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00988B",
-   "name": "玉山嚴選非投債",
-   "close": 18.58,
-   "change": null,
-   "change_percent": null,
-   "nav": 18.64,
-   "premium_percent": -0.31,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -4831,27 +3244,12 @@
    "close": 14.99,
    "change": -0.07,
    "change_percent": -0.46,
-   "nav": 15.04,
-   "premium_percent": 0.5,
+   "nav": 15.02,
+   "premium_percent": 0.73,
    "volume_lots": 48.8,
    "value_yi": 0.01,
    "tags": [
     "主動式",
-    "美國"
-   ]
-  },
-  {
-   "code": "00989B",
-   "name": "台新美國優選收益非投資等級債券ETF證券投資信託基金",
-   "close": 9.78,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.8,
-   "premium_percent": -0.22,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券",
     "美國"
    ]
   },
@@ -4861,26 +3259,12 @@
    "close": 12.21,
    "change": -0.07,
    "change_percent": -0.57,
-   "nav": 12.49,
-   "premium_percent": -0.32,
+   "nav": 12.47,
+   "premium_percent": -0.16,
    "volume_lots": 32654.8,
    "value_yi": 3.96,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00990B",
-   "name": "國泰收益非投等債(基金之配息來源可能為收益平準金)",
-   "close": 9.82,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.8421,
-   "premium_percent": -0.22,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -4889,8 +3273,8 @@
    "close": 10.73,
    "change": -0.47,
    "change_percent": -4.2,
-   "nav": 11.24,
-   "premium_percent": -0.09,
+   "nav": 11.22,
+   "premium_percent": 0.18,
    "volume_lots": 63074.3,
    "value_yi": 6.84,
    "tags": [
@@ -4903,8 +3287,8 @@
    "close": 15.31,
    "change": 0.04,
    "change_percent": 0.26,
-   "nav": 15.23,
-   "premium_percent": 0.15,
+   "nav": 15.24,
+   "premium_percent": 0.08,
    "volume_lots": 88.0,
    "value_yi": 0.01,
    "tags": [
@@ -4918,26 +3302,11 @@
    "change": -0.38,
    "change_percent": -3.31,
    "nav": 11.58,
-   "premium_percent": 0.6,
+   "premium_percent": 0.78,
    "volume_lots": 54704.8,
    "value_yi": 6.13,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00992B",
-   "name": "街口特選優息非投資等級債券ETF證券投資信託基金",
-   "close": 9.88,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.86,
-   "premium_percent": 0.16,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "高息",
-    "債券"
    ]
   },
   {
@@ -4946,26 +3315,12 @@
    "close": 8.45,
    "change": -0.37,
    "change_percent": -4.2,
-   "nav": 8.83,
-   "premium_percent": 0.11,
+   "nav": 8.82,
+   "premium_percent": 0.23,
    "volume_lots": 3386.1,
    "value_yi": 0.29,
    "tags": [
     "主動式"
-   ]
-  },
-  {
-   "code": "00993B",
-   "name": "匯理A級公司債",
-   "close": 9.95,
-   "change": null,
-   "change_percent": null,
-   "nav": 9.99,
-   "premium_percent": -0.43,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "債券"
    ]
   },
   {
@@ -4974,8 +3329,8 @@
    "close": 10.87,
    "change": -0.3,
    "change_percent": -2.69,
-   "nav": 11.28,
-   "premium_percent": 0.0,
+   "nav": 11.27,
+   "premium_percent": 0.18,
    "volume_lots": 1172.6,
    "value_yi": 0.13,
    "tags": [
@@ -4988,8 +3343,8 @@
    "close": 10.95,
    "change": -0.39,
    "change_percent": -3.44,
-   "nav": 11.48,
-   "premium_percent": 0.26,
+   "nav": 11.46,
+   "premium_percent": 0.44,
    "volume_lots": 2264.1,
    "value_yi": 0.25,
    "tags": [
@@ -5002,8 +3357,8 @@
    "close": 8.43,
    "change": -0.23,
    "change_percent": -2.66,
-   "nav": 8.81,
-   "premium_percent": 0.23,
+   "nav": 8.79,
+   "premium_percent": 0.11,
    "volume_lots": 3457.2,
    "value_yi": 0.29,
    "tags": [
@@ -5016,28 +3371,13 @@
    "close": 8.67,
    "change": -0.03,
    "change_percent": -0.34,
-   "nav": 8.72,
-   "premium_percent": 0.23,
+   "nav": 8.68,
+   "premium_percent": 0.46,
    "volume_lots": 2344.3,
    "value_yi": 0.2,
    "tags": [
     "主動式",
     "美國"
-   ]
-  },
-  {
-   "code": "00998A",
-   "name": "主動復華金融股息",
-   "close": 15.1,
-   "change": null,
-   "change_percent": null,
-   "nav": 14.99,
-   "premium_percent": 0.73,
-   "volume_lots": null,
-   "value_yi": null,
-   "tags": [
-    "高息",
-    "主動式"
    ]
   },
   {
@@ -5047,7 +3387,7 @@
    "change": -0.27,
    "change_percent": -3.36,
    "nav": 7.9,
-   "premium_percent": -0.13,
+   "premium_percent": -0.38,
    "volume_lots": 3997.0,
    "value_yi": 0.31,
    "tags": [
