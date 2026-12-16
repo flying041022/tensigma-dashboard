@@ -1453,7 +1453,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-16T12:00:41+08:00",
+    "updated_at": "2026-12-16T12:30:34+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -1465,14 +1465,14 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 86.2,
-        "change_pct": 1.59
+        "price": 85.85,
+        "change_pct": 1.18
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2020.0,
-        "change_pct": 0.75
+        "price": 2010.0,
+        "change_pct": 0.25
       }
     ],
     "overnight": [],
@@ -1480,8 +1480,8 @@
       {
         "symbol": "5314",
         "name": "世紀*",
-        "price": 21.45,
-        "change_pct": -1.38,
+        "price": 21.05,
+        "change_pct": -3.22,
         "support": "20.15",
         "stop": "19.55",
         "take_profit": "22.25",
@@ -1510,8 +1510,8 @@
       {
         "symbol": "6874",
         "name": "倍力",
-        "price": 83.3,
-        "change_pct": 0.36,
+        "price": 81.6,
+        "change_pct": -1.69,
         "support": "75.1",
         "stop": "72.8",
         "take_profit": "85.6",
@@ -1520,8 +1520,8 @@
       {
         "symbol": "2374",
         "name": "佳能",
-        "price": 53.9,
-        "change_pct": -1.46,
+        "price": 53.7,
+        "change_pct": -1.83,
         "support": "52.7",
         "stop": "51.1",
         "take_profit": "56.4",
@@ -1530,8 +1530,8 @@
       {
         "symbol": "3718",
         "name": "中光電投控",
-        "price": 45.4,
-        "change_pct": -1.09,
+        "price": 44.7,
+        "change_pct": -2.61,
         "support": "42.75",
         "stop": "41.5",
         "take_profit": "47",
@@ -1550,8 +1550,8 @@
       {
         "symbol": "1215",
         "name": "卜蜂",
-        "price": 104.5,
-        "change_pct": -0.95,
+        "price": 104.0,
+        "change_pct": -1.42,
         "support": "103.5",
         "stop": "100.5",
         "take_profit": "107",
@@ -1560,8 +1560,8 @@
       {
         "symbol": "6416",
         "name": "瑞祺電通",
-        "price": 151.5,
-        "change_pct": 5.21,
+        "price": 146.0,
+        "change_pct": 1.39,
         "support": "130.5",
         "stop": "126.5",
         "take_profit": "152",
@@ -1570,8 +1570,8 @@
       {
         "symbol": "6620",
         "name": "漢達",
-        "price": 93.8,
-        "change_pct": 1.19,
+        "price": 94.0,
+        "change_pct": 1.4,
         "support": "85.1",
         "stop": "82.5",
         "take_profit": "96.6",
@@ -1580,8 +1580,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 69.2,
-        "change_pct": 2.82,
+        "price": 69.0,
+        "change_pct": 2.53,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1590,8 +1590,8 @@
       {
         "symbol": "00969B",
         "name": "元大零息超長美債",
-        "price": 8.51,
-        "change_pct": -0.23,
+        "price": 8.5,
+        "change_pct": -0.35,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1600,8 +1600,8 @@
       {
         "symbol": "00931B",
         "name": "統一美債20年",
-        "price": 13.62,
-        "change_pct": 0.0,
+        "price": 13.61,
+        "change_pct": -0.07,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1629,8 +1629,8 @@
       }
     ],
     "very_short": {
-      "stance": "偏多",
-      "score_pct": 0.52,
+      "stance": "中性",
+      "score_pct": 0.06,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
