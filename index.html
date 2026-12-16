@@ -41,7 +41,7 @@ button.act{background:var(--accent);color:#fff;border:0;border-radius:8px;paddin
 .empty{text-align:center;padding:36px 16px;color:var(--muted)}
 footer{color:var(--muted);font-size:13px;padding:12px 4px 32px}
 .rec-sub{color:var(--muted);font-size:13px}
-@media(max-width:560px){.conclusion{font-size:16px}table{font-size:13px}}
+@media(max-width:560px){.conclusion{font-size:16px}table{font-size:13px;min-width:0}th,td{white-space:normal;padding:6px 4px}.card{padding:12px}.wrap{padding:8px}h1{font-size:22px}}
 </style>
 </head>
 <body>
@@ -61,6 +61,8 @@ const sign=v=>v==null?"flat":v>0?"up":v<0?"down":"flat";
 const toList=v=>Array.isArray(v)?v.map(x=>String(x).trim()).filter(Boolean)
   :typeof v==="string"?v.split(/\n+/).map(x=>x.replace(/^\s*(?:[-*•]|\d+[.、)])\s*/,"").trim()).filter(x=>x&&x!=="---"):[];
 const stanceMap={bullish:["偏多","b-bull"],bearish:["偏空","b-bear"],neutral:["中性","b-neu"]};
+const SECTOR_NAMES={"01": "水泥工業", "02": "食品工業", "03": "塑膠工業", "04": "紡織纖維", "05": "電機機械", "06": "電器電纜", "07": "化學工業", "08": "玻璃陶瓷", "09": "造紙工業", "10": "鋼鐵工業", "11": "橡膠工業", "12": "汽車工業", "13": "電子工業", "14": "建材營造", "15": "航運業", "16": "觀光餐旅", "17": "金融保險", "18": "貿易百貨", "19": "綜合", "20": "其他", "21": "化學工業", "22": "生技醫療", "23": "油電燃氣", "24": "半導體", "25": "電腦及週邊設備", "26": "光電業", "27": "通信網路", "28": "電子零組件", "29": "電子通路", "30": "資訊服務", "31": "其他電子", "32": "文化創意", "33": "農業科技", "34": "電子商務", "35": "綠能環保", "36": "數位雲端", "37": "運動休閒", "38": "居家生活", "91": "存託憑證"};
+const secName=s=>SECTOR_NAMES[String(s).padStart(2,"0")]||s;
 const store={};let tab="brief";
 const TABS=[["brief","盤前早報"],["trend","趨勢推薦"],["etf","ETF選股"],["dividend","配息"],["sector","類股流向"],
 ["institutional","法人"],["margin","融資榜"],["candidates","候選池"],["news","大盤新聞"],["personal","個人專區"]];
@@ -271,11 +273,11 @@ function viewSector(){
   const inflow=rows.filter(s=>s.share_change_pt!=null).slice().sort((a,b)=>b.share_change_pt-a.share_change_pt).slice(0,3);
   const outflow=rows.filter(s=>s.share_change_pt!=null).slice().sort((a,b)=>a.share_change_pt-b.share_change_pt).slice(0,3);
   let h='<section class="card"><h2>類股資金流向</h2>'+metaLine(d);
-  if(inflow.length)h+=`<p>流入前三：${inflow.map(s=>`${esc(s.sector)} <span class="up">+${num(s.share_change_pt)}pt</span>`).join("・")}<br>流出前三：${outflow.map(s=>`${esc(s.sector)} <span class="down">${num(s.share_change_pt)}pt</span>`).join("・")}</p>`;
+  if(inflow.length)h+=`<p>流入前三：${inflow.map(s=>`${esc(secName(s.sector))} <span class="up">+${num(s.share_change_pt)}pt</span>`).join("・")}<br>流出前三：${outflow.map(s=>`${esc(secName(s.sector))} <span class="down">${num(s.share_change_pt)}pt</span>`).join("・")}</p>`;
   else h+='<p class="muted">流向變化需累積兩天以上快照，明日起顯示。</p>';
   const maxS=Math.max(...rows.map(s=>s.share_percent||0),0.01);
   h+='<table><tr><th>類股</th><th>成交值占比</th><th>占比變化</th><th>漲跌幅</th><th>融資增減(張)</th><th>成交值(億)</th></tr>';
-  for(const s of rows)h+=`<tr><td>${esc(s.sector)}</td><td>${num(s.share_percent)}%<div class="bar"><i style="width:${Math.round(s.share_percent/maxS*100)}%"></i></div></td>
+  for(const s of rows)h+=`<tr><td>${esc(secName(s.sector))}</td><td>${num(s.share_percent)}%<div class="bar"><i style="width:${Math.round(s.share_percent/maxS*100)}%"></i></div></td>
     <td class="${sign(s.share_change_pt)}">${s.share_change_pt==null?"—":(s.share_change_pt>0?"+":"")+num(s.share_change_pt)+"pt"}</td>
     <td class="${sign(s.change_percent)}">${pct(s.change_percent)}</td>
     <td class="${sign(s.margin_change_lots)}">${s.margin_change_lots==null?"—":num(s.margin_change_lots,0)}</td><td>${num(s.value_yi,0)}</td></tr>`;
@@ -294,7 +296,7 @@ function viewInstitutional(){
     +table("買超前 20",d[instKey+"_buy_top"])+table("賣超前 20",d[instKey+"_sell_top"]);
   if(d.sector_net_lots&&d.sector_net_lots.length)
     h+='<h3>類股法人淨買賣（張）</h3><table><tr><th>類股</th><th>合計淨買賣</th></tr>'
-      +d.sector_net_lots.map(s=>`<tr><td>${esc(s.sector)}</td><td class="${sign(s.total_lots)}">${num(s.total_lots,0)}</td></tr>`).join("")+"</table>";
+      +d.sector_net_lots.map(s=>`<tr><td>${esc(secName(s.sector))}</td><td class="${sign(s.total_lots)}">${num(s.total_lots,0)}</td></tr>`).join("")+"</table>";
   return h+"</section>";
 }
 let marginKey="margin_increase_top";

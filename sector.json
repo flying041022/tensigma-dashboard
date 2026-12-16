@@ -5,7 +5,7 @@
  "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史由本檔累積。非投資建議。",
  "sectors": [
   {
-   "sector": "24",
+   "sector": "半導體",
    "share_percent": 35.48,
    "value_yi": 2021.6,
    "change_percent": -2.55,
@@ -17,7 +17,7 @@
    ]
   },
   {
-   "sector": "28",
+   "sector": "電子零組件",
    "share_percent": 22.34,
    "value_yi": 1273.0,
    "change_percent": -3.44,
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "sector": "25",
+   "sector": "電腦及週邊設備",
    "share_percent": 5.74,
    "value_yi": 327.0,
    "change_percent": -2.54,
@@ -41,7 +41,7 @@
    ]
   },
   {
-   "sector": "27",
+   "sector": "通信網路",
    "share_percent": 4.22,
    "value_yi": 240.5,
    "change_percent": 0.12,
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "sector": "31",
+   "sector": "其他電子",
    "share_percent": 3.91,
    "value_yi": 222.6,
    "change_percent": -2.54,
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "sector": "17",
+   "sector": "金融保險",
    "share_percent": 3.56,
    "value_yi": 202.7,
    "change_percent": -2.88,
@@ -89,7 +89,7 @@
    ]
   },
   {
-   "sector": "26",
+   "sector": "光電業",
    "share_percent": 3.18,
    "value_yi": 181.3,
    "change_percent": -0.27,
@@ -101,7 +101,7 @@
    ]
   },
   {
-   "sector": "03",
+   "sector": "塑膠工業",
    "share_percent": 3.13,
    "value_yi": 178.4,
    "change_percent": -6.97,
@@ -113,7 +113,7 @@
    ]
   },
   {
-   "sector": "05",
+   "sector": "電機機械",
    "share_percent": 2.47,
    "value_yi": 140.5,
    "change_percent": -3.25,
@@ -125,7 +125,7 @@
    ]
   },
   {
-   "sector": "36",
+   "sector": "數位雲端",
    "share_percent": 2.23,
    "value_yi": 127.1,
    "change_percent": 2.2,
@@ -137,7 +137,7 @@
    ]
   },
   {
-   "sector": "30",
+   "sector": "資訊服務",
    "share_percent": 2.13,
    "value_yi": 121.1,
    "change_percent": 2.4,
@@ -149,7 +149,7 @@
    ]
   },
   {
-   "sector": "08",
+   "sector": "玻璃陶瓷",
    "share_percent": 1.89,
    "value_yi": 107.4,
    "change_percent": -6.37,
@@ -161,7 +161,7 @@
    ]
   },
   {
-   "sector": "15",
+   "sector": "航運業",
    "share_percent": 1.8,
    "value_yi": 102.8,
    "change_percent": -1.6,
@@ -173,7 +173,7 @@
    ]
   },
   {
-   "sector": "22",
+   "sector": "生技醫療",
    "share_percent": 1.03,
    "value_yi": 58.5,
    "change_percent": -0.92,
@@ -185,7 +185,7 @@
    ]
   },
   {
-   "sector": "29",
+   "sector": "電子通路",
    "share_percent": 0.45,
    "value_yi": 25.7,
    "change_percent": -1.11,
@@ -197,7 +197,7 @@
    ]
   },
   {
-   "sector": "20",
+   "sector": "其他",
    "share_percent": 0.39,
    "value_yi": 22.0,
    "change_percent": 0.58,
@@ -209,7 +209,7 @@
    ]
   },
   {
-   "sector": "23",
+   "sector": "油電燃氣",
    "share_percent": 0.28,
    "value_yi": 15.7,
    "change_percent": -2.92,
@@ -221,7 +221,7 @@
    ]
   },
   {
-   "sector": "04",
+   "sector": "紡織纖維",
    "share_percent": 0.25,
    "value_yi": 14.4,
    "change_percent": -2.2,
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "sector": "21",
+   "sector": "化學工業",
    "share_percent": 0.25,
    "value_yi": 14.3,
    "change_percent": -3.17,
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "sector": "10",
+   "sector": "鋼鐵工業",
    "share_percent": 0.23,
    "value_yi": 13.2,
    "change_percent": -1.38,
@@ -257,7 +257,7 @@
    ]
   },
   {
-   "sector": "14",
+   "sector": "建材營造",
    "share_percent": 0.17,
    "value_yi": 9.9,
    "change_percent": -1.09,
@@ -269,7 +269,7 @@
    ]
   },
   {
-   "sector": "12",
+   "sector": "汽車工業",
    "share_percent": 0.16,
    "value_yi": 9.2,
    "change_percent": 0.19,
@@ -281,7 +281,7 @@
    ]
   },
   {
-   "sector": "01",
+   "sector": "水泥工業",
    "share_percent": 0.15,
    "value_yi": 8.3,
    "change_percent": -1.61,
@@ -293,7 +293,7 @@
    ]
   },
   {
-   "sector": "35",
+   "sector": "綠能環保",
    "share_percent": 0.15,
    "value_yi": 8.8,
    "change_percent": -0.02,
@@ -305,7 +305,7 @@
    ]
   },
   {
-   "sector": "02",
+   "sector": "食品工業",
    "share_percent": 0.14,
    "value_yi": 7.9,
    "change_percent": 0.16,
@@ -317,7 +317,7 @@
    ]
   },
   {
-   "sector": "37",
+   "sector": "運動休閒",
    "share_percent": 0.12,
    "value_yi": 7.1,
    "change_percent": -4.43,
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "sector": "18",
+   "sector": "貿易百貨",
    "share_percent": 0.08,
    "value_yi": 4.4,
    "change_percent": -0.18,
@@ -341,7 +341,7 @@
    ]
   },
   {
-   "sector": "06",
+   "sector": "電器電纜",
    "share_percent": 0.07,
    "value_yi": 4.0,
    "change_percent": -1.91,
@@ -353,7 +353,7 @@
    ]
   },
   {
-   "sector": "38",
+   "sector": "居家生活",
    "share_percent": 0.04,
    "value_yi": 2.0,
    "change_percent": -4.86,
@@ -365,7 +365,7 @@
    ]
   },
   {
-   "sector": "11",
+   "sector": "橡膠工業",
    "share_percent": 0.04,
    "value_yi": 2.2,
    "change_percent": -1.63,
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "sector": "16",
+   "sector": "觀光餐旅",
    "share_percent": 0.02,
    "value_yi": 1.4,
    "change_percent": -0.74,
@@ -389,7 +389,7 @@
    ]
   },
   {
-   "sector": "09",
+   "sector": "造紙工業",
    "share_percent": 0.01,
    "value_yi": 0.8,
    "change_percent": -0.4,
@@ -401,7 +401,7 @@
    ]
   },
   {
-   "sector": "91",
+   "sector": "存託憑證",
    "share_percent": 0.01,
    "value_yi": 0.6,
    "change_percent": -2.01,
