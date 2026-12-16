@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:08:14+08:00",
+ "generated_at": "2026-12-17T05:56:24+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -21,6 +21,78 @@
   }
  ],
  "items": [
+  {
+   "title": "路透：SpaceX與博通合作開發AI晶片　減少依賴輝達",
+   "link": "https://www.cna.com.tw/news/aopl/202612170012.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 05:27:16 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "法國重推未滿15歲社群禁令　擬最快明年4月實施",
+   "link": "https://www.cna.com.tw/news/aopl/202612170011.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 04:39:13 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "桃色醜聞衝擊輝達股價　黃仁勳身家蒸發逾3兆",
+   "link": "https://www.cna.com.tw/news/aopl/202612170010.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 03:47:10 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "造林碳權提前交貨　巴西新創Mombak逆勢拓展客源",
+   "link": "https://www.cna.com.tw/news/ait/202612170009.aspx",
+   "source": "中央社科技",
+   "published_at": "Thu, 17 Dec 2026 03:43:08 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美警方追捕遭竊曳引車　尋獲價值66億輝達晶片",
+   "link": "https://www.cna.com.tw/news/aopl/202612170008.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 02:52:05 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "Fed高官示警AI融資風險　恐致市場崩跌及信貸緊縮",
+   "link": "https://www.cna.com.tw/news/aopl/202612170007.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 02:12:03 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "市場憂AI前景　歐股收跌",
+   "link": "https://www.cna.com.tw/news/afe/202612170006.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 02:05:00 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美參議員追查輝達晶片是否流入中國　台灣等10國列入調查",
+   "link": "https://www.cna.com.tw/news/aopl/202612170005.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 01:55:58 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "義大利加入各國行列禁兒少使用社媒　全球狀況一覽",
+   "link": "https://www.cna.com.tw/news/aopl/202612170004.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 01:28:55 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "美4州聯手告美中AI巨頭　OpenAI、阿里巴巴列被告",
    "link": "https://www.cna.com.tw/news/aopl/202612170003.aspx",
@@ -262,34 +334,10 @@
    "keyword": null
   },
   {
-   "title": "115年下半年電價不調整　經部支持民生電價凍漲至117年1月",
-   "link": "https://www.cna.com.tw/news/afe/202612160338.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 19:59:15 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "鄭麗文赴台中會談　盧秀燕：相見愉快互相打氣",
    "link": "https://www.cna.com.tw/news/aipl/202612160336.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 16 Dec 2026 19:44:10 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中信金宣布310億併購安泰銀　明年3/12召開股東會通過",
-   "link": "https://www.cna.com.tw/news/afe/202612160335.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 19:40:08 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台日簽署3項合作備忘錄　深化產業合作及通關便捷化",
-   "link": "https://www.cna.com.tw/news/afe/202612160331.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 19:32:00 +0800",
    "level": null,
    "keyword": null
   },
@@ -450,54 +498,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612160272.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 16 Dec 2026 17:28:54 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "G20領袖AI監管看法分歧　習推北京框架歐陸促合作",
-   "link": "https://www.cna.com.tw/news/aopl/202612160269.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 17:26:47 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "路透：浪潮遭美列黑名單仍供貨　字節跳動取得40億美元運算設備",
-   "link": "https://www.cna.com.tw/news/aopl/202612160268.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 17:24:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "英國11月CPI年增率維持3.6%　外界預期央行將升息",
-   "link": "https://www.cna.com.tw/news/aopl/202612160256.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 17:23:20 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "李在明預定12/18會晤川普　商討強化韓美同盟等議題",
-   "link": "https://www.cna.com.tw/news/aopl/202612160251.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 17:15:10 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "雲林斗六市長選舉驗票　藍綠票數差距拉近",
-   "link": "https://www.cna.com.tw/news/aipl/202612160245.aspx",
-   "source": "中央社政治",
-   "published_at": "Wed, 16 Dec 2026 17:07:57 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "評價雙城論壇  陸委會：中共未停止對台武力威嚇",
-   "link": "https://www.cna.com.tw/news/acn/202612160243.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Wed, 16 Dec 2026 17:06:53 +0800",
    "level": null,
    "keyword": null
   }
