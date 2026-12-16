@@ -1,8 +1,8 @@
 name: public-data
 
-# 產生公開版資料 JSON（etfs/dividends/sector/institutional/margin/candidates）
+# 產生公開版資料 JSON（etfs/dividends/sector/institutional/margin/candidates/news/calendar）
 # 排程為 UTC，換算台北時間（UTC+8）：
-#   23:40 UTC 前一日 = 台北 07:40（配息/ETF，週一至週五台北）
+#   23:40 UTC 前一日 = 台北 07:40（配息/ETF/法說行事曆，週一至週五台北）
 #   07:20 UTC = 台北 15:20（類股）
 #   08:40 UTC = 台北 16:40（法人）
 #   13:50 UTC = 台北 21:50（融資/候選池）
@@ -46,7 +46,7 @@ jobs:
             echo "only=" >> "$GITHUB_OUTPUT"
           else
             case "${{ github.event.schedule }}" in
-              "40 23 * * 0-4") echo "only=etfs,dividends,news" >> "$GITHUB_OUTPUT" ;;
+              "40 23 * * 0-4") echo "only=etfs,dividends,calendar,news" >> "$GITHUB_OUTPUT" ;;
               "20 7 * * 1-5")  echo "only=sector,news" >> "$GITHUB_OUTPUT" ;;
               "40 8 * * 1-5")  echo "only=institutional,news" >> "$GITHUB_OUTPUT" ;;
               "50 13 * * 1-5") echo "only=margin,candidates,etfs,news" >> "$GITHUB_OUTPUT" ;;
@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add etfs.json dividends.json sector.json institutional.json margin.json candidates.json news.json 2>/dev/null || true
+          git add etfs.json dividends.json sector.json institutional.json margin.json candidates.json news.json calendar.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "無變更，不 commit"
           else
