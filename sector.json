@@ -1,0 +1,454 @@
+{
+ "generated_at": "2026-12-16T11:29:42+08:00",
+ "data_date": "2026-12-15",
+ "source": "證交所 STOCK_DAY_ALL 依產業別彙總",
+ "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史由本檔累積。非投資建議。",
+ "sectors": [
+  {
+   "sector": "24",
+   "share_percent": 35.48,
+   "value_yi": 2021.6,
+   "change_percent": -2.55,
+   "margin_change_lots": 3258.0,
+   "stocks": 96,
+   "share_change_pt": null,
+   "share_history": [
+    35.48
+   ]
+  },
+  {
+   "sector": "28",
+   "share_percent": 22.34,
+   "value_yi": 1273.0,
+   "change_percent": -3.44,
+   "margin_change_lots": -3565.0,
+   "stocks": 102,
+   "share_change_pt": null,
+   "share_history": [
+    22.34
+   ]
+  },
+  {
+   "sector": "25",
+   "share_percent": 5.74,
+   "value_yi": 327.0,
+   "change_percent": -2.54,
+   "margin_change_lots": -188.0,
+   "stocks": 65,
+   "share_change_pt": null,
+   "share_history": [
+    5.74
+   ]
+  },
+  {
+   "sector": "27",
+   "share_percent": 4.22,
+   "value_yi": 240.5,
+   "change_percent": 0.12,
+   "margin_change_lots": -246.0,
+   "stocks": 47,
+   "share_change_pt": null,
+   "share_history": [
+    4.22
+   ]
+  },
+  {
+   "sector": "31",
+   "share_percent": 3.91,
+   "value_yi": 222.6,
+   "change_percent": -2.54,
+   "margin_change_lots": -413.0,
+   "stocks": 46,
+   "share_change_pt": null,
+   "share_history": [
+    3.91
+   ]
+  },
+  {
+   "sector": "其他",
+   "share_percent": 3.88,
+   "value_yi": 221.0,
+   "change_percent": -2.4,
+   "margin_change_lots": 4078.0,
+   "stocks": 8,
+   "share_change_pt": null,
+   "share_history": [
+    3.88
+   ]
+  },
+  {
+   "sector": "17",
+   "share_percent": 3.56,
+   "value_yi": 202.7,
+   "change_percent": -2.88,
+   "margin_change_lots": -173.0,
+   "stocks": 31,
+   "share_change_pt": null,
+   "share_history": [
+    3.56
+   ]
+  },
+  {
+   "sector": "26",
+   "share_percent": 3.18,
+   "value_yi": 181.3,
+   "change_percent": -0.27,
+   "margin_change_lots": -3058.0,
+   "stocks": 68,
+   "share_change_pt": null,
+   "share_history": [
+    3.18
+   ]
+  },
+  {
+   "sector": "03",
+   "share_percent": 3.13,
+   "value_yi": 178.4,
+   "change_percent": -6.97,
+   "margin_change_lots": -2813.0,
+   "stocks": 21,
+   "share_change_pt": null,
+   "share_history": [
+    3.13
+   ]
+  },
+  {
+   "sector": "05",
+   "share_percent": 2.47,
+   "value_yi": 140.5,
+   "change_percent": -3.25,
+   "margin_change_lots": 322.0,
+   "stocks": 49,
+   "share_change_pt": null,
+   "share_history": [
+    2.47
+   ]
+  },
+  {
+   "sector": "36",
+   "share_percent": 2.23,
+   "value_yi": 127.1,
+   "change_percent": 2.2,
+   "margin_change_lots": 310.0,
+   "stocks": 13,
+   "share_change_pt": null,
+   "share_history": [
+    2.23
+   ]
+  },
+  {
+   "sector": "30",
+   "share_percent": 2.13,
+   "value_yi": 121.1,
+   "change_percent": 2.4,
+   "margin_change_lots": 802.0,
+   "stocks": 11,
+   "share_change_pt": null,
+   "share_history": [
+    2.13
+   ]
+  },
+  {
+   "sector": "08",
+   "share_percent": 1.89,
+   "value_yi": 107.4,
+   "change_percent": -6.37,
+   "margin_change_lots": 4337.0,
+   "stocks": 5,
+   "share_change_pt": null,
+   "share_history": [
+    1.89
+   ]
+  },
+  {
+   "sector": "15",
+   "share_percent": 1.8,
+   "value_yi": 102.8,
+   "change_percent": -1.6,
+   "margin_change_lots": 3274.0,
+   "stocks": 28,
+   "share_change_pt": null,
+   "share_history": [
+    1.8
+   ]
+  },
+  {
+   "sector": "22",
+   "share_percent": 1.03,
+   "value_yi": 58.5,
+   "change_percent": -0.92,
+   "margin_change_lots": -892.0,
+   "stocks": 62,
+   "share_change_pt": null,
+   "share_history": [
+    1.03
+   ]
+  },
+  {
+   "sector": "29",
+   "share_percent": 0.45,
+   "value_yi": 25.7,
+   "change_percent": -1.11,
+   "margin_change_lots": -173.0,
+   "stocks": 22,
+   "share_change_pt": null,
+   "share_history": [
+    0.45
+   ]
+  },
+  {
+   "sector": "20",
+   "share_percent": 0.39,
+   "value_yi": 22.0,
+   "change_percent": 0.58,
+   "margin_change_lots": -704.0,
+   "stocks": 52,
+   "share_change_pt": null,
+   "share_history": [
+    0.39
+   ]
+  },
+  {
+   "sector": "23",
+   "share_percent": 0.28,
+   "value_yi": 15.7,
+   "change_percent": -2.92,
+   "margin_change_lots": -277.0,
+   "stocks": 9,
+   "share_change_pt": null,
+   "share_history": [
+    0.28
+   ]
+  },
+  {
+   "sector": "04",
+   "share_percent": 0.25,
+   "value_yi": 14.4,
+   "change_percent": -2.2,
+   "margin_change_lots": -597.0,
+   "stocks": 42,
+   "share_change_pt": null,
+   "share_history": [
+    0.25
+   ]
+  },
+  {
+   "sector": "21",
+   "share_percent": 0.25,
+   "value_yi": 14.3,
+   "change_percent": -3.17,
+   "margin_change_lots": -2941.0,
+   "stocks": 28,
+   "share_change_pt": null,
+   "share_history": [
+    0.25
+   ]
+  },
+  {
+   "sector": "10",
+   "share_percent": 0.23,
+   "value_yi": 13.2,
+   "change_percent": -1.38,
+   "margin_change_lots": 153.0,
+   "stocks": 31,
+   "share_change_pt": null,
+   "share_history": [
+    0.23
+   ]
+  },
+  {
+   "sector": "14",
+   "share_percent": 0.17,
+   "value_yi": 9.9,
+   "change_percent": -1.09,
+   "margin_change_lots": 28.0,
+   "stocks": 54,
+   "share_change_pt": null,
+   "share_history": [
+    0.17
+   ]
+  },
+  {
+   "sector": "12",
+   "share_percent": 0.16,
+   "value_yi": 9.2,
+   "change_percent": 0.19,
+   "margin_change_lots": 461.0,
+   "stocks": 43,
+   "share_change_pt": null,
+   "share_history": [
+    0.16
+   ]
+  },
+  {
+   "sector": "01",
+   "share_percent": 0.15,
+   "value_yi": 8.3,
+   "change_percent": -1.61,
+   "margin_change_lots": -543.0,
+   "stocks": 7,
+   "share_change_pt": null,
+   "share_history": [
+    0.15
+   ]
+  },
+  {
+   "sector": "35",
+   "share_percent": 0.15,
+   "value_yi": 8.8,
+   "change_percent": -0.02,
+   "margin_change_lots": 97.0,
+   "stocks": 27,
+   "share_change_pt": null,
+   "share_history": [
+    0.15
+   ]
+  },
+  {
+   "sector": "02",
+   "share_percent": 0.14,
+   "value_yi": 7.9,
+   "change_percent": 0.16,
+   "margin_change_lots": 36.0,
+   "stocks": 24,
+   "share_change_pt": null,
+   "share_history": [
+    0.14
+   ]
+  },
+  {
+   "sector": "37",
+   "share_percent": 0.12,
+   "value_yi": 7.1,
+   "change_percent": -4.43,
+   "margin_change_lots": 412.0,
+   "stocks": 18,
+   "share_change_pt": null,
+   "share_history": [
+    0.12
+   ]
+  },
+  {
+   "sector": "18",
+   "share_percent": 0.08,
+   "value_yi": 4.4,
+   "change_percent": -0.18,
+   "margin_change_lots": 412.0,
+   "stocks": 18,
+   "share_change_pt": null,
+   "share_history": [
+    0.08
+   ]
+  },
+  {
+   "sector": "06",
+   "share_percent": 0.07,
+   "value_yi": 4.0,
+   "change_percent": -1.91,
+   "margin_change_lots": -326.0,
+   "stocks": 16,
+   "share_change_pt": null,
+   "share_history": [
+    0.07
+   ]
+  },
+  {
+   "sector": "38",
+   "share_percent": 0.04,
+   "value_yi": 2.0,
+   "change_percent": -4.86,
+   "margin_change_lots": 8.0,
+   "stocks": 12,
+   "share_change_pt": null,
+   "share_history": [
+    0.04
+   ]
+  },
+  {
+   "sector": "11",
+   "share_percent": 0.04,
+   "value_yi": 2.2,
+   "change_percent": -1.63,
+   "margin_change_lots": -85.0,
+   "stocks": 11,
+   "share_change_pt": null,
+   "share_history": [
+    0.04
+   ]
+  },
+  {
+   "sector": "16",
+   "share_percent": 0.02,
+   "value_yi": 1.4,
+   "change_percent": -0.74,
+   "margin_change_lots": 24.0,
+   "stocks": 19,
+   "share_change_pt": null,
+   "share_history": [
+    0.02
+   ]
+  },
+  {
+   "sector": "09",
+   "share_percent": 0.01,
+   "value_yi": 0.8,
+   "change_percent": -0.4,
+   "margin_change_lots": -671.0,
+   "stocks": 7,
+   "share_change_pt": null,
+   "share_history": [
+    0.01
+   ]
+  },
+  {
+   "sector": "91",
+   "share_percent": 0.01,
+   "value_yi": 0.6,
+   "change_percent": -2.01,
+   "margin_change_lots": -18.0,
+   "stocks": 4,
+   "share_change_pt": null,
+   "share_history": [
+    0.01
+   ]
+  }
+ ],
+ "history": {
+  "2026-12-15": {
+   "其他": 3.88,
+   "01": 0.15,
+   "02": 0.14,
+   "03": 3.13,
+   "14": 0.17,
+   "12": 0.16,
+   "20": 0.39,
+   "04": 0.25,
+   "37": 0.12,
+   "28": 22.34,
+   "05": 2.47,
+   "06": 0.07,
+   "22": 1.03,
+   "21": 0.25,
+   "08": 1.89,
+   "09": 0.01,
+   "10": 0.23,
+   "38": 0.04,
+   "35": 0.15,
+   "11": 0.04,
+   "15": 1.8,
+   "25": 5.74,
+   "24": 35.48,
+   "31": 3.91,
+   "27": 4.22,
+   "26": 3.18,
+   "29": 0.45,
+   "30": 2.13,
+   "23": 0.28,
+   "16": 0.02,
+   "17": 3.56,
+   "18": 0.08,
+   "36": 2.23,
+   "91": 0.01
+  }
+ }
+}
