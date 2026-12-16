@@ -19,6 +19,8 @@ on:
     - cron: "20 7 * * 1-5"    # 台北 15:20
     - cron: "40 8 * * 1-5"    # 台北 16:40
     - cron: "50 13 * * 1-5"   # 台北 21:50
+    - cron: "40 0 * * 1-5"    # 台北 08:40 新聞
+    - cron: "40 4 * * 1-5"    # 台北 12:40 新聞
 
 permissions:
   contents: write
@@ -44,10 +46,12 @@ jobs:
             echo "only=" >> "$GITHUB_OUTPUT"
           else
             case "${{ github.event.schedule }}" in
-              "40 23 * * 0-4") echo "only=etfs,dividends" >> "$GITHUB_OUTPUT" ;;
-              "20 7 * * 1-5")  echo "only=sector" >> "$GITHUB_OUTPUT" ;;
-              "40 8 * * 1-5")  echo "only=institutional" >> "$GITHUB_OUTPUT" ;;
-              "50 13 * * 1-5") echo "only=margin,candidates,etfs" >> "$GITHUB_OUTPUT" ;;
+              "40 23 * * 0-4") echo "only=etfs,dividends,news" >> "$GITHUB_OUTPUT" ;;
+              "20 7 * * 1-5")  echo "only=sector,news" >> "$GITHUB_OUTPUT" ;;
+              "40 8 * * 1-5")  echo "only=institutional,news" >> "$GITHUB_OUTPUT" ;;
+              "50 13 * * 1-5") echo "only=margin,candidates,etfs,news" >> "$GITHUB_OUTPUT" ;;
+              "40 0 * * 1-5")  echo "only=news" >> "$GITHUB_OUTPUT" ;;
+              "40 4 * * 1-5")  echo "only=news" >> "$GITHUB_OUTPUT" ;;
               *) echo "only=" >> "$GITHUB_OUTPUT" ;;
             esac
           fi
@@ -57,7 +61,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add etfs.json dividends.json sector.json institutional.json margin.json candidates.json 2>/dev/null || true
+          git add etfs.json dividends.json sector.json institutional.json margin.json candidates.json news.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "無變更，不 commit"
           else
