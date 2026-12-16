@@ -8,6 +8,9 @@
 - institutional.json 三大法人買賣超日報 T86
 - margin.json        融資融券 MI_MARGN（歷史存檔算連續增加）
 - candidates.json    融資榜/連增/ETF折溢價異常彙整（格式相容 TenSigma fetch_candidates）
+- news.json          中央社 RSS＋突發關鍵字標記（重大/留意）
+- calendar.json      法說會行事曆（證交所重大訊息 OpenAPI 第12款，上市）
+歷史回填：sector/margin/institutional 以日期參數抓近 6 個交易日補歷史快照。
 
 抓不到的項目保留舊檔不覆寫；整支永遠 exit 0，避免排程因單一來源失敗而紅燈。
 用法：python3 scripts/generate_public_data.py [--only etfs,dividends] [--out .]
@@ -83,6 +86,16 @@ def read_old(out, name):
             return json.load(f)
     except Exception:
         return None
+
+def recent_weekdays(end_iso, n=10):
+    """由 end_iso（含）往前 n 個平日日期字串（新到舊），供歷史回填試抓。"""
+    d = datetime.fromisoformat(end_iso).date() if end_iso else datetime.now(TAIPEI).date()
+    out = []
+    while len(out) < n:
+        if d.weekday() < 5:
+            out.append(d.isoformat())
+        d -= timedelta(days=1)
+    return out
 
 # ---------- 共用基礎資料 ----------
 _cache = {}
@@ -223,10 +236,12 @@ def gen_dividends(out):
     return dedup
 
 # ---------- margin.json（sector/candidates 共用） ----------
-def margin_rows():
-    if "margin" in _cache:
-        return _cache["margin"]
-    j = fetch_json("https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?selectType=ALL&response=json")
+def margin_rows(date_iso=None):
+    cache_key = "margin" if date_iso is None else f"margin_{date_iso}"
+    if cache_key in _cache:
+        return _cache[cache_key]
+    date_q = f"date={date_iso.replace('-', '')}&" if date_iso else ""
+    j = fetch_json(f"https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?{date_q}selectType=ALL&response=json")
     table = None
     for t in j.get("tables", []):
         if any(f in ("證券代號","代號") for f in t.get("fields", [])):
@@ -258,8 +273,8 @@ def margin_rows():
         rows.append({"code": code, "name": str(r[i_name]).strip(),
                      "margin_prev": num(r[i_m_prev]), "margin_balance": num(r[i_m_today]),
                      "short_prev": num(r[i_s_prev]), "short_balance": num(r[i_s_today])})
-    _cache["margin"] = (rows, roc_date(j.get("date")))
-    return _cache["margin"]
+    _cache[cache_key] = (rows, roc_date(j.get("date")))
+    return _cache[cache_key]
 
 def gen_margin(out):
     rows, data_date = margin_rows()
@@ -267,6 +282,16 @@ def gen_margin(out):
     old = read_old(out, "margin.json") or {}
     history = old.get("history") or {}
     history[data_date] = {r["code"]: r["margin_balance"] for r in rows}
+    # 歷史回填：近 6 個交易日 MI_MARGN（已有的日期不重抓）
+    for d in recent_weekdays(data_date, 9):
+        if d in history or len(history) >= 7:
+            continue
+        try:
+            hrows, hdate = margin_rows(d)
+            if hdate and hdate not in history and hrows:
+                history[hdate] = {r["code"]: r["margin_balance"] for r in hrows}
+        except Exception as e:
+            print(f"[warn] margin backfill {d}: {e}")
     for d in sorted(history)[:-10]:
         del history[d]
     dates = sorted(history)
@@ -295,7 +320,7 @@ def gen_margin(out):
     write_json(out, "margin.json", {
         "generated_at": now_iso(), "data_date": data_date,
         "source": "證交所融資融券 MI_MARGN（上市）",
-        "note": "單位：張。連續增加天數由本檔歷史快照計算，累積越多天越準。非投資建議。",
+        "note": "單位：張。連續增加天數由近 7 個交易日歷史回填＋每日快照計算。非投資建議。",
         "margin_increase_top": top("margin_change"), "margin_decrease_top": top("margin_change", False),
         "short_increase_top": top("short_change"), "short_decrease_top": top("short_change", False),
         "streak_5d": sorted([r for r in enriched if r["margin_streak_up"] >= 5],
@@ -345,6 +370,33 @@ def gen_sector(out):
                         "margin_change_lots": margin_by_sector.get(a["sector"]),
                         "stocks": a["stocks"]})
     history[data_date] = {s["sector"]: s["share_percent"] for s in sectors}
+    # 歷史回填：近 6 個交易日 MI_INDEX 每日收盤行情依產業別彙總占比
+    for d in recent_weekdays(data_date, 9):
+        if d in history or len(history) >= 7:
+            continue
+        try:
+            j = fetch_json(f"https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date={d.replace('-', '')}&type=ALLBUT0999&response=json")
+            hdate = roc_date(j.get("date"))
+            table = next((t for t in j.get("tables", [])
+                          if "每日收盤行情" in (t.get("title") or "")), None)
+            if not hdate or hdate in history or not table:
+                continue
+            fields = table.get("fields", [])
+            i_code = fields.index("證券代號"); i_val = fields.index("成交金額")
+            hagg, htotal = {}, 0.0
+            for r in table.get("data", []):
+                code = str(r[i_code]).strip()
+                if not re.match(r"^\d{4}$", code):
+                    continue
+                v = num(r[i_val]) or 0
+                if v <= 0:
+                    continue
+                sec = ind.get(code, "其他")
+                hagg[sec] = hagg.get(sec, 0.0) + v; htotal += v
+            if htotal > 0:
+                history[hdate] = {k: round(v / htotal * 100, 2) for k, v in hagg.items()}
+        except Exception as e:
+            print(f"[warn] sector backfill {d}: {e}")
     for d in sorted(history)[:-10]:
         del history[d]
     dates = sorted(history)
@@ -356,13 +408,18 @@ def gen_sector(out):
     write_json(out, "sector.json", {
         "generated_at": now_iso(), "data_date": data_date,
         "source": "證交所 STOCK_DAY_ALL 依產業別彙總",
-        "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史由本檔累積。非投資建議。",
+        "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史近 7 個交易日回填＋每日累積。非投資建議。",
         "sectors": sectors, "history": history})
     return sectors
 
 # ---------- institutional.json ----------
+def t86_rows(date_iso=None):
+    date_q = f"date={date_iso.replace('-', '')}&" if date_iso else ""
+    j = fetch_json(f"https://www.twse.com.tw/rwd/zh/fund/T86?{date_q}selectType=ALL&response=json")
+    return j
+
 def gen_institutional(out):
-    j = fetch_json("https://www.twse.com.tw/rwd/zh/fund/T86?selectType=ALL&response=json")
+    j = t86_rows()
     fields, data = j.get("fields", []), j.get("data", [])
     if not data:
         raise RuntimeError("T86 無資料")
@@ -401,6 +458,50 @@ def gen_institutional(out):
                      "dealer_lots": dealer, "total_lots": lots(i_total),
                      "close": num(row.get("ClosingPrice")), "change_percent": change_pct(row),
                      "sector": ind.get(code)})
+    # 連續買賣天數：近 6 個交易日 T86 回填（外資/投信/合計同向連續）
+    data_date = roc_date(j.get("date"))
+    hist = {data_date: {r["code"]: r for r in rows}}
+    for d in recent_weekdays(data_date, 9):
+        if d in hist or len(hist) >= 7:
+            continue
+        try:
+            hj = t86_rows(d)
+            hdate = roc_date(hj.get("date"))
+            hf, hdata = hj.get("fields", []), hj.get("data", [])
+            if not hdate or hdate in hist or not hdata:
+                continue
+            def hfind(*keys):
+                return next((i for i, f in enumerate(hf) if all(k in f for k in keys)), None)
+            hc = hfind("證券代號")
+            hfi = next((i for i, f in enumerate(hf) if f.startswith(("外陸資買賣超", "外資買賣超"))), None)
+            hti, htot = hfind("投信", "買賣超"), hfind("三大法人", "買賣超")
+            hmap = {}
+            for r in hdata:
+                def hlots(i):
+                    v = num(r[i]) if i is not None else None
+                    return round(v / 1000) if v is not None else None
+                hmap[str(r[hc]).strip()] = {"foreign_lots": hlots(hfi),
+                                            "trust_lots": hlots(hti), "total_lots": hlots(htot)}
+            hist[hdate] = hmap
+        except Exception as e:
+            print(f"[warn] institutional backfill {d}: {e}")
+    hdates = sorted(hist)
+    def streak(code, key):
+        vals = [hist[d].get(code, {}).get(key) for d in hdates]
+        if not vals or vals[-1] in (None, 0):
+            return 0
+        sign_v = 1 if vals[-1] > 0 else -1
+        n = 0
+        for v in reversed(vals):
+            if v is not None and v * sign_v > 0:
+                n += 1
+            else:
+                break
+        return n * sign_v
+    for r in rows:
+        r["foreign_streak"] = streak(r["code"], "foreign_lots")
+        r["trust_streak"] = streak(r["code"], "trust_lots")
+        r["total_streak"] = streak(r["code"], "total_lots")
     def top(key, reverse=True, n=20):
         return sorted([r for r in rows if r[key] is not None], key=lambda r: r[key], reverse=reverse)[:n]
     sector_net = {}
@@ -410,7 +511,7 @@ def gen_institutional(out):
     write_json(out, "institutional.json", {
         "generated_at": now_iso(), "data_date": roc_date(j.get("date")),
         "source": "證交所三大法人買賣超日報 T86（上市）",
-        "note": "單位：張。非投資建議。",
+        "note": "單位：張；連續天數為近 7 個交易日同向買賣超（負數＝連續賣超）。非投資建議。",
         "foreign_buy_top": top("foreign_lots"), "foreign_sell_top": top("foreign_lots", False),
         "trust_buy_top": top("trust_lots"), "trust_sell_top": top("trust_lots", False),
         "dealer_buy_top": top("dealer_lots"), "dealer_sell_top": top("dealer_lots", False),
@@ -456,8 +557,12 @@ def gen_candidates(out, margin_enriched=None, margin_date=None, etfs=None):
 GENERATORS = {"etfs": gen_etfs, "dividends": gen_dividends, "sector": gen_sector,
               "institutional": gen_institutional, "margin": gen_margin}
 
+NEWS_MAJOR = ["關稅", "制裁", "戰爭", "央行升息", "央行降息", "聯準會升息", "聯準會降息",
+              "熔斷", "台積電法說", "國安基金"]
+NEWS_WATCH = ["外資大賣", "匯率急貶", "油價急漲", "美股期貨大跌"]
+
 def gen_news(out):
-    """中央社財經 RSS 新聞標題。"""
+    """中央社財經 RSS 新聞標題＋突發關鍵字標記。"""
     import xml.etree.ElementTree as ET
     items = []
     for url, src in [("https://feeds.feedburner.com/rsscna/finance", "中央社財經"),
@@ -474,23 +579,76 @@ def gen_news(out):
             print("news fetch fail", url, e)
     seen, uniq = set(), []
     for i in items:
-        if i["title"] not in seen:
-            seen.add(i["title"]); uniq.append(i)
+        if i["title"] in seen:
+            continue
+        seen.add(i["title"])
+        i["level"], i["keyword"] = None, None
+        for kw in NEWS_MAJOR:
+            if kw in i["title"]:
+                i["level"], i["keyword"] = "major", kw; break
+        if i["level"] is None:
+            for kw in NEWS_WATCH:
+                if kw in i["title"]:
+                    i["level"], i["keyword"] = "watch", kw; break
+        uniq.append(i)
     if not uniq:
         return False
-    write_json(out, "news.json", {"generated_at": now_iso(), "source": "中央社 RSS",
-                                  "note": "標題連結至原文。非投資建議。", "items": uniq[:40]})
+    uniq = uniq[:40]
+    write_json(out, "news.json", {
+        "generated_at": now_iso(), "source": "中央社 RSS",
+        "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
+        "alerts": [i for i in uniq if i["level"]],
+        "items": uniq})
     return True
 
 
+def gen_calendar(out):
+    """法說會行事曆：證交所重大訊息 OpenAPI（上市）第 12 款法人說明會公告。
+    公告會滾動下架，故與舊 calendar.json 合併保留未來場次。"""
+    rows = fetch_json("https://openapi.twse.com.tw/v1/opendata/t187ap04_L")
+    today = datetime.now(TAIPEI).date().isoformat()
+    events = {}
+    old = read_old(out, "calendar.json") or {}
+    for e in old.get("events", []):
+        if e.get("date", "") >= today:
+            events[(e["code"], e["date"], e.get("time", ""))] = e
+    for r in rows:
+        if "第12款" not in str(r.get("符合條款", "")):
+            continue
+        desc = str(r.get("說明", ""))
+        m_date = re.search(r"召開法人說明會之日期：\s*(\d{2,3})/(\d{1,2})/(\d{1,2})", desc)
+        if not m_date:
+            continue
+        date = f"{int(m_date.group(1)) + 1911}-{int(m_date.group(2)):02d}-{int(m_date.group(3)):02d}"
+        if date < today:
+            continue
+        m_time = re.search(r"召開法人說明會之時間：\s*(\d{1,2})\s*時\s*(\d{1,2})\s*分", desc)
+        m_place = re.search(r"召開法人說明會之地點：\s*([^\r\n]+)", desc)
+        code = str(r.get("公司代號", "")).strip()
+        ev = {"code": code, "name": str(r.get("公司名稱", "")).strip(),
+              "date": date,
+              "time": f"{int(m_time.group(1)):02d}:{int(m_time.group(2)):02d}" if m_time else "",
+              "place": m_place.group(1).strip() if m_place else "",
+              "title": str(r.get("主旨 ", r.get("主旨", ""))).strip()}
+        events[(code, date, ev["time"])] = ev
+    lst = sorted(events.values(), key=lambda e: (e["date"], e["time"], e["code"]))
+    write_json(out, "calendar.json", {
+        "generated_at": now_iso(), "data_date": today,
+        "source": "證交所重大訊息 OpenAPI 第12款（上市）",
+        "note": "法說會公告彙整，實際時間地點以公司公告為準；僅上市，上櫃未含。非投資建議。",
+        "events": lst})
+    return lst
+
+GENERATORS["calendar"] = gen_calendar
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates,news")
+    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates,news,calendar")
     ap.add_argument("--out", default=".")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     only = [s.strip() for s in args.only.split(",") if s.strip()] or \
-        ["etfs", "dividends", "sector", "institutional", "margin", "candidates", "news"]
+        ["etfs", "dividends", "sector", "institutional", "margin", "candidates", "news", "calendar"]
     results = {}
     for name in only:
         if name in ("candidates", "news"):
