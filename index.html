@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>股市winwinwin｜公開版</title>
 <style>
-:root{--bg:#0f1419;--card:#1a222c;--line:#2b3745;--text:#e8eef4;--muted:#9fb0c0;--red:#ff5a5a;--green:#2ecc71;--gold:#f5c542;--accent:#4da3ff}
+:root{--bg:#f4f6f8;--card:#ffffff;--line:#dde3ea;--text:#1c2733;--muted:#66788a;--red:#d92d20;--green:#12805c;--gold:#b7791f;--accent:#1668c4}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.6}
 .wrap{max-width:980px;margin:0 auto;padding:14px}
@@ -21,7 +21,7 @@ ul{margin:6px 0;padding-left:20px}
 .risk{border-left:4px solid var(--gold);background:rgba(245,197,66,.08);padding:10px 14px;border-radius:8px;margin-top:10px}
 .alert{border-left:4px solid var(--red);background:rgba(255,90,90,.08);padding:10px 14px;border-radius:8px;margin:8px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.stat{background:rgba(255,255,255,.04);border-radius:10px;padding:10px 12px}
+.stat{background:rgba(20,40,60,.04);border-radius:10px;padding:10px 12px}
 .stat .k{color:var(--muted);font-size:13px}.stat .v{font-size:20px;font-weight:700}
 .up{color:var(--red)}.down{color:var(--green)}.flat,.muted{color:var(--muted)}
 table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
@@ -32,11 +32,11 @@ th{color:var(--muted);font-weight:500;font-size:13px}
 .b-bear{background:rgba(46,204,113,.15);color:var(--green)}
 .b-neu{background:rgba(159,176,192,.18);color:var(--muted)}
 .b-warn{background:rgba(245,197,66,.18);color:var(--gold)}
-.pill{background:rgba(255,255,255,.05);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px;margin:0 4px 6px 0}
+.pill{background:rgba(20,40,60,.05);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px;margin:0 4px 6px 0}
 .pill.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-input,select,textarea{background:#0f1419;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:15px;margin:0 6px 8px 0}
+input,select,textarea{background:#fff;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:15px;margin:0 6px 8px 0}
 button.act{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 16px;font-size:15px;cursor:pointer}
-.bar{height:10px;background:rgba(255,255,255,.07);border-radius:5px;min-width:90px}
+.bar{height:10px;background:rgba(20,40,60,.08);border-radius:5px;min-width:90px}
 .bar i{display:block;height:100%;background:var(--gold);border-radius:5px}
 .empty{text-align:center;padding:36px 16px;color:var(--muted)}
 footer{color:var(--muted);font-size:13px;padding:12px 4px 32px}
@@ -157,10 +157,11 @@ function viewTrend(){
   return h;
 }
 function viewNews(){
-  const d=store.dashboard;if(!d)return notReady("大盤新聞");
-  let h='<section class="card"><h2>重要新聞</h2>';
-  if(d.news&&d.news.length)h+="<ul>"+d.news.map(n=>typeof n==="string"?`<li>${esc(n)}</li>`:`<li>${esc(n.title||"")}<span class="muted"> ${esc(n.source||"")}</span></li>`).join("")+"</ul>";
-  else h+='<p class="muted">新聞資料尚未產出（TenSigma 早報未附新聞欄位時顯示此訊息）。</p>';
+  const nd=store.news;const items=(nd&&nd.items)||(store.dashboard&&store.dashboard.news)||[];
+  let h='<section class="card"><h2>大盤新聞</h2>';
+  if(nd)h+=`<p class="muted">來源：${esc(nd.source||"")}・更新 ${esc((nd.generated_at||"").slice(0,16).replace("T"," "))}</p>`;
+  if(items.length)h+="<ul>"+items.map(n=>typeof n==="string"?`<li>${esc(n)}</li>`:`<li>${n.link?`<a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title||"")}</a>`:esc(n.title||"")}<span class="muted"> ${esc(n.source||"")} ${esc((n.published_at||"").slice(5,16))}</span></li>`).join("")+"</ul>";
+  else h+='<p class="muted">新聞資料尚未產出。</p>';
   return h+"</section>";
 }
 
@@ -359,7 +360,7 @@ function render(){
     (d&&d.generated_at?`研判資料時間：${esc(new Date(d.generated_at).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}))}（台北）<br>`:"")
     +esc((d&&d.disclaimer)||"試行中，僅供參考，非投資建議。");
 }
-Promise.all(["dashboard","etfs","dividends","sector","institutional","margin","candidates"]
+Promise.all(["dashboard","etfs","dividends","sector","institutional","margin","candidates","news"]
   .map(n=>loadJson(n+".json").then(v=>store[n]=v))).then(render);
 </script>
 </body>
