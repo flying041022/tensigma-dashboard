@@ -108,7 +108,7 @@ const SECTOR_NAMES={"01":"水泥工業","02":"食品工業","03":"塑膠工業",
 const secName=s=>SECTOR_NAMES[String(s).padStart(2,"0")]||s;
 const store={};let tab="brief";let etfSub="screener";
 const PUB_TABS=[["brief","早報"],["etf","ETF"],["sector","類股流向"],["institutional","法人"],["margin","融資榜"],["candidates","候選池"],["calendar","行事曆"],["news","大盤新聞"],["trend","趨勢推薦"]];
-const PER_TABS=[["watch","自選股"],["notes","筆記交易"],["alerts","到價通知"]];
+const PER_TABS=[["watch","自選股"],["notes","筆記交易"],["alerts","到價通知"],["sim","模擬交易"]];
 function loadJson(name){
   return fetch(name+"?t="+Date.now(),{cache:"no-store"})
     .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
@@ -480,9 +480,113 @@ function viewAlerts(){
     <div><input id="pa-code" placeholder="代號"><input id="pa-price" type="number" step="0.01" placeholder="目標價"><button class="act" onclick="addAlert()">加入</button></div>
     ${pList("alerts",x=>esc(x.code)+" 到價 "+esc(x.price))}</section>`;
 }
+
+/* ---------- 模擬交易（localStorage） ---------- */
+const SIM_START=1000000;
+function simState(p){if(!p.sim)p.sim={cash:SIM_START,holdings:{},realized:0,history:[]};return p.sim;}
+function priceLookup(code){
+  code=String(code).trim().toUpperCase();
+  const d=store.dashboard,it=d&&d.intraday;
+  if(it){for(const x of [...(it.proxies||[]),...(it.recommendations||[])])
+    if(x.symbol===code&&x.price>0)return{price:x.price,name:x.name||"",src:"盤中延遲價 "+(it.updated_at||"").slice(5,16)};}
+  const e=store.etfs&&store.etfs.etfs&&store.etfs.etfs.find(x=>x.code===code);
+  if(e&&e.close>0)return{price:e.close,name:e.name,src:"ETF 收盤 "+(store.etfs.data_date||""),isEtf:true};
+  const rec=d&&d.recommendations;
+  if(rec)for(const g of [rec.stocks,rec.etfs])for(const k in (g||{}))for(const x of g[k]||[])
+    if(x.symbol===code&&(x.close_raw||x.close)>0)return{price:Number(x.close_raw||x.close),name:x.name||"",src:"TenSigma 收盤 "+(rec.date||"")};
+  const lists=[];
+  if(store.margin)lists.push(...["margin_increase_top","margin_decrease_top","short_increase_top","short_decrease_top","streak_5d"].map(k=>store.margin[k]||[]));
+  if(store.institutional)lists.push(...Object.keys(store.institutional).filter(k=>k.endsWith("_top")).map(k=>store.institutional[k]||[]));
+  if(store.dividends)lists.push(store.dividends.dividends||[]);
+  for(const l of lists){const x=l.find(y=>y.code===code&&y.close>0);
+    if(x)return{price:x.close,name:x.name||"",src:"公開資料收盤"};}
+  return null;
+}
+const isEtfCode=(code,lk)=>(lk&&lk.isEtf)||/^00/.test(code);
+function simTrade(side){
+  const code=document.getElementById("sim-code").value.trim().toUpperCase();
+  const shares=Math.floor(Number(document.getElementById("sim-shares").value));
+  const manual=Number(document.getElementById("sim-price").value);
+  if(!code||!(shares>0)){alert("請輸入代號與股數（股）");return;}
+  const lk=priceLookup(code);
+  const price=manual>0?manual:(lk&&lk.price);
+  if(!price){alert("查不到 "+code+" 的公開價格，請手動輸入價格");return;}
+  const p=personal(),s=simState(p),amount=price*shares;
+  const fee=Math.max(1,Math.round(amount*0.001425));
+  const etf=isEtfCode(code,lk);
+  if(side==="buy"){
+    if(amount+fee>s.cash){alert("資金不足：需 "+num(amount+fee,0)+" 元，現金 "+num(s.cash,0)+" 元");return;}
+    s.cash-=amount+fee;
+    const hd=s.holdings[code]||{shares:0,cost:0,name:(lk&&lk.name)||"",isEtf:etf};
+    hd.shares+=shares;hd.cost+=amount+fee;if(lk&&lk.name)hd.name=lk.name;hd.isEtf=etf;
+    s.holdings[code]=hd;
+    s.history.unshift({t:new Date().toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}),side:"買",code,name:hd.name,shares,price,fee,tax:0,manual:manual>0});
+  }else{
+    const hd=s.holdings[code];
+    if(!hd||shares>hd.shares){alert("股數不足：持有 "+(hd?hd.shares:0)+" 股");return;}
+    const tax=Math.round(amount*(etf?0.001:0.003));
+    const proceeds=amount-fee-tax,costOut=hd.cost*shares/hd.shares;
+    s.realized+=proceeds-costOut;s.cash+=proceeds;
+    hd.shares-=shares;hd.cost-=costOut;
+    if(hd.shares<=0)delete s.holdings[code];
+    s.history.unshift({t:new Date().toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}),side:"賣",code,name:hd.name||"",shares,price,fee,tax,manual:manual>0});
+  }
+  savePersonal(p);
+}
+function simReset(){if(!confirm("重置模擬交易？虛擬資金回到 100 萬，持股與歷史清除。"))return;
+  const p=personal();p.sim={cash:SIM_START,holdings:{},realized:0,history:[]};savePersonal(p);}
+function simLookupHint(){
+  const code=document.getElementById("sim-code").value.trim().toUpperCase();
+  const el=document.getElementById("sim-hint");if(!el)return;
+  if(!code){el.textContent="";return;}
+  const lk=priceLookup(code);
+  el.textContent=lk?code+" "+(lk.name||"")+" 現價 "+lk.price+"（"+lk.src+"）":"查不到公開價格，請手動輸入價格";
+}
+function viewSim(){
+  const p=personal(),s=simState(p);
+  let mv=0,unreal=0,known=true;
+  const rows=Object.keys(s.holdings).map(code=>{
+    const hd=s.holdings[code],lk=priceLookup(code),avg=hd.shares?hd.cost/hd.shares:0;
+    const cur=lk?lk.price:null,val=cur==null?null:cur*hd.shares;
+    const pnl=val==null?null:val-hd.cost,ret=val==null||!hd.cost?null:pnl/hd.cost*100;
+    if(val==null)known=false;else{mv+=val;unreal+=pnl;}
+    return{main:`<b>${esc(code)}</b> ${esc(hd.name||"")}`,
+      cells:[{h:num(hd.shares,0)},{h:num(avg)},{h:cur==null?'<span class="muted">查無</span>':num(cur)},
+        {h:val==null?"—":num(val,0)},{h:pnl==null?"—":`<span class="${sign(pnl)}">${num(pnl,0)}（${pct(ret)}）</span>`}],
+      meta:mi("股數",num(hd.shares,0))+mi("均成本",num(avg))+mi("現價",cur==null?"查無":num(cur))
+        +mi("市值",val==null?"—":num(val,0))+mi("損益",pnl==null?"—":num(pnl,0)+"（"+pct(ret)+"）")};
+  });
+  const total=s.cash+mv;
+  let h=`<section class="card"><h2>模擬交易</h2>${localNote}
+    <div class="goldbox">模擬交易・非真實下單。虛擬資金 100 萬台幣起步，價格為延遲／收盤公開資料，查不到可手動輸入（歷史會標明）。手續費 0.1425%，賣出證交稅個股 0.3%／ETF 0.1%。非投資建議。</div>
+    <div class="grid">
+      <div class="stat"><div class="k">總資產${known?"":"（部分持股查無現價，未計入）"}</div><div class="v">${num(total,0)}</div></div>
+      <div class="stat"><div class="k">現金</div><div class="v">${num(s.cash,0)}</div></div>
+      <div class="stat"><div class="k">持股市值</div><div class="v">${num(mv,0)}</div></div>
+      <div class="stat"><div class="k">未實現損益</div><div class="v ${sign(unreal)}">${num(unreal,0)}</div></div>
+      <div class="stat"><div class="k">已實現損益</div><div class="v ${sign(s.realized)}">${num(s.realized,0)}</div></div>
+      <div class="stat"><div class="k">總報酬率</div><div class="v ${sign(total-SIM_START)}">${pct((total-SIM_START)/SIM_START*100)}</div></div>
+    </div>
+    <h3>下單（模擬）</h3>
+    <div><input id="sim-code" placeholder="代號，如 2330 / 0050" oninput="simLookupHint()">
+    <input id="sim-shares" type="number" min="1" step="1" placeholder="股數（股，1張=1000股）" style="width:170px">
+    <input id="sim-price" type="number" min="0" step="0.01" placeholder="價格（空白=公開價）" style="width:160px">
+    <button class="act" onclick="simTrade('buy')">買進</button>
+    <button class="ghost" onclick="simTrade('sell')">賣出</button>
+    <button class="ghost" onclick="simReset()">重置</button></div>
+    <p class="muted" id="sim-hint"></p>
+    <h3>持股</h3>`;
+  h+=rows.length?gtable("1.6fr .8fr .9fr .9fr 1fr 1.4fr",["代號","股數","平均成本","現價","市值","未實現損益"],rows)
+    :'<p class="muted">尚無持股</p>';
+  h+="<h3>交易歷史</h3>";
+  h+=s.history.length?'<div class="divide">'+s.history.map(x=>
+    `<div><span class="badge ${x.side==="買"?"b-bull":"b-bear"}">${x.side}</span> <b>${esc(x.code)}</b> ${esc(x.name||"")} ${num(x.shares,0)} 股 @ ${num(x.price)}・手續費 ${num(x.fee,0)}${x.tax?"・證交稅 "+num(x.tax,0):""}${x.manual?'・<span class="badge b-warn">手動價格</span>':""}<span class="muted"> ${esc(x.t)}</span></div>`).join("")+"</div>"
+    :'<p class="muted">尚無交易</p>';
+  return h+"</section>";
+}
 const VIEWS={brief:viewBrief,etf:viewEtf,sector:viewSector,institutional:viewInstitutional,margin:viewMargin,
   candidates:viewCandidates,calendar:viewCalendar,news:viewNews,trend:viewTrend,
-  watch:viewWatch,notes:viewNotes,alerts:viewAlerts};
+  watch:viewWatch,notes:viewNotes,alerts:viewAlerts,sim:viewSim};
 function render(){
   const row=(label,cls,tabs)=>`<div class="tabrow"><span class="lbl ${cls}">${label}</span>`
     +tabs.map(([k,l])=>`<button class="${tab===k?"on":""}" onclick="tab='${k}';render()">${l}</button>`).join("")+"</div>";
