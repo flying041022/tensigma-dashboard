@@ -20,6 +20,9 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleW
            "Referer": "https://www.twse.com.tw/"}
 _last_call = [0.0]
 
+INDUSTRY_NAMES = {'01': '水泥工業', '02': '食品工業', '03': '塑膠工業', '04': '紡織纖維', '05': '電機機械', '06': '電器電纜', '07': '化學工業', '08': '玻璃陶瓷', '09': '造紙工業', '10': '鋼鐵工業', '11': '橡膠工業', '12': '汽車工業', '13': '電子工業', '14': '建材營造', '15': '航運業', '16': '觀光餐旅', '17': '金融保險', '18': '貿易百貨', '19': '綜合', '20': '其他', '21': '化學工業', '22': '生技醫療', '23': '油電燃氣', '24': '半導體', '25': '電腦及週邊設備', '26': '光電業', '27': '通信網路', '28': '電子零組件', '29': '電子通路', '30': '資訊服務', '31': '其他電子', '32': '文化創意', '33': '農業科技', '34': '電子商務', '35': '綠能環保', '36': '數位雲端', '37': '運動休閒', '38': '居家生活', '91': '存託憑證'}
+
+
 def fetch(url, timeout=30):
     wait = 1.2 - (time.time() - _last_call[0])
     if wait > 0:
@@ -99,6 +102,7 @@ def industry_map():
             for r in rows:
                 code = r.get("公司代號") or r.get("Code")
                 ind = r.get("產業別") or r.get("Industry")
+                ind = INDUSTRY_NAMES.get(str(ind).strip().zfill(2), ind)
                 if code and ind:
                     m[str(code).strip()] = str(ind).strip()
         except Exception as e:
@@ -452,22 +456,51 @@ def gen_candidates(out, margin_enriched=None, margin_date=None, etfs=None):
 GENERATORS = {"etfs": gen_etfs, "dividends": gen_dividends, "sector": gen_sector,
               "institutional": gen_institutional, "margin": gen_margin}
 
+def gen_news(out):
+    """中央社財經 RSS 新聞標題。"""
+    import xml.etree.ElementTree as ET
+    items = []
+    for url, src in [("https://feeds.feedburner.com/rsscna/finance", "中央社財經"),
+                     ("https://feeds.feedburner.com/rsscna/technology", "中央社科技")]:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            root = ET.fromstring(urllib.request.urlopen(req, timeout=20).read())
+            for it in root.iter("item"):
+                t = (it.findtext("title") or "").strip()
+                if t:
+                    items.append({"title": t, "link": (it.findtext("link") or "").strip(),
+                                  "source": src, "published_at": (it.findtext("pubDate") or "").strip()})
+        except Exception as e:
+            print("news fetch fail", url, e)
+    seen, uniq = set(), []
+    for i in items:
+        if i["title"] not in seen:
+            seen.add(i["title"]); uniq.append(i)
+    if not uniq:
+        return False
+    write_json(out, "news.json", {"generated_at": now_iso(), "source": "中央社 RSS",
+                                  "note": "標題連結至原文。非投資建議。", "items": uniq[:40]})
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates")
+    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates,news")
     ap.add_argument("--out", default=".")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     only = [s.strip() for s in args.only.split(",") if s.strip()] or \
-        ["etfs", "dividends", "sector", "institutional", "margin", "candidates"]
+        ["etfs", "dividends", "sector", "institutional", "margin", "candidates", "news"]
     results = {}
     for name in only:
-        if name == "candidates":
+        if name in ("candidates", "news"):
             continue
         try:
             results[name] = GENERATORS[name](args.out)
         except Exception as e:  # noqa: BLE001
             print(f"[keep-old] {name}: {e}")
+    if "news" in only:
+        gen_news(args.out)
     if "candidates" in only:
         try:
             margin_enriched = margin_date = None
