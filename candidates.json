@@ -1,7 +1,7 @@
 {
  "version": 1,
  "as_of": "2026-12-15",
- "generated_at": "2026-12-16T11:29:42+08:00",
+ "generated_at": "2026-12-16T13:28:28+08:00",
  "source_space": "winwinwin 公開版排程",
  "note": "公開市場訊號候選池，僅供 TenSigma 觀察評分與回測記錄，非推薦、非投資建議",
  "candidates": [
@@ -166,10 +166,18 @@
    "as_of": "2026-12-15"
   },
   {
-   "code": "006204",
-   "name": "永豐臺灣加權",
+   "code": "00830",
+   "name": "國泰費城半導體",
    "source": "etf_premium",
-   "signal": "ETF 折溢價 -3.42%",
+   "signal": "ETF 折溢價 +2.65%",
+   "strength": 0.5,
+   "as_of": "2026-12-15"
+  },
+  {
+   "code": "00982B",
+   "name": "FT投資級債20+",
+   "source": "etf_premium",
+   "signal": "ETF 折溢價 -2.09%",
    "strength": 0.5,
    "as_of": "2026-12-15"
   }
