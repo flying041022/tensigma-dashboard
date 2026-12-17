@@ -10,6 +10,7 @@
 - candidates.json    融資榜/連增/ETF折溢價異常彙整（格式相容 TenSigma fetch_candidates）
 - news.json          中央社 RSS＋突發關鍵字標記（重大/留意）
 - calendar.json      法說會行事曆（證交所重大訊息 OpenAPI 第12款，上市）
+- quotes.json        全市場收盤（上市 STOCK_DAY_ALL＋上櫃＋興櫃，供模擬查價）
 歷史回填：sector/margin/institutional 以日期參數抓近 6 個交易日補歷史快照。
 
 抓不到的項目保留舊檔不覆寫；整支永遠 exit 0，避免排程因單一來源失敗而紅燈。
@@ -557,8 +558,71 @@ def gen_candidates(out, margin_enriched=None, margin_date=None, etfs=None):
         "candidates": lst})
     return lst
 
+# ---------- quotes.json（全市場收盤：上市＋上櫃＋興櫃，供模擬交易查價） ----------
+def gen_quotes(out):
+    quotes, dates = {}, []
+    try:
+        sda, data_date = stock_day_all()
+        for code, r in sda.items():
+            close = num(r.get("ClosingPrice"))
+            if close:
+                quotes[code] = {"name": r.get("Name", ""), "close": close,
+                                "change_percent": change_pct(r), "market": "上市"}
+        if data_date:
+            dates.append(data_date)
+    except Exception as e:
+        print(f"[warn] quotes TWSE: {e}")
+    try:
+        rows = fetch_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes")
+        for r in rows:
+            code = str(r.get("SecuritiesCompanyCode", "")).strip()
+            close = num(r.get("Close"))
+            if code and close and code not in quotes:
+                chg = num(r.get("Change"))
+                quotes[code] = {"name": r.get("CompanyName", ""), "close": close,
+                                "change_percent": round(chg / (close - chg) * 100, 2)
+                                if chg is not None and close - chg else None,
+                                "market": "上櫃"}
+        if rows and roc_date(rows[0].get("Date")):
+            dates.append(roc_date(rows[0].get("Date")))
+    except Exception as e:
+        print(f"[warn] quotes TPEx: {e}")
+    try:
+        rows = None
+        for _ in range(4):  # 櫃買 OpenAPI 偶有 522，重試
+            try:
+                rows = fetch_json("https://www.tpex.org.tw/openapi/v1/tpex_esb_latest_statistics")
+                break
+            except Exception:
+                time.sleep(5)
+        if rows is None:
+            raise RuntimeError("ESB fetch failed after retries")
+        for r in rows:
+            code = str(r.get("SecuritiesCompanyCode", "")).strip()
+            # 興櫃無收盤價，以最新成交價為準，無成交用日均價
+            close = num(r.get("LatestPrice")) or num(r.get("Average"))
+            if code and close and code not in quotes:
+                prev = num(r.get("PreviousAveragePrice"))
+                quotes[code] = {"name": r.get("CompanyName", ""), "close": close,
+                                "change_percent": round((close - prev) / prev * 100, 2)
+                                if prev else None,
+                                "market": "興櫃"}
+        if rows and roc_date(rows[0].get("Date")):
+            dates.append(roc_date(rows[0].get("Date")))
+    except Exception as e:
+        print(f"[warn] quotes ESB: {e}")
+    if len(quotes) < 500:
+        raise RuntimeError(f"quotes too few ({len(quotes)}), keep old")
+    write_json(out, "quotes.json", {
+        "generated_at": now_iso(), "data_date": max(dates) if dates else None,
+        "source": "證交所 STOCK_DAY_ALL＋櫃買中心上櫃收盤＋興櫃當日行情",
+        "note": "全市場收盤價（興櫃為最新成交價），供模擬交易查價；非即時報價。非投資建議。",
+        "quotes": quotes})
+    return quotes
+
 GENERATORS = {"etfs": gen_etfs, "dividends": gen_dividends, "sector": gen_sector,
-              "institutional": gen_institutional, "margin": gen_margin}
+              "institutional": gen_institutional, "margin": gen_margin,
+              "quotes": gen_quotes}
 
 NEWS_MAJOR = ["關稅", "制裁", "戰爭", "央行升息", "央行降息", "聯準會升息", "聯準會降息",
               "熔斷", "台積電法說", "國安基金"]
@@ -662,12 +726,12 @@ GENERATORS["calendar"] = gen_calendar
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates,news,calendar")
+    ap.add_argument("--only", default="", help="逗號分隔：etfs,dividends,sector,institutional,margin,candidates,news,calendar,quotes")
     ap.add_argument("--out", default=".")
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     only = [s.strip() for s in args.only.split(",") if s.strip()] or \
-        ["etfs", "dividends", "sector", "institutional", "margin", "candidates", "news", "calendar"]
+        ["etfs", "dividends", "sector", "institutional", "margin", "candidates", "news", "calendar", "quotes"]
     results = {}
     for name in only:
         if name in ("candidates", "news"):
