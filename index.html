@@ -533,6 +533,8 @@ function priceLookup(code){
   const d=store.dashboard,it=d&&d.intraday;
   if(it){for(const x of [...(it.proxies||[]),...(it.recommendations||[])])
     if(x.symbol===code&&x.price>0)return{price:x.price,name:x.name||"",src:"盤中延遲價 "+(it.updated_at||"").slice(5,16)};}
+  const q=store.quotes&&store.quotes.quotes&&store.quotes.quotes[code];
+  if(q&&q.close>0)return{price:q.close,name:q.name||"",src:(q.market||"")+"收盤 "+(store.quotes.data_date||""),isEtf:/^00/.test(code)};
   const e=store.etfs&&store.etfs.etfs&&store.etfs.etfs.find(x=>x.code===code);
   if(e&&e.close>0)return{price:e.close,name:e.name,src:"ETF 收盤 "+(store.etfs.data_date||""),isEtf:true};
   const rec=d&&d.recommendations;
@@ -662,7 +664,7 @@ function render(){
     (d&&d.generated_at?`研判資料時間：${esc(new Date(d.generated_at).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}))}（台北）<br>`:"")
     +esc((d&&d.disclaimer)||"試行中，僅供參考，非投資建議。");
 }
-Promise.all(["dashboard","etfs","dividends","sector","institutional","margin","candidates","news","calendar"]
+Promise.all(["dashboard","etfs","dividends","sector","institutional","margin","candidates","news","calendar","quotes"]
   .map(n=>loadJson(n+".json").then(v=>store[n]=v))).then(()=>{
   const p=personal(),s=simState(p);
   if(simCheckOrders(s)>0)localStorage.setItem(LS,JSON.stringify(p));
