@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:56:24+08:00",
+ "generated_at": "2026-12-17T09:04:49+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -22,9 +22,65 @@
  ],
  "items": [
   {
+   "title": "以軍稱誤擊敘利亞聯合國設施　4尼泊爾維和人員喪生",
+   "link": "https://www.cna.com.tw/news/aopl/202612170024.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 08:23:47 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川習會談AI護欄與晶片合作　川普：願售中國非頂級晶片",
+   "link": "https://www.cna.com.tw/news/aopl/202612170021.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 08:14:40 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "費半勁揚近6%　法人：台股留意5日線反壓",
+   "link": "https://www.cna.com.tw/news/afe/202612170018.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 07:53:34 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "義西西里青年不北漂  「留鄉津貼」月領1.7萬元",
+   "link": "https://www.cna.com.tw/news/aopl/202612170017.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 07:42:31 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "歐盟印度正式簽署FTA　20億人口自貿市場成形",
+   "link": "https://www.cna.com.tw/news/aopl/202612170016.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 06:42:26 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中東情勢未緩外加跌深回彈　油價走揚",
+   "link": "https://www.cna.com.tw/news/afe/202612170015.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 06:11:23 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "科技股領軍　美股反彈收紅",
+   "link": "https://www.cna.com.tw/news/afe/202612170013.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 17 Dec 2026 05:38:19 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "路透：SpaceX與博通合作開發AI晶片　減少依賴輝達",
    "link": "https://www.cna.com.tw/news/aopl/202612170012.aspx",
-   "source": "中央社國際",
+   "source": "中央社財經",
    "published_at": "Thu, 17 Dec 2026 05:27:16 +0800",
    "level": null,
    "keyword": null
@@ -126,7 +182,7 @@
    "keyword": null
   },
   {
-   "title": "禁令解封　美國CBP撤除對巨大台灣製造據點暫扣令",
+   "title": "美國CBP撤除暫扣令　巨大台灣生產自行車產品恢復輸美",
    "link": "https://www.cna.com.tw/news/afe/202612160373.aspx",
    "source": "中央社財經",
    "published_at": "Wed, 16 Dec 2026 23:05:38 +0800",
@@ -286,22 +342,6 @@
    "keyword": null
   },
   {
-   "title": "今彩539第115303期開獎",
-   "link": "https://www.cna.com.tw/news/ahel/202612160348.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 20:43:37 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中信金310億併安泰銀首創「同股不同價」　估明年6月交割",
-   "link": "https://www.cna.com.tw/news/afe/202612160347.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 20:42:35 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "南韓：北韓朝黃海發射數枚短程彈道飛彈",
    "link": "https://www.cna.com.tw/news/aopl/202612160344.aspx",
    "source": "中央社國際",
@@ -318,17 +358,9 @@
    "keyword": null
   },
   {
-   "title": "特力集團中欣實業18日登興櫃　看好營建整合服務商機",
-   "link": "https://www.cna.com.tw/news/afe/202612160342.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 20:08:23 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "歐元區商業活動成長放緩　12月標普PMI初值降至51.3",
    "link": "https://www.cna.com.tw/news/aopl/202612160341.aspx",
-   "source": "中央社財經",
+   "source": "中央社國際",
    "published_at": "Wed, 16 Dec 2026 20:07:21 +0800",
    "level": null,
    "keyword": null
@@ -346,14 +378,6 @@
    "link": "https://www.cna.com.tw/news/aopl/202612160329.aspx",
    "source": "中央社國際",
    "published_at": "Wed, 16 Dec 2026 19:24:55 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美特使抵白俄羅斯　監督俄烏開戰來最大規模換俘",
-   "link": "https://www.cna.com.tw/news/aopl/202612160327.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 19:22:51 +0800",
    "level": null,
    "keyword": null
   },
@@ -406,34 +430,10 @@
    "keyword": null
   },
   {
-   "title": "「孽子」登以色列國際影展首映  映照台灣平權歷程",
-   "link": "https://www.cna.com.tw/news/acul/202612160304.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 18:20:02 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日相高市宣布加快稀土商用生產進程　盼2031年啟動",
-   "link": "https://www.cna.com.tw/news/aopl/202612160301.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 18:15:55 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "台日簽署經濟架構協議　外交部盼建立更優化諮商機制",
    "link": "https://www.cna.com.tw/news/aipl/202612160299.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 16 Dec 2026 18:14:51 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "菲律賓軍方：中國擴大在爭議海域活動　明年料持續",
-   "link": "https://www.cna.com.tw/news/aopl/202612160293.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 16 Dec 2026 18:05:38 +0800",
    "level": null,
    "keyword": null
   },
