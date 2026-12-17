@@ -1461,26 +1461,26 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-17T12:30:36+08:00",
+    "updated_at": "2026-12-17T13:00:48+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
         "symbol": "006204",
         "name": "豐臺灣",
-        "price": 191.25,
-        "change_pct": 3.6
+        "price": 192.8,
+        "change_pct": 4.44
       },
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 89.45,
-        "change_pct": 3.47
+        "price": 89.85,
+        "change_pct": 3.93
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2090.0,
-        "change_pct": 3.72
+        "price": 2095.0,
+        "change_pct": 3.97
       }
     ],
     "overnight": [],
@@ -1508,8 +1508,8 @@
       {
         "symbol": "3036",
         "name": "文曄",
-        "price": 188.5,
-        "change_pct": 6.2,
+        "price": 189.5,
+        "change_pct": 6.76,
         "support": "167.5",
         "stop": "162.5",
         "take_profit": "183.5",
@@ -1548,8 +1548,8 @@
       {
         "symbol": "6418",
         "name": "詠昇",
-        "price": 42.25,
-        "change_pct": 0.12,
+        "price": 42.65,
+        "change_pct": 1.07,
         "support": "38.45",
         "stop": "37.3",
         "take_profit": "43.4",
@@ -1558,8 +1558,8 @@
       {
         "symbol": "2471",
         "name": "資通",
-        "price": 101.0,
-        "change_pct": 0.0,
+        "price": 100.0,
+        "change_pct": -0.99,
         "support": "86.5",
         "stop": "83.9",
         "take_profit": "103.5",
@@ -1578,8 +1578,8 @@
       {
         "symbol": "3702",
         "name": "大聯大",
-        "price": 86.6,
-        "change_pct": 3.22,
+        "price": 86.0,
+        "change_pct": 2.5,
         "support": "80.6",
         "stop": "78.2",
         "take_profit": "85.8",
@@ -1598,8 +1598,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 69.5,
-        "change_pct": 0.43,
+        "price": 69.85,
+        "change_pct": 0.94,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1608,8 +1608,8 @@
       {
         "symbol": "00696B",
         "name": "富邦美債20年",
-        "price": 28.93,
-        "change_pct": -1.33,
+        "price": 28.92,
+        "change_pct": -1.36,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1638,7 +1638,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 3.72,
+      "score_pct": 4.04,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
