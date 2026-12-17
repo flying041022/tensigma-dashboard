@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:04:47+08:00",
+ "generated_at": "2026-12-17T22:16:14+08:00",
  "data_date": "2026-12-16",
  "source": "證交所 STOCK_DAY_ALL 依產業別彙總",
  "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史近 7 個交易日回填＋每日累積。非投資建議。",
@@ -9,7 +9,7 @@
    "share_percent": 36.52,
    "value_yi": 2949.7,
    "change_percent": 5.01,
-   "margin_change_lots": 1078.0,
+   "margin_change_lots": 4929.0,
    "stocks": 96,
    "share_change_pt": 1.04,
    "share_history": [
@@ -28,7 +28,7 @@
    "share_percent": 20.76,
    "value_yi": 1676.4,
    "change_percent": 4.89,
-   "margin_change_lots": -5957.0,
+   "margin_change_lots": 11642.0,
    "stocks": 102,
    "share_change_pt": -1.58,
    "share_history": [
@@ -47,7 +47,7 @@
    "share_percent": 6.37,
    "value_yi": 514.1,
    "change_percent": 5.12,
-   "margin_change_lots": 89.0,
+   "margin_change_lots": 5383.0,
    "stocks": 65,
    "share_change_pt": 0.63,
    "share_history": [
@@ -66,7 +66,7 @@
    "share_percent": 4.75,
    "value_yi": 383.9,
    "change_percent": 0.01,
-   "margin_change_lots": -159.0,
+   "margin_change_lots": 2796.0,
    "stocks": 31,
    "share_change_pt": 1.19,
    "share_history": [
@@ -85,7 +85,7 @@
    "share_percent": 4.31,
    "value_yi": 347.8,
    "change_percent": 1.31,
-   "margin_change_lots": 4598.0,
+   "margin_change_lots": -2087.0,
    "stocks": 59,
    "share_change_pt": 0.05,
    "share_history": [
@@ -104,7 +104,7 @@
    "share_percent": 4.31,
    "value_yi": 348.2,
    "change_percent": 5.09,
-   "margin_change_lots": 1683.0,
+   "margin_change_lots": 1858.0,
    "stocks": 47,
    "share_change_pt": 0.09,
    "share_history": [
@@ -123,7 +123,7 @@
    "share_percent": 4.19,
    "value_yi": 338.2,
    "change_percent": 2.23,
-   "margin_change_lots": -2816.0,
+   "margin_change_lots": 2413.0,
    "stocks": 46,
    "share_change_pt": 0.28,
    "share_history": [
@@ -142,7 +142,7 @@
    "share_percent": 3.59,
    "value_yi": 289.6,
    "change_percent": 4.21,
-   "margin_change_lots": -1670.0,
+   "margin_change_lots": 1554.0,
    "stocks": 68,
    "share_change_pt": 0.41,
    "share_history": [
@@ -161,7 +161,7 @@
    "share_percent": 2.96,
    "value_yi": 238.8,
    "change_percent": 4.63,
-   "margin_change_lots": -2305.0,
+   "margin_change_lots": 134.0,
    "stocks": 21,
    "share_change_pt": -0.17,
    "share_history": [
@@ -180,7 +180,7 @@
    "share_percent": 2.2,
    "value_yi": 177.4,
    "change_percent": 4.32,
-   "margin_change_lots": 4.0,
+   "margin_change_lots": 1216.0,
    "stocks": 49,
    "share_change_pt": -0.27,
    "share_history": [
@@ -199,7 +199,7 @@
    "share_percent": 1.63,
    "value_yi": 132.0,
    "change_percent": 1.78,
-   "margin_change_lots": -1247.0,
+   "margin_change_lots": 1940.0,
    "stocks": 11,
    "share_change_pt": -0.5,
    "share_history": [
@@ -218,7 +218,7 @@
    "share_percent": 1.63,
    "value_yi": 131.3,
    "change_percent": 0.78,
-   "margin_change_lots": -457.0,
+   "margin_change_lots": 165.0,
    "stocks": 13,
    "share_change_pt": -0.6,
    "share_history": [
@@ -237,7 +237,7 @@
    "share_percent": 1.56,
    "value_yi": 126.4,
    "change_percent": -0.89,
-   "margin_change_lots": 1651.0,
+   "margin_change_lots": -2487.0,
    "stocks": 28,
    "share_change_pt": -0.24,
    "share_history": [
@@ -256,7 +256,7 @@
    "share_percent": 1.26,
    "value_yi": 102.2,
    "change_percent": -1.45,
-   "margin_change_lots": -20547.0,
+   "margin_change_lots": -1004.0,
    "stocks": 5,
    "share_change_pt": -0.63,
    "share_history": [
@@ -275,7 +275,7 @@
    "share_percent": 0.88,
    "value_yi": 70.9,
    "change_percent": 3.24,
-   "margin_change_lots": -536.0,
+   "margin_change_lots": -395.0,
    "stocks": 62,
    "share_change_pt": -0.15,
    "share_history": [
@@ -294,7 +294,7 @@
    "share_percent": 0.87,
    "value_yi": 70.4,
    "change_percent": 6.19,
-   "margin_change_lots": -242.0,
+   "margin_change_lots": -429.0,
    "stocks": 22,
    "share_change_pt": 0.42,
    "share_history": [
@@ -313,7 +313,7 @@
    "share_percent": 0.28,
    "value_yi": 22.6,
    "change_percent": 2.15,
-   "margin_change_lots": -963.0,
+   "margin_change_lots": -18.0,
    "stocks": 42,
    "share_change_pt": 0.03,
    "share_history": [
@@ -332,7 +332,7 @@
    "share_percent": 0.28,
    "value_yi": 22.6,
    "change_percent": 2.29,
-   "margin_change_lots": 182.0,
+   "margin_change_lots": 75.0,
    "stocks": 9,
    "share_change_pt": 0.0,
    "share_history": [
@@ -351,7 +351,7 @@
    "share_percent": 0.24,
    "value_yi": 19.1,
    "change_percent": 0.1,
-   "margin_change_lots": 29.0,
+   "margin_change_lots": -94.0,
    "stocks": 55,
    "share_change_pt": 0.07,
    "share_history": [
@@ -370,7 +370,7 @@
    "share_percent": 0.23,
    "value_yi": 18.2,
    "change_percent": 0.86,
-   "margin_change_lots": 292.0,
+   "margin_change_lots": 1119.0,
    "stocks": 31,
    "share_change_pt": 0.0,
    "share_history": [
@@ -389,7 +389,7 @@
    "share_percent": 0.21,
    "value_yi": 16.7,
    "change_percent": 2.75,
-   "margin_change_lots": -1157.0,
+   "margin_change_lots": 582.0,
    "stocks": 28,
    "share_change_pt": -0.04,
    "share_history": [
@@ -408,7 +408,7 @@
    "share_percent": 0.2,
    "value_yi": 15.9,
    "change_percent": -0.77,
-   "margin_change_lots": 94.0,
+   "margin_change_lots": 231.0,
    "stocks": 24,
    "share_change_pt": 0.06,
    "share_history": [
@@ -427,7 +427,7 @@
    "share_percent": 0.16,
    "value_yi": 13.2,
    "change_percent": 1.17,
-   "margin_change_lots": 391.0,
+   "margin_change_lots": -68.0,
    "stocks": 44,
    "share_change_pt": 0.0,
    "share_history": [
@@ -446,7 +446,7 @@
    "share_percent": 0.14,
    "value_yi": 10.9,
    "change_percent": 3.8,
-   "margin_change_lots": -378.0,
+   "margin_change_lots": -310.0,
    "stocks": 27,
    "share_change_pt": -0.01,
    "share_history": [
@@ -465,7 +465,7 @@
    "share_percent": 0.12,
    "value_yi": 9.4,
    "change_percent": -1.55,
-   "margin_change_lots": 162.0,
+   "margin_change_lots": -437.0,
    "stocks": 18,
    "share_change_pt": 0.0,
    "share_history": [
@@ -484,7 +484,7 @@
    "share_percent": 0.1,
    "value_yi": 8.3,
    "change_percent": -0.86,
-   "margin_change_lots": 80.0,
+   "margin_change_lots": 453.0,
    "stocks": 18,
    "share_change_pt": 0.02,
    "share_history": [
@@ -503,7 +503,7 @@
    "share_percent": 0.09,
    "value_yi": 7.4,
    "change_percent": 0.12,
-   "margin_change_lots": 1018.0,
+   "margin_change_lots": 1543.0,
    "stocks": 7,
    "share_change_pt": -0.06,
    "share_history": [
@@ -522,7 +522,7 @@
    "share_percent": 0.08,
    "value_yi": 6.4,
    "change_percent": 3.39,
-   "margin_change_lots": 473.0,
+   "margin_change_lots": -122.0,
    "stocks": 16,
    "share_change_pt": 0.01,
    "share_history": [
@@ -541,7 +541,7 @@
    "share_percent": 0.03,
    "value_yi": 2.5,
    "change_percent": 0.16,
-   "margin_change_lots": -734.0,
+   "margin_change_lots": 10.0,
    "stocks": 11,
    "share_change_pt": -0.01,
    "share_history": [
@@ -560,7 +560,7 @@
    "share_percent": 0.03,
    "value_yi": 2.1,
    "change_percent": -1.04,
-   "margin_change_lots": -12.0,
+   "margin_change_lots": -35.0,
    "stocks": 19,
    "share_change_pt": 0.01,
    "share_history": [
@@ -579,7 +579,7 @@
    "share_percent": 0.02,
    "value_yi": 2.0,
    "change_percent": 2.48,
-   "margin_change_lots": 5.0,
+   "margin_change_lots": -58.0,
    "stocks": 12,
    "share_change_pt": -0.02,
    "share_history": [
@@ -598,7 +598,7 @@
    "share_percent": 0.01,
    "value_yi": 0.7,
    "change_percent": 0.28,
-   "margin_change_lots": 32.0,
+   "margin_change_lots": 197.0,
    "stocks": 7,
    "share_change_pt": 0.0,
    "share_history": [
@@ -617,7 +617,7 @@
    "share_percent": 0.01,
    "value_yi": 1.1,
    "change_percent": 3.01,
-   "margin_change_lots": 353.0,
+   "margin_change_lots": -214.0,
    "stocks": 4,
    "share_change_pt": 0.0,
    "share_history": [
