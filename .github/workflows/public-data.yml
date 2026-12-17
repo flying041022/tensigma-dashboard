@@ -49,7 +49,7 @@ jobs:
               "40 23 * * 0-4") echo "only=etfs,dividends,calendar,news" >> "$GITHUB_OUTPUT" ;;
               "10 7 * * 1-5")  echo "only=sector,news" >> "$GITHUB_OUTPUT" ;;
               "40 8 * * 1-5")  echo "only=institutional,news" >> "$GITHUB_OUTPUT" ;;
-              "50 13 * * 1-5") echo "only=margin,candidates,etfs,news" >> "$GITHUB_OUTPUT" ;;
+              "50 13 * * 1-5") echo "only=margin,candidates,etfs,sector,news" >> "$GITHUB_OUTPUT" ;;
               "40 0 * * 1-5")  echo "only=news" >> "$GITHUB_OUTPUT" ;;
               "40 4 * * 1-5")  echo "only=news" >> "$GITHUB_OUTPUT" ;;
               *) echo "only=" >> "$GITHUB_OUTPUT" ;;
