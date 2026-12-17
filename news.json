@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-17T22:16:28+08:00",
+ "generated_at": "2026-12-17T23:22:23+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
+  {
+   "title": "歐洲央行升息1碼符合預期　持續緊盯通膨壓力",
+   "link": "https://www.cna.com.tw/news/aopl/202612170365.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 21:57:05 +0800",
+   "level": "major",
+   "keyword": "央行升息"
+  },
   {
    "title": "央行升息半碼、房市管制4大鬆綁　房仲：正面助益大於衝擊",
    "link": "https://www.cna.com.tw/news/afe/202612170341.aspx",
@@ -42,17 +50,25 @@
    "published_at": "Thu, 17 Dec 2026 10:32:54 +0800",
    "level": "major",
    "keyword": "國安基金"
-  },
-  {
-   "title": "國安基金：提高基金規模確有必要　建議增至1兆元",
-   "link": "https://www.cna.com.tw/news/afe/202612160368.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 16 Dec 2026 22:33:25 +0800",
-   "level": "major",
-   "keyword": "國安基金"
   }
  ],
  "items": [
+  {
+   "title": "美國初領失業金人數降至18.1萬人　創1969年以來最低",
+   "link": "https://www.cna.com.tw/news/aopl/202612170370.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 22:14:16 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "歐洲央行升息1碼符合預期　持續緊盯通膨壓力",
+   "link": "https://www.cna.com.tw/news/aopl/202612170365.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 17 Dec 2026 21:57:05 +0800",
+   "level": "major",
+   "keyword": "央行升息"
+  },
   {
    "title": "歐洲央行決議升息1碼至2.75%　2026年第3次上調",
    "link": "https://www.cna.com.tw/news/aopl/202612170357.aspx",
@@ -502,14 +518,6 @@
    "keyword": null
   },
   {
-   "title": "台灣寬尾鳳蝶野外結蛹羽化　林保署耗時10月完整影像紀錄",
-   "link": "https://www.cna.com.tw/news/ahel/202612170187.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 17 Dec 2026 15:18:37 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "國防大學2學員嘻笑遭賴總統指正　府：期勉國軍幹部以身作則",
    "link": "https://www.cna.com.tw/news/aipl/202612170185.aspx",
    "source": "中央社政治",
@@ -520,16 +528,8 @@
   {
    "title": "駐土耳其代表處攜手非洲基金會　談戰略自主重要性",
    "link": "https://www.cna.com.tw/news/aipl/202612170182.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 17 Dec 2026 15:12:26 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台日經濟架構協議　經貿辦：若有共識可擴及農產議題",
-   "link": "https://www.cna.com.tw/news/aipl/202612170177.aspx",
    "source": "中央社政治",
-   "published_at": "Thu, 17 Dec 2026 15:04:16 +0800",
+   "published_at": "Thu, 17 Dec 2026 15:12:26 +0800",
    "level": null,
    "keyword": null
   }
