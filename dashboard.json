@@ -1461,7 +1461,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-17T13:00:48+08:00",
+    "updated_at": "2026-12-17T13:30:35+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -1473,8 +1473,8 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 89.85,
-        "change_pct": 3.93
+        "price": 89.8,
+        "change_pct": 3.88
       },
       {
         "symbol": "2330",
@@ -1508,8 +1508,8 @@
       {
         "symbol": "3036",
         "name": "文曄",
-        "price": 189.5,
-        "change_pct": 6.76,
+        "price": 188.5,
+        "change_pct": 6.2,
         "support": "167.5",
         "stop": "162.5",
         "take_profit": "183.5",
@@ -1518,8 +1518,8 @@
       {
         "symbol": "8926",
         "name": "台汽電",
-        "price": 56.8,
-        "change_pct": 9.44,
+        "price": 56.0,
+        "change_pct": 7.9,
         "support": "48.75",
         "stop": "47.3",
         "take_profit": "53.3",
@@ -1538,8 +1538,8 @@
       {
         "symbol": "3005",
         "name": "神基",
-        "price": 108.5,
-        "change_pct": 2.36,
+        "price": 109.0,
+        "change_pct": 2.83,
         "support": "103.5",
         "stop": "100.5",
         "take_profit": "108.5",
@@ -1548,8 +1548,8 @@
       {
         "symbol": "6418",
         "name": "詠昇",
-        "price": 42.65,
-        "change_pct": 1.07,
+        "price": 42.2,
+        "change_pct": 0.0,
         "support": "38.45",
         "stop": "37.3",
         "take_profit": "43.4",
@@ -1578,12 +1578,12 @@
       {
         "symbol": "3702",
         "name": "大聯大",
-        "price": 86.0,
-        "change_pct": 2.5,
+        "price": 85.4,
+        "change_pct": 1.79,
         "support": "80.6",
         "stop": "78.2",
         "take_profit": "85.8",
-        "position": "已到／超過停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "00969B",
@@ -1608,8 +1608,8 @@
       {
         "symbol": "00696B",
         "name": "富邦美債20年",
-        "price": 28.92,
-        "change_pct": -1.36,
+        "price": 28.93,
+        "change_pct": -1.33,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1628,8 +1628,8 @@
       {
         "symbol": "00795B",
         "name": "中信美國公債20年",
-        "price": 26.68,
-        "change_pct": -1.26,
+        "price": 26.67,
+        "change_pct": -1.3,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1638,7 +1638,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 4.04,
+      "score_pct": 3.94,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
