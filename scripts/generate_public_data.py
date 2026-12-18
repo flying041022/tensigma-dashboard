@@ -105,7 +105,14 @@ def stock_day_all():
     if "sda" not in _cache:
         rows = fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
         _cache["sda"] = {r["Code"]: r for r in rows if r.get("Code")}
-        _cache["sda_date"] = roc_date(rows[0].get("Date")) if rows else None
+        # 日期取眾數：第一筆可能是停牌/少成交證券，日期會比大多數股票舊一天，
+        # 曾造成 sector/etfs 數字已是新收盤、data_date 卻標前一交易日。
+        counts = {}
+        for r in rows:
+            d = roc_date(r.get("Date"))
+            if d:
+                counts[d] = counts.get(d, 0) + 1
+        _cache["sda_date"] = max(counts, key=counts.get) if counts else None
     return _cache["sda"], _cache["sda_date"]
 
 def industry_map():
@@ -374,16 +381,24 @@ def gen_sector(out):
                         "margin_change_lots": margin_by_sector.get(a["sector"]),
                         "stocks": a["stocks"]})
     history[data_date] = {s["sector"]: s["share_percent"] for s in sectors}
-    # 歷史回填：近 6 個交易日 MI_INDEX 每日收盤行情依產業別彙總占比
-    for d in recent_weekdays(data_date, 9):
-        if d in history or len(history) >= 7:
+    # 歷史回填：近 6 個交易日 MI_INDEX 每日收盤行情依產業別彙總占比。
+    # 前一交易日即使已有紀錄也重抓覆寫：日期標錯時該格會被新一天數字覆蓋，
+    # 只靠「缺才補」永遠修不回來，流向會變成跟前天比。
+    weekdays = recent_weekdays(data_date, 9)
+    prev_day = weekdays[1] if len(weekdays) > 1 else None
+    for d in weekdays:
+        if d == data_date or (d in history and d != prev_day):
+            continue
+        if d not in history and len(history) >= 10:
             continue
         try:
             j = fetch_json(f"https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date={d.replace('-', '')}&type=ALLBUT0999&response=json")
             hdate = roc_date(j.get("date"))
             table = next((t for t in j.get("tables", [])
                           if "每日收盤行情" in (t.get("title") or "")), None)
-            if not hdate or hdate in history or not table:
+            if not hdate or hdate == data_date or not table:
+                continue
+            if hdate in history and hdate != prev_day:
                 continue
             fields = table.get("fields", [])
             i_code = fields.index("證券代號"); i_val = fields.index("成交金額")
