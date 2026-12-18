@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:19:42+08:00",
+ "generated_at": "2026-12-19T02:24:53+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -37,6 +37,38 @@
   }
  ],
  "items": [
+  {
+   "title": "美光財測未滿足市場期待　早盤重挫逾10%",
+   "link": "https://www.cna.com.tw/news/afe/202612190002.aspx",
+   "source": "中央社財經",
+   "published_at": "Sat, 19 Dec 2026 00:00:35 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "北海道規模7.2地震　日本呼籲未來1週警戒",
+   "link": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 18 Dec 2026 23:44:32 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "沙丘3電影服裝靈感來自達賴喇嘛　中國試映場取消",
+   "link": "https://www.cna.com.tw/news/acn/202612180346.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Fri, 18 Dec 2026 23:20:30 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "梁傑財紐約喪禮　民眾大排長龍送別、西裝遺照前獻白花",
+   "link": "https://www.cna.com.tw/news/aopl/202612180345.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 18 Dec 2026 23:02:28 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "南早：美中俄峰會爭辯二戰表述  美建議稱中華民國",
    "link": "https://www.cna.com.tw/news/acn/202612180340.aspx",
@@ -472,7 +504,7 @@
   {
    "title": "挺川普帳戶為兒童投資　馬斯克與SpaceX將加碼捐股",
    "link": "https://www.cna.com.tw/news/aopl/202612180237.aspx",
-   "source": "中央社財經",
+   "source": "中央社國際",
    "published_at": "Fri, 18 Dec 2026 17:04:26 +0800",
    "level": null,
    "keyword": null
@@ -482,38 +514,6 @@
    "link": "https://www.cna.com.tw/news/aopl/202612180234.aspx",
    "source": "中央社國際",
    "published_at": "Fri, 18 Dec 2026 16:59:19 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "立院通過民眾黨團提案　國會同意前停發水庫光電執照",
-   "link": "https://www.cna.com.tw/news/aipl/202612180229.aspx",
-   "source": "中央社政治",
-   "published_at": "Fri, 18 Dec 2026 16:51:08 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "俄官員稱克里米亞大橋再遭烏克蘭攻擊　交通中斷",
-   "link": "https://www.cna.com.tw/news/aopl/202612180226.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 18 Dec 2026 16:41:02 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "民進黨高雄正副議長人選　派系決議議長支持康裕成",
-   "link": "https://www.cna.com.tw/news/aipl/202612180224.aspx",
-   "source": "中央社政治",
-   "published_at": "Fri, 18 Dec 2026 16:39:57 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "因應國際局勢　卓榮泰指示全力配合立院完成總預算審議",
-   "link": "https://www.cna.com.tw/news/aipl/202612180222.aspx",
-   "source": "中央社政治",
-   "published_at": "Fri, 18 Dec 2026 16:38:53 +0800",
    "level": null,
    "keyword": null
   }
