@@ -1468,20 +1468,20 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-18T12:00:44+08:00",
+    "updated_at": "2026-12-18T12:30:40+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
         "symbol": "006204",
         "name": "豐臺灣",
-        "price": 195.9,
-        "change_pct": 1.61
+        "price": 193.0,
+        "change_pct": 0.1
       },
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 90.1,
-        "change_pct": 0.11
+        "price": 89.95,
+        "change_pct": -0.06
       },
       {
         "symbol": "2330",
@@ -1495,8 +1495,8 @@
       {
         "symbol": "8088",
         "name": "品安",
-        "price": 39.55,
-        "change_pct": 2.46,
+        "price": 39.35,
+        "change_pct": 1.94,
         "support": "35",
         "stop": "33.95",
         "take_profit": "38.95",
@@ -1515,8 +1515,8 @@
       {
         "symbol": "2233",
         "name": "宇隆",
-        "price": 114.5,
-        "change_pct": 8.53,
+        "price": 114.0,
+        "change_pct": 8.06,
         "support": "95.5",
         "stop": "92.6",
         "take_profit": "108",
@@ -1525,8 +1525,8 @@
       {
         "symbol": "6938",
         "name": "藍新資訊",
-        "price": 108.5,
-        "change_pct": 0.93,
+        "price": 110.5,
+        "change_pct": 2.79,
         "support": "103.5",
         "stop": "100.5",
         "take_profit": "111.5",
@@ -1535,8 +1535,8 @@
       {
         "symbol": "2451",
         "name": "創見",
-        "price": 267.0,
-        "change_pct": 0.95,
+        "price": 266.5,
+        "change_pct": 0.76,
         "support": "232",
         "stop": "225",
         "take_profit": "268",
@@ -1555,8 +1555,8 @@
       {
         "symbol": "1519",
         "name": "華城",
-        "price": 603.0,
-        "change_pct": 3.25,
+        "price": 597.0,
+        "change_pct": 2.23,
         "support": "513",
         "stop": "498",
         "take_profit": "594",
@@ -1575,18 +1575,18 @@
       {
         "symbol": "3059",
         "name": "華晶科",
-        "price": 37.95,
-        "change_pct": 1.88,
+        "price": 38.1,
+        "change_pct": 2.28,
         "support": "34.95",
         "stop": "33.9",
         "take_profit": "38.05",
-        "position": "支撐之上"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "6697",
         "name": "東捷資訊",
-        "price": 68.6,
-        "change_pct": -2.14,
+        "price": 69.1,
+        "change_pct": -1.43,
         "support": "61.8",
         "stop": "59.9",
         "take_profit": "72.3",
@@ -1595,8 +1595,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 70.9,
-        "change_pct": 1.29,
+        "price": 70.85,
+        "change_pct": 1.21,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1615,8 +1615,8 @@
       {
         "symbol": "00936",
         "name": "台新永續高息中小",
-        "price": 18.96,
-        "change_pct": 0.64,
+        "price": 18.85,
+        "change_pct": 0.05,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1625,8 +1625,8 @@
       {
         "symbol": "00662",
         "name": "富邦NASDAQ",
-        "price": 23.04,
-        "change_pct": 2.49,
+        "price": 23.05,
+        "change_pct": 2.54,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1635,8 +1635,8 @@
       {
         "symbol": "00997A",
         "name": "主動群益美國增長",
-        "price": 9.19,
-        "change_pct": 1.77,
+        "price": 9.18,
+        "change_pct": 1.66,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -1645,7 +1645,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 1.47,
+      "score_pct": 1.14,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
