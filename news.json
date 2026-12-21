@@ -1,9 +1,25 @@
 {
- "generated_at": "2026-12-22T00:49:56+08:00",
+ "generated_at": "2026-12-22T02:12:37+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [],
  "items": [
+  {
+   "title": "Anthropic納入那指100首日　早盤股價大跌11%",
+   "link": "https://www.cna.com.tw/news/afe/202612210311.aspx",
+   "source": "中央社財經",
+   "published_at": "Mon, 21 Dec 2026 23:53:26 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "廣達伺服器事業交棒　研發出身趙茂贊明年1/5接任",
+   "link": "https://www.cna.com.tw/news/afe/202612210310.aspx",
+   "source": "中央社財經",
+   "published_at": "Mon, 21 Dec 2026 23:31:23 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "路透：輝達面臨2份股東提案　要求降低罷免董事門檻揭露遊說金額",
    "link": "https://www.cna.com.tw/news/aopl/202612210309.aspx",
@@ -361,22 +377,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612210255.aspx",
    "source": "中央社政治",
    "published_at": "Mon, 21 Dec 2026 18:46:16 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台股11月挫跌4092點　全體證券商獲利14億元、月減逾8成",
-   "link": "https://www.cna.com.tw/news/afe/202612210253.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 21 Dec 2026 18:42:12 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日經：日本政府干預匯市　渡邊太太套利意外成為贏家",
-   "link": "https://www.cna.com.tw/news/aopl/202612210252.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 21 Dec 2026 18:41:09 +0800",
    "level": null,
    "keyword": null
   },
