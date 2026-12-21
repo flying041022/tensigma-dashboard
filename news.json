@@ -1,9 +1,74 @@
 {
- "generated_at": "2026-12-22T02:12:37+08:00",
+ "generated_at": "2026-12-22T05:52:05+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
- "alerts": [],
+ "alerts": [
+  {
+   "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+   "link": "https://www.cna.com.tw/news/aopl/202612220003.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 01:49:36 +0800",
+   "level": "major",
+   "keyword": "關稅"
+  }
+ ],
  "items": [
+  {
+   "title": "安理會選出聯合國代理秘書長　待聯大會議批准",
+   "link": "https://www.cna.com.tw/news/aopl/202612220008.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 05:34:50 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "Anthropic修訂Claude章程　以防範AI代理遭濫用",
+   "link": "https://www.cna.com.tw/news/ait/202612220007.aspx",
+   "source": "中央社科技",
+   "published_at": "Tue, 22 Dec 2026 04:49:47 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "黃仁勳年終信向輝達員工致歉　並敦促在AI保持領先",
+   "link": "https://www.cna.com.tw/news/aopl/202612220006.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 04:43:45 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "以色列新總理將會晤川普　預告主要商討議題為伊朗",
+   "link": "https://www.cna.com.tw/news/aopl/202612220005.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 03:19:41 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "早稻田大學生涉買大麻菸油　台灣留學生獲不起訴",
+   "link": "https://www.cna.com.tw/news/aopl/202612220004.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 02:43:39 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "歐盟與英國再延電動車關稅　盼減輕車廠負擔",
+   "link": "https://www.cna.com.tw/news/aopl/202612220003.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 01:49:36 +0800",
+   "level": "major",
+   "keyword": "關稅"
+  },
+  {
+   "title": "歐元區12月消費者信心改善　歐洲股市收高",
+   "link": "https://www.cna.com.tw/news/afe/202612220002.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 01:24:33 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "Anthropic納入那指100首日　早盤股價大跌11%",
    "link": "https://www.cna.com.tw/news/afe/202612210311.aspx",
@@ -269,14 +334,6 @@
    "keyword": null
   },
   {
-   "title": "印度德里公車失控撞車輛行人　釀6死逾30傷",
-   "link": "https://www.cna.com.tw/news/aopl/202612210273.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 21 Dec 2026 20:00:55 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "北京小飛機撞高樓事故後　中國低空經濟降溫",
    "link": "https://www.cna.com.tw/news/acn/202612210272.aspx",
    "source": "中央社兩岸",
@@ -325,50 +382,10 @@
    "keyword": null
   },
   {
-   "title": "英國耳聾貓咪叫聲飆82.7分貝　獲最吵喵叫聲世界紀錄",
-   "link": "https://www.cna.com.tw/news/aopl/202612210263.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 21 Dec 2026 19:07:33 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "內政部：宣誓應公開　當選人遭羈押禁見無法就職",
    "link": "https://www.cna.com.tw/news/aipl/202612210262.aspx",
    "source": "中央社政治",
    "published_at": "Mon, 21 Dec 2026 19:05:31 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "菲律賓「參院喬王」索托接受副總統提名　承諾全力輔政",
-   "link": "https://www.cna.com.tw/news/aopl/202612210261.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 21 Dec 2026 19:02:29 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "泰警方南部小島救出240名外來移民　追查人口販運集團",
-   "link": "https://www.cna.com.tw/news/aopl/202612210259.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 21 Dec 2026 18:59:25 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "華爾街日報：輝達靠東南亞業者大賺中國算力商機",
-   "link": "https://www.cna.com.tw/news/aopl/202612210257.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 21 Dec 2026 18:52:20 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "威剛擬買回6000張庫藏股　區間價格222.6至416.9元",
-   "link": "https://www.cna.com.tw/news/afe/202612210256.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 21 Dec 2026 18:50:18 +0800",
    "level": null,
    "keyword": null
   },
@@ -473,14 +490,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612210168.aspx",
    "source": "中央社兩岸",
    "published_at": "Mon, 21 Dec 2026 15:42:09 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "選前索羅斯、光電板等4案　吳釗燮：境外操作足跡顯著",
-   "link": "https://www.cna.com.tw/news/aipl/202612210167.aspx",
-   "source": "中央社政治",
-   "published_at": "Mon, 21 Dec 2026 15:40:07 +0800",
    "level": null,
    "keyword": null
   }
