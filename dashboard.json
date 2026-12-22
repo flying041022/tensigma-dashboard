@@ -1,1637 +1,7444 @@
 {
-  "schema_version": "1.0",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T05:35:12+08:00",
-  "data_dates": null,
-  "brief": {
-    "conclusion": "規則版早報（未使用 Claude）：中線中性（信心 0.21）；加權指數 39,521（+2.82%）；短線偏多、中線中性，節奏不一致。",
-    "top3": "1. 趨勢：短線偏多、中線中性、長線中性；翻轉條件見趨勢表\n2. 推薦觀察（前 3 檔）：6183 關貿、4919 新唐、7749 意騰-KY，進出依支撐／停損，不追高\n3. 今日情境：盤整",
-    "max_risk": "無明確偏空訊號，但規則版未做新聞判讀，突發事件以突發監控為準。",
-    "key_events": "今日無已知重大事件（規則版）"
+ "schema_version": "1.0",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T10:28:07+08:00",
+ "data_dates": null,
+ "brief": {
+  "conclusion": "規則版早報（未使用 Claude）：中線中性（信心 0.21）；加權指數 39,521（+2.82%）；短線偏多、中線中性，節奏不一致。",
+  "top3": "1. 趨勢：短線偏多、中線中性、長線中性；翻轉條件見趨勢表\n2. 推薦觀察（前 3 檔）：6183 關貿、4919 新唐、7749 意騰-KY，進出依支撐／停損，不追高\n3. 今日情境：盤整",
+  "max_risk": "無明確偏空訊號，但規則版未做新聞判讀，突發事件以突發監控為準。",
+  "key_events": "今日無已知重大事件（規則版）"
+ },
+ "market": {
+  "taiex": {
+   "close": 39520.69,
+   "change": 1083.31,
+   "change_pct": 2.82,
+   "change_3d_pct": 7.2,
+   "change_20d_pct": 7.36,
+   "ma5": 37838.78,
+   "ma5_slope_pct": 1.89,
+   "dist_ma5_pct": 4.44,
+   "ma20": 39105.44,
+   "ma20_slope_pct": -0.3,
+   "dist_ma20_pct": 1.06,
+   "ma60": 41178.68,
+   "ma60_slope_pct": 14.09,
+   "dist_ma60_pct": -4.03,
+   "ma240": 24755.16,
+   "ma240_slope_pct": 8.79,
+   "dist_ma240_pct": 59.65,
+   "rsi14": 51.16,
+   "macd_dif": -719.0,
+   "macd_dea": -760.71,
+   "macd_hist": 41.7,
+   "macd_hist_prev": -111.23,
+   "high_52w": 49822.55,
+   "low_52w": 12666.12,
+   "pos_52w": 0.72,
+   "turnover_100m": 7536.5
   },
-  "market": {
-    "taiex": {
-      "close": 39520.69,
-      "change": 1083.31,
-      "change_pct": 2.82,
-      "change_3d_pct": 7.2,
-      "change_20d_pct": 7.36,
-      "ma5": 37838.78,
-      "ma5_slope_pct": 1.89,
-      "dist_ma5_pct": 4.44,
-      "ma20": 39105.44,
-      "ma20_slope_pct": -0.3,
-      "dist_ma20_pct": 1.06,
-      "ma60": 41178.68,
-      "ma60_slope_pct": 14.09,
-      "dist_ma60_pct": -4.03,
-      "ma240": 24755.16,
-      "ma240_slope_pct": 8.79,
-      "dist_ma240_pct": 59.65,
-      "rsi14": 51.16,
-      "macd_dif": -719.0,
-      "macd_dea": -760.71,
-      "macd_hist": 41.7,
-      "macd_hist_prev": -111.23,
-      "high_52w": 49822.55,
-      "low_52w": 12666.12,
-      "pos_52w": 0.72,
-      "turnover_100m": 7536.5
-    },
-    "chips": {
-      "institutional": {
-        "unit": "億元",
-        "date": "2026-12-21",
-        "foreign_today": 505.59,
-        "foreign_5d": 527.86,
-        "foreign_20d": -2761.23,
-        "foreign_streak": 2,
-        "trust_today": 41.8,
-        "trust_5d": 39.22,
-        "trust_20d": 1374.11,
-        "trust_streak": 1,
-        "dealer_today": 97.82,
-        "dealer_5d": 211.65,
-        "dealer_20d": -705.54,
-        "dealer_streak": 6,
-        "total_today": 645.21
-      },
-      "futures_oi": {
-        "unit": "口",
-        "date": "2026-12-21",
-        "foreign_net": -107488.0,
-        "foreign_change_1d": -2857.0,
-        "foreign_change_5d": -15556.0,
-        "trust_net": 102386.0,
-        "trust_change_1d": 1837.0,
-        "trust_change_5d": 5311.0,
-        "dealer_net": -3280.0,
-        "dealer_change_1d": -1109.0,
-        "dealer_change_5d": -1045.0
-      },
-      "margin": {
-        "unit": "張（金額為億元）",
-        "date": "2026-12-21",
-        "balance": 8464746.0,
-        "change_1d_pct": -0.11,
-        "change_5d_pct": -0.05,
-        "short_balance": 192975.0,
-        "amount_100m": 4240.06
-      }
-    },
-    "overnight": {
-      "us": {
-        "^SOX": {
-          "name": "費城半導體",
-          "date": "2026-12-21",
-          "close": 10125.62,
-          "change_pct": -0.67
-        },
-        "^IXIC": {
-          "name": "那斯達克",
-          "date": "2026-12-21",
-          "close": 25017.28,
-          "change_pct": 0.52
-        },
-        "^GSPC": {
-          "name": "標普 500",
-          "date": "2026-12-21",
-          "close": 7349.16,
-          "change_pct": 0.66
-        },
-        "^VIX": {
-          "name": "VIX 恐慌指數",
-          "date": "2026-12-21",
-          "close": 17.0,
-          "change_pct": -2.24
-        },
-        "TWD=X": {
-          "name": "美元兌台幣",
-          "date": "2026-12-21",
-          "close": 33.01,
-          "change_pct": -0.27
-        }
-      },
-      "tsm_adr": {
-        "date": "2026-12-21",
-        "close": 358.04,
-        "change_pct": 0.84
-      },
-      "night_session": {
-        "label_date": "2026-12-22",
-        "contract": "202701",
-        "close": 39880.0,
-        "change_pct": -0.03,
-        "high": 40074.0,
-        "low": 39514.0
-      },
-      "day_session": {
-        "date": "2026-12-21",
-        "contract": "202701",
-        "close": 39873.0,
-        "change_pct": 2.95
-      }
-    }
-  },
-  "trends": {
-    "market": {
-      "short": {
-        "stance": "bullish",
-        "confidence": 0.39,
-        "flip_conditions": "跌破 MA5 37,838.78 轉中性/偏空",
-        "score": 26.2,
-        "calibrated_probability": null
-      },
-      "mid": {
-        "stance": "neutral",
-        "confidence": 0.21,
-        "flip_conditions": "站上 MA20 39,105.44 轉偏多、跌破 MA20 39,105.44 轉偏空",
-        "score": 14.3,
-        "calibrated_probability": null
-      },
-      "long": {
-        "stance": "neutral",
-        "confidence": 0.1,
-        "flip_conditions": "站上 MA60 41,178.68 轉偏多、跌破 MA60 41,178.68 轉偏空",
-        "score": -6.9,
-        "calibrated_probability": null
-      },
-      "very_short": null
-    },
-    "stocks": [
-      {
-        "symbol": "2059",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.18,
-            "flip_conditions": "站上 MA5 5,778.00 轉偏多、跌破 MA5 5,778.00 轉偏空",
-            "score": 12.2,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.07,
-            "flip_conditions": "站上 MA20 6,550.50 轉偏多、跌破 MA20 6,550.50 轉偏空",
-            "score": 4.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.49,
-            "flip_conditions": "站回 MA60 8,606.75 轉中性/偏多",
-            "score": -32.5,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2308",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 1,017.00 轉中性/偏空",
-            "score": 71.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.91,
-            "flip_conditions": "跌破 MA20 1,074.75 轉中性/偏空",
-            "score": 60.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.56,
-            "flip_conditions": "站回 MA60 1,368.75 轉中性/偏多",
-            "score": -37.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2317",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 216.90 轉中性/偏空",
-            "score": 78.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 217.82 轉中性/偏空",
-            "score": 75.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.01,
-            "flip_conditions": "站上 MA60 233.47 轉偏多、跌破 MA60 233.47 轉偏空",
-            "score": -0.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2330",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 2,086.00 轉中性/偏空",
-            "score": 76.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.38,
-            "flip_conditions": "跌破 MA20 2,157.00 轉中性/偏空",
-            "score": 25.3,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.09,
-            "flip_conditions": "站上 MA60 2,300.17 轉偏多、跌破 MA60 2,300.17 轉偏空",
-            "score": 5.7,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2345",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.97,
-            "flip_conditions": "跌破 MA5 1,759.00 轉中性/偏空",
-            "score": 64.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 1,629.00 轉中性/偏空",
-            "score": 72.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.46,
-            "flip_conditions": "跌破 MA60 1,691.33 轉中性/偏空",
-            "score": 30.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2356",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.82,
-            "flip_conditions": "跌破 MA5 40.36 轉中性/偏空",
-            "score": 55.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.48,
-            "flip_conditions": "跌破 MA20 41.00 轉中性/偏空",
-            "score": 31.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.57,
-            "flip_conditions": "站回 MA60 50.54 轉中性/偏多",
-            "score": -38.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2376",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.89,
-            "flip_conditions": "跌破 MA5 228.10 轉中性/偏空",
-            "score": 59.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.01,
-            "flip_conditions": "站上 MA20 248.30 轉偏多、跌破 MA20 248.30 轉偏空",
-            "score": 1.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.52,
-            "flip_conditions": "站回 MA60 304.80 轉中性/偏多",
-            "score": -34.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2382",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 271.90 轉中性/偏空",
-            "score": 70.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 271.45 轉中性/偏空",
-            "score": 84.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.24,
-            "flip_conditions": "站上 MA60 297.19 轉偏多、跌破 MA60 297.19 轉偏空",
-            "score": -15.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2383",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.07,
-            "flip_conditions": "站上 MA5 3,768.00 轉偏多、跌破 MA5 3,768.00 轉偏空",
-            "score": 5.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.16,
-            "flip_conditions": "站上 MA20 3,867.75 轉偏多、跌破 MA20 3,867.75 轉偏空",
-            "score": -10.5,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.39,
-            "flip_conditions": "站回 MA60 4,428.08 轉中性/偏多",
-            "score": -26.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2454",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 3,587.00 轉中性/偏空",
-            "score": 75.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.73,
-            "flip_conditions": "跌破 MA20 3,738.75 轉中性/偏空",
-            "score": 48.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.26,
-            "flip_conditions": "站上 MA60 4,075.83 轉偏多、跌破 MA60 4,075.83 轉偏空",
-            "score": -17.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3017",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.89,
-            "flip_conditions": "跌破 MA5 2,427.00 轉中性/偏空",
-            "score": 59.1,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.06,
-            "flip_conditions": "站上 MA20 2,620.75 轉偏多、跌破 MA20 2,620.75 轉偏空",
-            "score": -3.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.38,
-            "flip_conditions": "站回 MA60 2,927.25 轉中性/偏多",
-            "score": -25.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3037",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 620.20 轉中性/偏空",
-            "score": 69.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.25,
-            "flip_conditions": "站上 MA20 669.45 轉偏多、跌破 MA20 669.45 轉偏空",
-            "score": 16.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.42,
-            "flip_conditions": "站回 MA60 888.25 轉中性/偏多",
-            "score": -28.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3163",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.59,
-            "flip_conditions": "跌破 MA5 343.80 轉中性/偏空",
-            "score": 39.3,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.37,
-            "flip_conditions": "站上 MA20 377.00 轉偏多、跌破 MA20 377.00 轉偏空",
-            "score": 24.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.61,
-            "flip_conditions": "站回 MA60 492.48 轉中性/偏多",
-            "score": -40.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3231",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.72,
-            "flip_conditions": "跌破 MA5 145.80 轉中性/偏空",
-            "score": 48.2,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.36,
-            "flip_conditions": "站上 MA20 156.32 轉偏多、跌破 MA20 156.32 轉偏空",
-            "score": -24.1,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.38,
-            "flip_conditions": "站回 MA60 170.85 轉中性/偏多",
-            "score": -25.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3324",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 842.60 轉中性/偏空",
-            "score": 67.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.62,
-            "flip_conditions": "跌破 MA20 862.45 轉中性/偏空",
-            "score": 41.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.53,
-            "flip_conditions": "站回 MA60 1,175.13 轉中性/偏多",
-            "score": -35.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3443",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.87,
-            "flip_conditions": "跌破 MA5 6,613.00 轉中性/偏空",
-            "score": 57.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 6,186.75 轉中性/偏空",
-            "score": 78.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.37,
-            "flip_conditions": "站上 MA60 7,102.50 轉偏多、跌破 MA60 7,102.50 轉偏空",
-            "score": 24.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3661",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 4,469.00 轉中性/偏空",
-            "score": 67.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 4,098.75 轉中性/偏空",
-            "score": 73.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA60 3,810.17 轉中性/偏空",
-            "score": 77.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "4958",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.19,
-            "flip_conditions": "站上 MA5 290.40 轉偏多、跌破 MA5 290.40 轉偏空",
-            "score": 12.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.9,
-            "flip_conditions": "站回 MA20 345.10 轉中性/偏多",
-            "score": -59.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.46,
-            "flip_conditions": "站回 MA60 437.79 轉中性/偏多",
-            "score": -30.7,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "5274",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.38,
-            "flip_conditions": "跌破 MA5 11,882.00 轉中性/偏空",
-            "score": 25.3,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 11,008.50 轉中性/偏空",
-            "score": 67.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.43,
-            "flip_conditions": "站回 MA60 13,840.17 轉中性/偏多",
-            "score": -28.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6488",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 523.20 轉中性/偏空",
-            "score": 75.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.69,
-            "flip_conditions": "跌破 MA20 535.10 轉中性/偏空",
-            "score": 46.1,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 1.0,
-            "flip_conditions": "站回 MA60 724.28 轉中性/偏多",
-            "score": -68.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6669",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 1,543.00 轉中性/偏空",
-            "score": 75.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 1,537.00 轉中性/偏空",
-            "score": 89.6,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.33,
-            "flip_conditions": "站上 MA60 1,753.00 轉偏多、跌破 MA60 1,753.00 轉偏空",
-            "score": -21.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6944",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.99,
-            "flip_conditions": "跌破 MA5 563.00 轉中性/偏空",
-            "score": 65.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.71,
-            "flip_conditions": "跌破 MA20 553.88 轉中性/偏空",
-            "score": 47.3,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.49,
-            "flip_conditions": "站回 MA60 659.99 轉中性/偏多",
-            "score": -32.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AMD",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 479.04 轉中性/偏空",
-            "score": 72.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.79,
-            "flip_conditions": "跌破 MA20 445.25 轉中性/偏空",
-            "score": 62.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.38,
-            "flip_conditions": "站回 MA60 513.85 轉中性/偏多",
-            "score": -30.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AMZN",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 258.92 轉中性/偏空",
-            "score": 82.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 256.28 轉中性/偏空",
-            "score": 70.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.49,
-            "flip_conditions": "跌破 MA60 256.04 轉中性/偏空",
-            "score": 38.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "ANET",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 214.23 轉中性/偏空",
-            "score": 68.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 193.87 轉中性/偏空",
-            "score": 100.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.78,
-            "flip_conditions": "跌破 MA60 191.24 轉中性/偏空",
-            "score": 61.5,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "ARM",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 182.46 轉中性/偏空",
-            "score": 69.2,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 168.93 轉中性/偏空",
-            "score": 82.1,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 208.15 轉中性/偏多",
-            "score": -67.7,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AVGO",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 378.10 轉中性/偏空",
-            "score": 72.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 337.32 轉中性/偏空",
-            "score": 100.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.43,
-            "flip_conditions": "跌破 MA60 339.47 轉中性/偏空",
-            "score": 34.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "GOOGL",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.88,
-            "flip_conditions": "跌破 MA5 276.23 轉中性/偏空",
-            "score": 63.2,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.7,
-            "flip_conditions": "跌破 MA20 280.82 轉中性/偏空",
-            "score": 55.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 304.45 轉中性/偏多",
-            "score": -68.7,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "META",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.77,
-            "flip_conditions": "跌破 MA5 694.88 轉中性/偏空",
-            "score": 55.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 651.99 轉中性/偏空",
-            "score": 100.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.61,
-            "flip_conditions": "跌破 MA60 662.73 轉中性/偏空",
-            "score": 48.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "MSFT",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.87,
-            "flip_conditions": "跌破 MA5 438.94 轉中性/偏空",
-            "score": 62.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.05,
-            "flip_conditions": "站上 MA20 461.27 轉偏多、跌破 MA20 461.27 轉偏空",
-            "score": -4.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.67,
-            "flip_conditions": "站回 MA60 503.64 轉中性/偏多",
-            "score": -52.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "MU",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.08,
-            "flip_conditions": "站上 MA5 802.25 轉偏多、跌破 MA5 802.25 轉偏空",
-            "score": 5.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 725.76 轉中性/偏空",
-            "score": 75.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.64,
-            "flip_conditions": "站回 MA60 833.03 轉中性/偏多",
-            "score": -50.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "NVDA",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.87,
-            "flip_conditions": "跌破 MA5 132.59 轉中性/偏空",
-            "score": 62.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.16,
-            "flip_conditions": "站上 MA20 140.19 轉偏多、跌破 MA20 140.19 轉偏空",
-            "score": 12.3,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 182.40 轉中性/偏多",
-            "score": -91.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "SMCI",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 24.42 轉中性/偏空",
-            "score": 77.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 23.81 轉中性/偏空",
-            "score": 75.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 30.47 轉中性/偏多",
-            "score": -91.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "TSM",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 344.20 轉中性/偏空",
-            "score": 68.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.56,
-            "flip_conditions": "跌破 MA20 348.83 轉中性/偏空",
-            "score": 44.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 395.40 轉中性/偏多",
-            "score": -83.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "VRT",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 185.31 轉中性/偏空",
-            "score": 74.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 184.06 轉中性/偏空",
-            "score": 69.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 206.30 轉中性/偏多",
-            "score": -73.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      }
-    ]
-  },
-  "recommendations": {
-    "line": "今日情境：**盤整** → 推薦清單列出 短線個股、中線 ETF（見個人頻道，試行中）",
+  "chips": {
+   "institutional": {
+    "unit": "億元",
     "date": "2026-12-21",
-    "regime": "盤整",
-    "risk": "穩健",
-    "stocks": {
-      "short": [
-        {
-          "rank": 1,
-          "symbol": "6183",
-          "name": "關貿",
-          "industry": "資訊服務",
-          "score": 90.6,
-          "close": "115.5",
-          "close_raw": 115.5,
-          "support": "109",
-          "stop": "106",
-          "take_profit": "117",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 2,
-          "symbol": "4919",
-          "name": "新唐",
-          "industry": "半導體",
-          "score": 90.6,
-          "close": "112.5",
-          "close_raw": 112.5,
-          "support": "102.5",
-          "stop": "99.5",
-          "take_profit": "115",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 3,
-          "symbol": "7749",
-          "name": "意騰-KY",
-          "industry": "半導體",
-          "score": 90.6,
-          "close": "260",
-          "close_raw": 260.0,
-          "support": "241",
-          "stop": "234",
-          "take_profit": "266",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 4,
-          "symbol": "6697",
-          "name": "東捷資訊",
-          "industry": "資訊服務",
-          "score": 90.6,
-          "close": "74.3",
-          "close_raw": 74.3,
-          "support": "67.9",
-          "stop": "65.9",
-          "take_profit": "75.5",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 5,
-          "symbol": "2049",
-          "name": "上銀",
-          "industry": "電機機械",
-          "score": 90.4,
-          "close": "382.5",
-          "close_raw": 382.5,
-          "support": "323.5",
-          "stop": "313.5",
-          "take_profit": "393.5",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 6,
-          "symbol": "4968",
-          "name": "立積",
-          "industry": "半導體",
-          "score": 90.3,
-          "close": "81.1",
-          "close_raw": 81.1,
-          "support": "73.2",
-          "stop": "71",
-          "take_profit": "83.4",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 7,
-          "symbol": "4906",
-          "name": "正文",
-          "industry": "通信網路",
-          "score": 90.2,
-          "close": "36.1",
-          "close_raw": 36.1,
-          "support": "32.85",
-          "stop": "31.85",
-          "take_profit": "37",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 8,
-          "symbol": "3152",
-          "name": "璟德",
-          "industry": "通信網路",
-          "score": 90.2,
-          "close": "200.5",
-          "close_raw": 200.5,
-          "support": "183.5",
-          "stop": "178",
-          "take_profit": "205",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 9,
-          "symbol": "3213",
-          "name": "茂訊",
-          "industry": "電腦及週邊設備",
-          "score": 89.5,
-          "close": "113.5",
-          "close_raw": 113.5,
-          "support": "106.5",
-          "stop": "103",
-          "take_profit": "115",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 10,
-          "symbol": "3645",
-          "name": "達邁",
-          "industry": "電子零組件",
-          "score": 89.1,
-          "close": "47.65",
-          "close_raw": 47.65,
-          "support": "43.4",
-          "stop": "42.1",
-          "take_profit": "48.7",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        }
-      ]
-    },
-    "etfs": {
-      "mid": [
-        {
-          "symbol": "00875",
-          "name": "國泰網路資安",
-          "class": "產業主題",
-          "score": 95.0,
-          "close_raw": 75.65,
-          "close": "75.65",
-          "warn": ""
-        },
-        {
-          "symbol": "00988A",
-          "name": "主動統一全球創新",
-          "class": "海外指數",
-          "score": 88.9,
-          "close_raw": 13.72,
-          "close": "13.72",
-          "warn": ""
-        },
-        {
-          "symbol": "00936",
-          "name": "台新永續高息中小",
-          "class": "高股息",
-          "score": 85.3,
-          "close_raw": 19.2,
-          "close": "19.2",
-          "warn": ""
-        },
-        {
-          "symbol": "00989A",
-          "name": "主動摩根美國科技",
-          "class": "海外指數",
-          "score": 83.9,
-          "close_raw": 16.29,
-          "close": "16.29",
-          "warn": ""
-        },
-        {
-          "symbol": "00762",
-          "name": "元大全球AI",
-          "class": "海外指數",
-          "score": 83.8,
-          "close_raw": 100.55,
-          "close": "100.55",
-          "warn": ""
-        }
-      ]
-    },
-    "paused": false,
-    "restricted_count": 30,
-    "restricted_note": "",
-    "check_excluded": [],
-    "check_status": "未經 Claude 排除檢查（檢查步驟失敗或未執行）"
+    "foreign_today": 505.59,
+    "foreign_5d": 527.86,
+    "foreign_20d": -2761.23,
+    "foreign_streak": 2,
+    "trust_today": 41.8,
+    "trust_5d": 39.22,
+    "trust_20d": 1374.11,
+    "trust_streak": 1,
+    "dealer_today": 97.82,
+    "dealer_5d": 211.65,
+    "dealer_20d": -705.54,
+    "dealer_streak": 6,
+    "total_today": 645.21
+   },
+   "futures_oi": {
+    "unit": "口",
+    "date": "2026-12-21",
+    "foreign_net": -107488.0,
+    "foreign_change_1d": -2857.0,
+    "foreign_change_5d": -15556.0,
+    "trust_net": 102386.0,
+    "trust_change_1d": 1837.0,
+    "trust_change_5d": 5311.0,
+    "dealer_net": -3280.0,
+    "dealer_change_1d": -1109.0,
+    "dealer_change_5d": -1045.0
+   },
+   "margin": {
+    "unit": "張（金額為億元）",
+    "date": "2026-12-21",
+    "balance": 8464746.0,
+    "change_1d_pct": -0.11,
+    "change_5d_pct": -0.05,
+    "short_balance": 192975.0,
+    "amount_100m": 4240.06
+   }
   },
-  "accuracy": {
-    "rules": {
-      "short": {
-        "1d_direction": {
-          "samples": 20,
-          "hits": 13,
-          "pending": 0,
-          "hit_rate": 0.65,
-          "status": "ok"
-        },
-        "5d_band": {
-          "samples": 20,
-          "hits": 1,
-          "pending": 144,
-          "hit_rate": 0.05,
-          "status": "ok"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 20,
-          "hits": 3,
-          "pending": 661,
-          "hit_rate": 0.15,
-          "status": "ok"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 1080,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
+  "overnight": {
+   "us": {
+    "^SOX": {
+     "name": "費城半導體",
+     "date": "2026-12-21",
+     "close": 10125.62,
+     "change_pct": -0.67
     },
-    "llm": {
-      "short": {
-        "1d_direction": {
-          "samples": 20,
-          "hits": 17,
-          "pending": 0,
-          "hit_rate": 0.85,
-          "status": "ok"
-        },
-        "5d_band": {
-          "samples": 20,
-          "hits": 0,
-          "pending": 0,
-          "hit_rate": 0.0,
-          "status": "ok"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 20,
-          "hits": 3,
-          "pending": 517,
-          "hit_rate": 0.15,
-          "status": "ok"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 936,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
+    "^IXIC": {
+     "name": "那斯達克",
+     "date": "2026-12-21",
+     "close": 25017.28,
+     "change_pct": 0.52
     },
-    "recommend": {
-      "short": {
-        "1d_direction": {
-          "samples": 4,
-          "hits": 3,
-          "pending": 146,
-          "hit_rate": null,
-          "status": "insufficient"
-        },
-        "5d_band": {
-          "samples": 4,
-          "hits": 3,
-          "pending": 146,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 150,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 0,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
+    "^GSPC": {
+     "name": "標普 500",
+     "date": "2026-12-21",
+     "close": 7349.16,
+     "change_pct": 0.66
+    },
+    "^VIX": {
+     "name": "VIX 恐慌指數",
+     "date": "2026-12-21",
+     "close": 17.0,
+     "change_pct": -2.24
+    },
+    "TWD=X": {
+     "name": "美元兌台幣",
+     "date": "2026-12-22",
+     "close": 33.03,
+     "change_pct": -0.21
     }
-  },
-  "alerts": [],
-  "news": null,
-  "data_quality": [
-    "market.md 不存在，brief 欄位為 null",
-    "predictions.json 不存在",
-    "predictions.json 缺檔，trends 改由 snapshot market.scores 與 stocks scores 規則產生",
-    "calibration: snapshot 無 prediction_history，calibration=null",
-    "brief 結論為 null，已用 rule_brief 規則早報補齊（無 Claude）"
-  ],
-  "calibration": null,
-  "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
-  "intraday": {
-    "mode": "intraday",
-    "updated_at": "2026-12-22T10:00:47+08:00",
-    "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
-    "proxies": [
-      {
-        "symbol": "006204",
-        "name": "豐臺灣",
-        "price": 199.3,
-        "change_pct": 3.29
-      },
-      {
-        "symbol": "0050",
-        "name": "元大台灣50",
-        "price": 92.25,
-        "change_pct": -1.07
-      },
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "price": 2170.0,
-        "change_pct": -1.14
-      }
-    ],
-    "overnight": [],
-    "recommendations": [
-      {
-        "symbol": "6183",
-        "name": "關貿",
-        "price": 116.5,
-        "change_pct": 0.87,
-        "support": "109",
-        "stop": "106",
-        "take_profit": "117",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "4919",
-        "name": "新唐",
-        "price": 122.0,
-        "change_pct": 8.44,
-        "support": "102.5",
-        "stop": "99.5",
-        "take_profit": "115",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "7749",
-        "name": "意騰-KY",
-        "price": 269.5,
-        "change_pct": 3.65,
-        "support": "241",
-        "stop": "234",
-        "take_profit": "266",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "6697",
-        "name": "東捷資訊",
-        "price": 81.7,
-        "change_pct": 9.96,
-        "support": "67.9",
-        "stop": "65.9",
-        "take_profit": "75.5",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "2049",
-        "name": "上銀",
-        "price": 396.0,
-        "change_pct": 3.53,
-        "support": "323.5",
-        "stop": "313.5",
-        "take_profit": "393.5",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "4968",
-        "name": "立積",
-        "price": 89.2,
-        "change_pct": 9.99,
-        "support": "73.2",
-        "stop": "71",
-        "take_profit": "83.4",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "4906",
-        "name": "正文",
-        "price": 38.8,
-        "change_pct": 7.48,
-        "support": "32.85",
-        "stop": "31.85",
-        "take_profit": "37",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "3152",
-        "name": "璟德",
-        "price": 207.5,
-        "change_pct": 3.49,
-        "support": "183.5",
-        "stop": "178",
-        "take_profit": "205",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "3213",
-        "name": "茂訊",
-        "price": 116.0,
-        "change_pct": 2.65,
-        "support": "106.5",
-        "stop": "103",
-        "take_profit": "115",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "3645",
-        "name": "達邁",
-        "price": 52.1,
-        "change_pct": 9.34,
-        "support": "43.4",
-        "stop": "42.1",
-        "take_profit": "48.7",
-        "position": "已到／超過停利"
-      },
-      {
-        "symbol": "00875",
-        "name": "國泰網路資安",
-        "price": 75.75,
-        "change_pct": -0.07,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00988A",
-        "name": "主動統一全球創新",
-        "price": 13.58,
-        "change_pct": -0.88,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00936",
-        "name": "台新永續高息中小",
-        "price": 19.42,
-        "change_pct": 1.09,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00989A",
-        "name": "主動摩根美國科技",
-        "price": 16.31,
-        "change_pct": 0.25,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00762",
-        "name": "元大全球AI",
-        "price": 100.35,
-        "change_pct": -0.25,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      }
-    ],
-    "very_short": {
-      "stance": "偏多",
-      "score_pct": 1.8,
-      "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
-    }
+   },
+   "tsm_adr": {
+    "date": "2026-12-21",
+    "close": 358.04,
+    "change_pct": 0.84
+   },
+   "night_session": {
+    "label_date": "2026-12-22",
+    "contract": "202701",
+    "close": 39880.0,
+    "change_pct": -0.03,
+    "high": 40074.0,
+    "low": 39514.0
+   },
+   "day_session": {
+    "date": "2026-12-21",
+    "contract": "202701",
+    "close": 39873.0,
+    "change_pct": 2.95
+   }
   }
+ },
+ "trends": {
+  "market": {
+   "short": {
+    "stance": "bullish",
+    "confidence": 0.39,
+    "flip_conditions": "跌破 MA5 37,838.78 轉中性/偏空",
+    "score": 26.2,
+    "calibrated_probability": null
+   },
+   "mid": {
+    "stance": "neutral",
+    "confidence": 0.21,
+    "flip_conditions": "站上 MA20 39,105.44 轉偏多、跌破 MA20 39,105.44 轉偏空",
+    "score": 14.3,
+    "calibrated_probability": null
+   },
+   "long": {
+    "stance": "neutral",
+    "confidence": 0.1,
+    "flip_conditions": "站上 MA60 41,178.68 轉偏多、跌破 MA60 41,178.68 轉偏空",
+    "score": -6.9,
+    "calibrated_probability": null
+   },
+   "very_short": null
+  },
+  "stocks": [
+   {
+    "symbol": "2059",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.18,
+      "flip_conditions": "站上 MA5 5,778.00 轉偏多、跌破 MA5 5,778.00 轉偏空",
+      "score": 12.2,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.07,
+      "flip_conditions": "站上 MA20 6,550.50 轉偏多、跌破 MA20 6,550.50 轉偏空",
+      "score": 4.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.49,
+      "flip_conditions": "站回 MA60 8,606.75 轉中性/偏多",
+      "score": -32.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2308",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 1,017.00 轉中性/偏空",
+      "score": 71.9,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.91,
+      "flip_conditions": "跌破 MA20 1,074.75 轉中性/偏空",
+      "score": 60.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.56,
+      "flip_conditions": "站回 MA60 1,368.75 轉中性/偏多",
+      "score": -37.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2317",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 216.90 轉中性/偏空",
+      "score": 78.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 217.82 轉中性/偏空",
+      "score": 75.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.01,
+      "flip_conditions": "站上 MA60 233.47 轉偏多、跌破 MA60 233.47 轉偏空",
+      "score": -0.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2330",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 2,086.00 轉中性/偏空",
+      "score": 76.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.38,
+      "flip_conditions": "跌破 MA20 2,157.00 轉中性/偏空",
+      "score": 25.3,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.09,
+      "flip_conditions": "站上 MA60 2,300.17 轉偏多、跌破 MA60 2,300.17 轉偏空",
+      "score": 5.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2345",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.97,
+      "flip_conditions": "跌破 MA5 1,759.00 轉中性/偏空",
+      "score": 64.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 1,629.00 轉中性/偏空",
+      "score": 72.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.46,
+      "flip_conditions": "跌破 MA60 1,691.33 轉中性/偏空",
+      "score": 30.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2356",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.82,
+      "flip_conditions": "跌破 MA5 40.36 轉中性/偏空",
+      "score": 55.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.48,
+      "flip_conditions": "跌破 MA20 41.00 轉中性/偏空",
+      "score": 31.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.57,
+      "flip_conditions": "站回 MA60 50.54 轉中性/偏多",
+      "score": -38.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2376",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.89,
+      "flip_conditions": "跌破 MA5 228.10 轉中性/偏空",
+      "score": 59.5,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.01,
+      "flip_conditions": "站上 MA20 248.30 轉偏多、跌破 MA20 248.30 轉偏空",
+      "score": 1.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.52,
+      "flip_conditions": "站回 MA60 304.80 轉中性/偏多",
+      "score": -34.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2382",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 271.90 轉中性/偏空",
+      "score": 70.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 271.45 轉中性/偏空",
+      "score": 84.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.24,
+      "flip_conditions": "站上 MA60 297.19 轉偏多、跌破 MA60 297.19 轉偏空",
+      "score": -15.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2383",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.07,
+      "flip_conditions": "站上 MA5 3,768.00 轉偏多、跌破 MA5 3,768.00 轉偏空",
+      "score": 5.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.16,
+      "flip_conditions": "站上 MA20 3,867.75 轉偏多、跌破 MA20 3,867.75 轉偏空",
+      "score": -10.5,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.39,
+      "flip_conditions": "站回 MA60 4,428.08 轉中性/偏多",
+      "score": -26.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2454",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 3,587.00 轉中性/偏空",
+      "score": 75.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.73,
+      "flip_conditions": "跌破 MA20 3,738.75 轉中性/偏空",
+      "score": 48.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.26,
+      "flip_conditions": "站上 MA60 4,075.83 轉偏多、跌破 MA60 4,075.83 轉偏空",
+      "score": -17.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3017",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.89,
+      "flip_conditions": "跌破 MA5 2,427.00 轉中性/偏空",
+      "score": 59.1,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.06,
+      "flip_conditions": "站上 MA20 2,620.75 轉偏多、跌破 MA20 2,620.75 轉偏空",
+      "score": -3.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.38,
+      "flip_conditions": "站回 MA60 2,927.25 轉中性/偏多",
+      "score": -25.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3037",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 620.20 轉中性/偏空",
+      "score": 69.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.25,
+      "flip_conditions": "站上 MA20 669.45 轉偏多、跌破 MA20 669.45 轉偏空",
+      "score": 16.8,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.42,
+      "flip_conditions": "站回 MA60 888.25 轉中性/偏多",
+      "score": -28.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3163",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.59,
+      "flip_conditions": "跌破 MA5 343.80 轉中性/偏空",
+      "score": 39.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.37,
+      "flip_conditions": "站上 MA20 377.00 轉偏多、跌破 MA20 377.00 轉偏空",
+      "score": 24.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.61,
+      "flip_conditions": "站回 MA60 492.48 轉中性/偏多",
+      "score": -40.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3231",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.72,
+      "flip_conditions": "跌破 MA5 145.80 轉中性/偏空",
+      "score": 48.2,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.36,
+      "flip_conditions": "站上 MA20 156.32 轉偏多、跌破 MA20 156.32 轉偏空",
+      "score": -24.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.38,
+      "flip_conditions": "站回 MA60 170.85 轉中性/偏多",
+      "score": -25.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3324",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 842.60 轉中性/偏空",
+      "score": 67.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.62,
+      "flip_conditions": "跌破 MA20 862.45 轉中性/偏空",
+      "score": 41.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.53,
+      "flip_conditions": "站回 MA60 1,175.13 轉中性/偏多",
+      "score": -35.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3443",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.87,
+      "flip_conditions": "跌破 MA5 6,613.00 轉中性/偏空",
+      "score": 57.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 6,186.75 轉中性/偏空",
+      "score": 78.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.37,
+      "flip_conditions": "站上 MA60 7,102.50 轉偏多、跌破 MA60 7,102.50 轉偏空",
+      "score": 24.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3661",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 4,469.00 轉中性/偏空",
+      "score": 67.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 4,098.75 轉中性/偏空",
+      "score": 73.8,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA60 3,810.17 轉中性/偏空",
+      "score": 77.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "4958",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.19,
+      "flip_conditions": "站上 MA5 290.40 轉偏多、跌破 MA5 290.40 轉偏空",
+      "score": 12.9,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.9,
+      "flip_conditions": "站回 MA20 345.10 轉中性/偏多",
+      "score": -59.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.46,
+      "flip_conditions": "站回 MA60 437.79 轉中性/偏多",
+      "score": -30.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "5274",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.38,
+      "flip_conditions": "跌破 MA5 11,882.00 轉中性/偏空",
+      "score": 25.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 11,008.50 轉中性/偏空",
+      "score": 67.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.43,
+      "flip_conditions": "站回 MA60 13,840.17 轉中性/偏多",
+      "score": -28.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6488",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 523.20 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.69,
+      "flip_conditions": "跌破 MA20 535.10 轉中性/偏空",
+      "score": 46.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 1.0,
+      "flip_conditions": "站回 MA60 724.28 轉中性/偏多",
+      "score": -68.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6669",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 1,543.00 轉中性/偏空",
+      "score": 75.9,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 1,537.00 轉中性/偏空",
+      "score": 89.6,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.33,
+      "flip_conditions": "站上 MA60 1,753.00 轉偏多、跌破 MA60 1,753.00 轉偏空",
+      "score": -21.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6944",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.99,
+      "flip_conditions": "跌破 MA5 563.00 轉中性/偏空",
+      "score": 65.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.71,
+      "flip_conditions": "跌破 MA20 553.88 轉中性/偏空",
+      "score": 47.3,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.49,
+      "flip_conditions": "站回 MA60 659.99 轉中性/偏多",
+      "score": -32.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AMD",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 479.04 轉中性/偏空",
+      "score": 72.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.79,
+      "flip_conditions": "跌破 MA20 445.25 轉中性/偏空",
+      "score": 62.8,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.38,
+      "flip_conditions": "站回 MA60 513.85 轉中性/偏多",
+      "score": -30.1,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AMZN",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 258.92 轉中性/偏空",
+      "score": 83.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 256.28 轉中性/偏空",
+      "score": 70.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.49,
+      "flip_conditions": "跌破 MA60 256.04 轉中性/偏空",
+      "score": 38.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "ANET",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 214.23 轉中性/偏空",
+      "score": 68.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 193.87 轉中性/偏空",
+      "score": 100.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.78,
+      "flip_conditions": "跌破 MA60 191.24 轉中性/偏空",
+      "score": 61.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "ARM",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 182.46 轉中性/偏空",
+      "score": 69.2,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 168.93 轉中性/偏空",
+      "score": 82.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 208.15 轉中性/偏多",
+      "score": -67.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AVGO",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 378.10 轉中性/偏空",
+      "score": 72.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 337.32 轉中性/偏空",
+      "score": 100.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.43,
+      "flip_conditions": "跌破 MA60 339.47 轉中性/偏空",
+      "score": 34.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "GOOGL",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.88,
+      "flip_conditions": "跌破 MA5 276.23 轉中性/偏空",
+      "score": 63.1,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.7,
+      "flip_conditions": "跌破 MA20 280.82 轉中性/偏空",
+      "score": 55.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 304.45 轉中性/偏多",
+      "score": -68.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "META",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.77,
+      "flip_conditions": "跌破 MA5 694.88 轉中性/偏空",
+      "score": 55.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 651.99 轉中性/偏空",
+      "score": 100.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.61,
+      "flip_conditions": "跌破 MA60 662.73 轉中性/偏空",
+      "score": 48.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "MSFT",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.87,
+      "flip_conditions": "跌破 MA5 438.94 轉中性/偏空",
+      "score": 62.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.05,
+      "flip_conditions": "站上 MA20 461.27 轉偏多、跌破 MA20 461.27 轉偏空",
+      "score": -4.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.67,
+      "flip_conditions": "站回 MA60 503.64 轉中性/偏多",
+      "score": -52.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "MU",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.08,
+      "flip_conditions": "站上 MA5 802.25 轉偏多、跌破 MA5 802.25 轉偏空",
+      "score": 5.9,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 725.76 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.64,
+      "flip_conditions": "站回 MA60 833.03 轉中性/偏多",
+      "score": -50.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "NVDA",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.87,
+      "flip_conditions": "跌破 MA5 132.59 轉中性/偏空",
+      "score": 62.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.16,
+      "flip_conditions": "站上 MA20 140.19 轉偏多、跌破 MA20 140.19 轉偏空",
+      "score": 12.3,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 182.40 轉中性/偏多",
+      "score": -91.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "SMCI",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 24.42 轉中性/偏空",
+      "score": 77.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 23.81 轉中性/偏空",
+      "score": 75.8,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 30.47 轉中性/偏多",
+      "score": -91.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "TSM",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 344.20 轉中性/偏空",
+      "score": 68.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.56,
+      "flip_conditions": "跌破 MA20 348.83 轉中性/偏空",
+      "score": 44.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 395.40 轉中性/偏多",
+      "score": -83.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "VRT",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 185.31 轉中性/偏空",
+      "score": 74.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 184.06 轉中性/偏空",
+      "score": 69.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 206.30 轉中性/偏多",
+      "score": -73.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   }
+  ]
+ },
+ "recommendations": {
+  "line": "今日情境：**盤整** → 推薦清單列出 短線個股、中線 ETF（見個人頻道，試行中）",
+  "date": "2026-12-21",
+  "regime": "盤整",
+  "risk": "穩健",
+  "stocks": {
+   "short": [
+    {
+     "rank": 1,
+     "symbol": "6183",
+     "name": "關貿",
+     "industry": "資訊服務",
+     "score": 90.6,
+     "close": "115.5",
+     "close_raw": 115.5,
+     "support": "109",
+     "stop": "106",
+     "take_profit": "117",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 2,
+     "symbol": "4919",
+     "name": "新唐",
+     "industry": "半導體",
+     "score": 90.6,
+     "close": "112.5",
+     "close_raw": 112.5,
+     "support": "102.5",
+     "stop": "99.5",
+     "take_profit": "115",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 3,
+     "symbol": "7749",
+     "name": "意騰-KY",
+     "industry": "半導體",
+     "score": 90.6,
+     "close": "260",
+     "close_raw": 260.0,
+     "support": "241",
+     "stop": "234",
+     "take_profit": "266",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 4,
+     "symbol": "6697",
+     "name": "東捷資訊",
+     "industry": "資訊服務",
+     "score": 90.6,
+     "close": "74.3",
+     "close_raw": 74.3,
+     "support": "67.9",
+     "stop": "65.9",
+     "take_profit": "75.5",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 5,
+     "symbol": "2049",
+     "name": "上銀",
+     "industry": "電機機械",
+     "score": 90.4,
+     "close": "382.5",
+     "close_raw": 382.5,
+     "support": "323.5",
+     "stop": "313.5",
+     "take_profit": "393.5",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 6,
+     "symbol": "4968",
+     "name": "立積",
+     "industry": "半導體",
+     "score": 90.3,
+     "close": "81.1",
+     "close_raw": 81.1,
+     "support": "73.2",
+     "stop": "71",
+     "take_profit": "83.4",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 7,
+     "symbol": "4906",
+     "name": "正文",
+     "industry": "通信網路",
+     "score": 90.2,
+     "close": "36.1",
+     "close_raw": 36.1,
+     "support": "32.85",
+     "stop": "31.85",
+     "take_profit": "37",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 8,
+     "symbol": "3152",
+     "name": "璟德",
+     "industry": "通信網路",
+     "score": 90.2,
+     "close": "200.5",
+     "close_raw": 200.5,
+     "support": "183.5",
+     "stop": "178",
+     "take_profit": "205",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 9,
+     "symbol": "3213",
+     "name": "茂訊",
+     "industry": "電腦及週邊設備",
+     "score": 89.5,
+     "close": "113.5",
+     "close_raw": 113.5,
+     "support": "106.5",
+     "stop": "103",
+     "take_profit": "115",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 10,
+     "symbol": "3645",
+     "name": "達邁",
+     "industry": "電子零組件",
+     "score": 89.1,
+     "close": "47.65",
+     "close_raw": 47.65,
+     "support": "43.4",
+     "stop": "42.1",
+     "take_profit": "48.7",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    }
+   ]
+  },
+  "etfs": {
+   "mid": [
+    {
+     "symbol": "00875",
+     "name": "國泰網路資安",
+     "class": "產業主題",
+     "score": 95.0,
+     "close_raw": 75.65,
+     "close": "75.65",
+     "warn": ""
+    },
+    {
+     "symbol": "00988A",
+     "name": "主動統一全球創新",
+     "class": "海外指數",
+     "score": 88.9,
+     "close_raw": 13.72,
+     "close": "13.72",
+     "warn": ""
+    },
+    {
+     "symbol": "00936",
+     "name": "台新永續高息中小",
+     "class": "高股息",
+     "score": 85.3,
+     "close_raw": 19.2,
+     "close": "19.2",
+     "warn": ""
+    },
+    {
+     "symbol": "00989A",
+     "name": "主動摩根美國科技",
+     "class": "海外指數",
+     "score": 83.9,
+     "close_raw": 16.29,
+     "close": "16.29",
+     "warn": ""
+    },
+    {
+     "symbol": "00762",
+     "name": "元大全球AI",
+     "class": "海外指數",
+     "score": 83.8,
+     "close_raw": 100.55,
+     "close": "100.55",
+     "warn": ""
+    }
+   ]
+  },
+  "paused": false,
+  "restricted_count": 30,
+  "restricted_note": "",
+  "check_excluded": [],
+  "check_status": "未經 Claude 排除檢查（檢查步驟失敗或未執行）"
+ },
+ "accuracy": {
+  "rules": {
+   "short": {
+    "1d_direction": {
+     "samples": 20,
+     "hits": 13,
+     "pending": 36,
+     "hit_rate": 0.65,
+     "status": "ok"
+    },
+    "5d_band": {
+     "samples": 20,
+     "hits": 1,
+     "pending": 180,
+     "hit_rate": 0.05,
+     "status": "ok"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 20,
+     "hits": 3,
+     "pending": 697,
+     "hit_rate": 0.15,
+     "status": "ok"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 1116,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  },
+  "llm": {
+   "short": {
+    "1d_direction": {
+     "samples": 20,
+     "hits": 17,
+     "pending": 0,
+     "hit_rate": 0.85,
+     "status": "ok"
+    },
+    "5d_band": {
+     "samples": 20,
+     "hits": 0,
+     "pending": 0,
+     "hit_rate": 0.0,
+     "status": "ok"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 20,
+     "hits": 3,
+     "pending": 517,
+     "hit_rate": 0.15,
+     "status": "ok"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 936,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  },
+  "recommend": {
+   "short": {
+    "1d_direction": {
+     "samples": 4,
+     "hits": 3,
+     "pending": 151,
+     "hit_rate": null,
+     "status": "insufficient"
+    },
+    "5d_band": {
+     "samples": 4,
+     "hits": 3,
+     "pending": 151,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 155,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 0,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  }
+ },
+ "alerts": [],
+ "news": null,
+ "data_quality": [
+  "market.md 不存在，brief 欄位為 null",
+  "predictions.json 不存在",
+  "predictions.json 缺檔，trends 改由 snapshot market.scores 與 stocks scores 規則產生",
+  "calibration: snapshot 無 prediction_history，calibration=null",
+  "brief 結論為 null，已用 rule_brief 規則早報補齊（無 Claude）"
+ ],
+ "calibration": null,
+ "bottom_candidates": [
+  {
+   "code": "2428",
+   "name": "興勤",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-12",
+   "confirm_date": "2026-10-07",
+   "base_low": 196.0,
+   "higher_lows": [
+    243.5,
+    244.5,
+    244.5,
+    252.0
+   ],
+   "stop_ref": 252.0,
+   "dist_to_stop_pct": -36.51,
+   "last_close": 160.0,
+   "shadow": true
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-11",
+   "confirm_date": "2026-09-07",
+   "base_low": 198.5,
+   "higher_lows": [
+    251.0,
+    270.0,
+    291.0
+   ],
+   "stop_ref": 291.0,
+   "dist_to_stop_pct": -20.27,
+   "last_close": 232.0,
+   "shadow": true
+  },
+  {
+   "code": "2493",
+   "name": "揚博",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-11",
+   "confirm_date": "2026-09-17",
+   "base_low": 161.5,
+   "higher_lows": [
+    165.0,
+    175.0,
+    167.5
+   ],
+   "stop_ref": 167.5,
+   "dist_to_stop_pct": -27.76,
+   "last_close": 121.0,
+   "shadow": true
+  },
+  {
+   "code": "3026",
+   "name": "禾伸堂",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-11",
+   "confirm_date": "2026-09-10",
+   "base_low": 416.5,
+   "higher_lows": [
+    605.0,
+    590.0,
+    632.0,
+    717.0
+   ],
+   "stop_ref": 717.0,
+   "dist_to_stop_pct": -52.09,
+   "last_close": 343.5,
+   "shadow": true
+  },
+  {
+   "code": "3532",
+   "name": "台勝科",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-14",
+   "confirm_date": "2026-09-09",
+   "base_low": 254.0,
+   "higher_lows": [
+    331.5,
+    367.5,
+    400.0
+   ],
+   "stop_ref": 400.0,
+   "dist_to_stop_pct": -49.5,
+   "last_close": 202.0,
+   "shadow": true
+  },
+  {
+   "code": "6715",
+   "name": "嘉基",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-16",
+   "confirm_date": "2026-10-14",
+   "base_low": 307.5,
+   "higher_lows": [
+    430.0,
+    454.5,
+    437.0
+   ],
+   "stop_ref": 437.0,
+   "dist_to_stop_pct": -53.09,
+   "last_close": 205.0,
+   "shadow": true
+  },
+  {
+   "code": "6834",
+   "name": "天二科技",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-11",
+   "confirm_date": "2026-09-09",
+   "base_low": 70.2,
+   "higher_lows": [
+    85.5,
+    87.0,
+    96.4
+   ],
+   "stop_ref": 96.4,
+   "dist_to_stop_pct": 7.37,
+   "last_close": 103.5,
+   "shadow": true
+  },
+  {
+   "code": "8150",
+   "name": "南茂",
+   "scale": "short",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-11",
+   "confirm_date": "2026-09-21",
+   "base_low": 65.7,
+   "higher_lows": [
+    82.8,
+    87.9,
+    84.3
+   ],
+   "stop_ref": 84.3,
+   "dist_to_stop_pct": -23.13,
+   "last_close": 64.8,
+   "shadow": true
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-08",
+   "confirm_date": "2026-12-08",
+   "base_low": 270.5,
+   "higher_lows": [
+    316.0,
+    311.0,
+    358.0,
+    359.5
+   ],
+   "stop_ref": 359.5,
+   "dist_to_stop_pct": 8.62,
+   "last_close": 390.5,
+   "shadow": true
+  },
+  {
+   "code": "1503",
+   "name": "士電",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-27",
+   "confirm_date": "2026-10-12",
+   "base_low": 181.0,
+   "higher_lows": [
+    195.0,
+    194.0,
+    195.5,
+    191.0
+   ],
+   "stop_ref": 191.0,
+   "dist_to_stop_pct": -11.26,
+   "last_close": 169.5,
+   "shadow": true
+  },
+  {
+   "code": "1528",
+   "name": "恩德",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-08",
+   "confirm_date": "2026-11-11",
+   "base_low": 17.95,
+   "higher_lows": [
+    23.6,
+    24.75,
+    22.6,
+    24.3
+   ],
+   "stop_ref": 24.3,
+   "dist_to_stop_pct": -18.11,
+   "last_close": 19.9,
+   "shadow": true
+  },
+  {
+   "code": "1528",
+   "name": "恩德",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-14",
+   "confirm_date": "2026-11-11",
+   "base_low": 16.2,
+   "higher_lows": [
+    23.6,
+    24.75,
+    22.6,
+    24.3
+   ],
+   "stop_ref": 24.3,
+   "dist_to_stop_pct": -18.11,
+   "last_close": 19.9,
+   "shadow": true
+  },
+  {
+   "code": "1714",
+   "name": "和桐",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-09-30",
+   "base_low": 13.65,
+   "higher_lows": [
+    16.25,
+    14.65,
+    15.55,
+    18.35
+   ],
+   "stop_ref": 18.35,
+   "dist_to_stop_pct": -32.7,
+   "last_close": 12.35,
+   "shadow": true
+  },
+  {
+   "code": "1727",
+   "name": "中華化",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-18",
+   "confirm_date": "2026-09-23",
+   "base_low": 61.7,
+   "higher_lows": [
+    86.2,
+    88.2,
+    86.2,
+    99.6
+   ],
+   "stop_ref": 99.6,
+   "dist_to_stop_pct": -37.35,
+   "last_close": 62.4,
+   "shadow": true
+  },
+  {
+   "code": "2243",
+   "name": "宏旭-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-10-06",
+   "base_low": 39.05,
+   "higher_lows": [
+    47.15,
+    49.7,
+    55.0,
+    42.7
+   ],
+   "stop_ref": 42.7,
+   "dist_to_stop_pct": -40.28,
+   "last_close": 25.5,
+   "shadow": true
+  },
+  {
+   "code": "2254",
+   "name": "巨鎧精密-創",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-14",
+   "confirm_date": "2026-11-06",
+   "base_low": 57.1,
+   "higher_lows": [
+    91.4,
+    87.2,
+    99.1,
+    109.0
+   ],
+   "stop_ref": 109.0,
+   "dist_to_stop_pct": 24.31,
+   "last_close": 135.5,
+   "shadow": true
+  },
+  {
+   "code": "2313",
+   "name": "華通",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-27",
+   "confirm_date": "2026-10-05",
+   "base_low": 154.0,
+   "higher_lows": [
+    236.0,
+    213.0,
+    219.0,
+    228.0
+   ],
+   "stop_ref": 228.0,
+   "dist_to_stop_pct": -21.05,
+   "last_close": 180.0,
+   "shadow": true
+  },
+  {
+   "code": "2324",
+   "name": "仁寶",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-12",
+   "confirm_date": "2026-10-21",
+   "base_low": 33.2,
+   "higher_lows": [
+    37.9,
+    38.7,
+    36.8,
+    36.05
+   ],
+   "stop_ref": 36.05,
+   "dist_to_stop_pct": -28.16,
+   "last_close": 25.9,
+   "shadow": true
+  },
+  {
+   "code": "2340",
+   "name": "台亞",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-26",
+   "confirm_date": "2026-10-08",
+   "base_low": 24.8,
+   "higher_lows": [
+    32.7,
+    30.7,
+    43.5,
+    45.7
+   ],
+   "stop_ref": 45.7,
+   "dist_to_stop_pct": -36.98,
+   "last_close": 28.8,
+   "shadow": true
+  },
+  {
+   "code": "2355",
+   "name": "敬鵬",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-12",
+   "confirm_date": "2026-12-01",
+   "base_low": 40.25,
+   "higher_lows": [
+    48.9,
+    43.35,
+    48.3,
+    52.2
+   ],
+   "stop_ref": 52.2,
+   "dist_to_stop_pct": 13.98,
+   "last_close": 59.5,
+   "shadow": true
+  },
+  {
+   "code": "2399",
+   "name": "映泰",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-12",
+   "confirm_date": "2026-10-01",
+   "base_low": 30.0,
+   "higher_lows": [
+    43.9,
+    44.25,
+    44.25,
+    46.45
+   ],
+   "stop_ref": 46.45,
+   "dist_to_stop_pct": -38.21,
+   "last_close": 28.7,
+   "shadow": true
+  },
+  {
+   "code": "2402",
+   "name": "毅嘉",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-31",
+   "confirm_date": "2026-09-29",
+   "base_low": 51.1,
+   "higher_lows": [
+    53.0,
+    53.1,
+    58.2
+   ],
+   "stop_ref": 58.2,
+   "dist_to_stop_pct": -30.5,
+   "last_close": 40.45,
+   "shadow": true
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-09",
+   "confirm_date": "2026-11-30",
+   "base_low": 34.5,
+   "higher_lows": [
+    47.5,
+    50.7,
+    50.7,
+    40.4
+   ],
+   "stop_ref": 40.4,
+   "dist_to_stop_pct": 27.23,
+   "last_close": 51.4,
+   "shadow": true
+  },
+  {
+   "code": "2451",
+   "name": "創見",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-21",
+   "confirm_date": "2026-10-01",
+   "base_low": 250.0,
+   "higher_lows": [
+    280.0,
+    270.0,
+    279.0,
+    278.5
+   ],
+   "stop_ref": 278.5,
+   "dist_to_stop_pct": 0.72,
+   "last_close": 280.5,
+   "shadow": true
+  },
+  {
+   "code": "2467",
+   "name": "志聖",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-17",
+   "confirm_date": "2026-10-02",
+   "base_low": 430.0,
+   "higher_lows": [
+    505.0,
+    570.0,
+    515.0,
+    519.0
+   ],
+   "stop_ref": 519.0,
+   "dist_to_stop_pct": -46.34,
+   "last_close": 278.5,
+   "shadow": true
+  },
+  {
+   "code": "2486",
+   "name": "一詮",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-20",
+   "confirm_date": "2026-10-01",
+   "base_low": 166.5,
+   "higher_lows": [
+    228.0,
+    229.0,
+    199.0
+   ],
+   "stop_ref": 199.0,
+   "dist_to_stop_pct": -33.92,
+   "last_close": 131.5,
+   "shadow": true
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-07",
+   "confirm_date": "2026-10-01",
+   "base_low": 251.0,
+   "higher_lows": [
+    291.0,
+    298.5,
+    355.5,
+    253.5
+   ],
+   "stop_ref": 253.5,
+   "dist_to_stop_pct": -8.48,
+   "last_close": 232.0,
+   "shadow": true
+  },
+  {
+   "code": "2609",
+   "name": "陽明",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-17",
+   "confirm_date": "2026-09-17",
+   "base_low": 47.25,
+   "higher_lows": [
+    55.8,
+    56.5,
+    58.1,
+    58.3
+   ],
+   "stop_ref": 58.3,
+   "dist_to_stop_pct": 3.43,
+   "last_close": 60.3,
+   "shadow": true
+  },
+  {
+   "code": "2923",
+   "name": "鼎固-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-28",
+   "confirm_date": "2026-12-03",
+   "base_low": 23.2,
+   "higher_lows": [
+    24.0,
+    25.55,
+    30.35,
+    26.0
+   ],
+   "stop_ref": 26.0,
+   "dist_to_stop_pct": 17.31,
+   "last_close": 30.5,
+   "shadow": true
+  },
+  {
+   "code": "2923",
+   "name": "鼎固-KY",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-11-02",
+   "confirm_date": "2026-12-03",
+   "base_low": 22.5,
+   "higher_lows": [
+    24.0,
+    25.55,
+    30.35,
+    26.0
+   ],
+   "stop_ref": 26.0,
+   "dist_to_stop_pct": 17.31,
+   "last_close": 30.5,
+   "shadow": true
+  },
+  {
+   "code": "3021",
+   "name": "鴻名",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-03",
+   "confirm_date": "2026-09-29",
+   "base_low": 19.6,
+   "higher_lows": [
+    21.8,
+    24.3,
+    24.6
+   ],
+   "stop_ref": 24.6,
+   "dist_to_stop_pct": -28.66,
+   "last_close": 17.55,
+   "shadow": true
+  },
+  {
+   "code": "3338",
+   "name": "泰碩",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-10-02",
+   "base_low": 59.2,
+   "higher_lows": [
+    64.2,
+    66.4,
+    64.6
+   ],
+   "stop_ref": 64.6,
+   "dist_to_stop_pct": -40.4,
+   "last_close": 38.5,
+   "shadow": true
+  },
+  {
+   "code": "3376",
+   "name": "新日興",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-27",
+   "confirm_date": "2026-10-21",
+   "base_low": 159.0,
+   "higher_lows": [
+    201.5,
+    170.5,
+    171.0,
+    166.0
+   ],
+   "stop_ref": 166.0,
+   "dist_to_stop_pct": -48.55,
+   "last_close": 85.4,
+   "shadow": true
+  },
+  {
+   "code": "3406",
+   "name": "玉晶光",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-13",
+   "confirm_date": "2026-09-09",
+   "base_low": 442.0,
+   "higher_lows": [
+    628.0,
+    961.0,
+    906.0,
+    869.0
+   ],
+   "stop_ref": 869.0,
+   "dist_to_stop_pct": -21.52,
+   "last_close": 682.0,
+   "shadow": true
+  },
+  {
+   "code": "3447",
+   "name": "展達",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-31",
+   "confirm_date": "2026-10-08",
+   "base_low": 26.45,
+   "higher_lows": [
+    28.25,
+    26.65,
+    27.05,
+    27.3
+   ],
+   "stop_ref": 27.3,
+   "dist_to_stop_pct": -22.16,
+   "last_close": 21.25,
+   "shadow": true
+  },
+  {
+   "code": "3545",
+   "name": "敦泰",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-02",
+   "confirm_date": "2026-10-21",
+   "base_low": 47.5,
+   "higher_lows": [
+    47.7,
+    50.5,
+    48.1
+   ],
+   "stop_ref": 48.1,
+   "dist_to_stop_pct": -18.61,
+   "last_close": 39.15,
+   "shadow": true
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-10-07",
+   "base_low": 99.7,
+   "higher_lows": [
+    115.5,
+    118.5,
+    120.5,
+    125.0
+   ],
+   "stop_ref": 125.0,
+   "dist_to_stop_pct": 24.4,
+   "last_close": 155.5,
+   "shadow": true
+  },
+  {
+   "code": "3717",
+   "name": "聯嘉投控",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-18",
+   "confirm_date": "2026-10-12",
+   "base_low": 20.9,
+   "higher_lows": [
+    24.5,
+    26.25,
+    25.9,
+    21.55
+   ],
+   "stop_ref": 21.55,
+   "dist_to_stop_pct": -9.98,
+   "last_close": 19.4,
+   "shadow": true
+  },
+  {
+   "code": "4807",
+   "name": "日成-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-08",
+   "confirm_date": "2026-11-16",
+   "base_low": 27.3,
+   "higher_lows": [
+    28.4,
+    30.15,
+    30.5
+   ],
+   "stop_ref": 30.5,
+   "dist_to_stop_pct": -12.95,
+   "last_close": 26.55,
+   "shadow": true
+  },
+  {
+   "code": "4807",
+   "name": "日成-KY",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-08",
+   "confirm_date": "2026-11-16",
+   "base_low": 26.85,
+   "higher_lows": [
+    28.4,
+    30.15,
+    30.5
+   ],
+   "stop_ref": 30.5,
+   "dist_to_stop_pct": -12.95,
+   "last_close": 26.55,
+   "shadow": true
+  },
+  {
+   "code": "4906",
+   "name": "正文",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-09-30",
+   "base_low": 32.5,
+   "higher_lows": [
+    35.8,
+    34.85,
+    37.3,
+    40.5
+   ],
+   "stop_ref": 40.5,
+   "dist_to_stop_pct": -10.86,
+   "last_close": 36.1,
+   "shadow": true
+  },
+  {
+   "code": "4912",
+   "name": "聯德控股-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-12",
+   "confirm_date": "2026-10-01",
+   "base_low": 75.0,
+   "higher_lows": [
+    86.6,
+    85.0,
+    95.2,
+    97.9
+   ],
+   "stop_ref": 97.9,
+   "dist_to_stop_pct": -11.13,
+   "last_close": 87.0,
+   "shadow": true
+  },
+  {
+   "code": "4927",
+   "name": "泰鼎-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-26",
+   "confirm_date": "2026-10-02",
+   "base_low": 26.35,
+   "higher_lows": [
+    40.0,
+    40.05,
+    42.65,
+    51.0
+   ],
+   "stop_ref": 51.0,
+   "dist_to_stop_pct": -34.61,
+   "last_close": 33.35,
+   "shadow": true
+  },
+  {
+   "code": "4949",
+   "name": "有成精密",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-17",
+   "confirm_date": "2026-10-05",
+   "base_low": 54.0,
+   "higher_lows": [
+    68.4,
+    76.4,
+    71.0,
+    73.5
+   ],
+   "stop_ref": 73.5,
+   "dist_to_stop_pct": -20.68,
+   "last_close": 58.3,
+   "shadow": true
+  },
+  {
+   "code": "4956",
+   "name": "光鋐",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-24",
+   "confirm_date": "2026-10-01",
+   "base_low": 23.5,
+   "higher_lows": [
+    34.8,
+    31.3,
+    42.1,
+    38.0
+   ],
+   "stop_ref": 38.0,
+   "dist_to_stop_pct": -30.79,
+   "last_close": 26.3,
+   "shadow": true
+  },
+  {
+   "code": "4977",
+   "name": "眾達-KY",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-26",
+   "confirm_date": "2026-10-14",
+   "base_low": 105.0,
+   "higher_lows": [
+    168.0,
+    160.5,
+    163.0,
+    169.0
+   ],
+   "stop_ref": 169.0,
+   "dist_to_stop_pct": -18.64,
+   "last_close": 137.5,
+   "shadow": true
+  },
+  {
+   "code": "5285",
+   "name": "界霖",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-26",
+   "confirm_date": "2026-09-18",
+   "base_low": 64.1,
+   "higher_lows": [
+    79.4,
+    79.5,
+    89.1,
+    91.8
+   ],
+   "stop_ref": 91.8,
+   "dist_to_stop_pct": -29.08,
+   "last_close": 65.1,
+   "shadow": true
+  },
+  {
+   "code": "6152",
+   "name": "百一",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-12",
+   "confirm_date": "2026-09-21",
+   "base_low": 11.0,
+   "higher_lows": [
+    13.5,
+    13.3,
+    14.7,
+    14.75
+   ],
+   "stop_ref": 14.75,
+   "dist_to_stop_pct": 21.36,
+   "last_close": 17.9,
+   "shadow": true
+  },
+  {
+   "code": "6168",
+   "name": "宏齊",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-24",
+   "confirm_date": "2026-09-16",
+   "base_low": 19.55,
+   "higher_lows": [
+    27.5,
+    28.55,
+    40.2,
+    33.25
+   ],
+   "stop_ref": 33.25,
+   "dist_to_stop_pct": -29.02,
+   "last_close": 23.6,
+   "shadow": true
+  },
+  {
+   "code": "6271",
+   "name": "同欣電",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-10-02",
+   "base_low": 166.0,
+   "higher_lows": [
+    214.0,
+    225.5,
+    194.5
+   ],
+   "stop_ref": 194.5,
+   "dist_to_stop_pct": 5.14,
+   "last_close": 204.5,
+   "shadow": true
+  },
+  {
+   "code": "6505",
+   "name": "台塑化",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-09-29",
+   "base_low": 65.4,
+   "higher_lows": [
+    75.4,
+    80.0,
+    105.0,
+    79.2
+   ],
+   "stop_ref": 79.2,
+   "dist_to_stop_pct": -7.83,
+   "last_close": 73.0,
+   "shadow": true
+  },
+  {
+   "code": "6531",
+   "name": "愛普*",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-09",
+   "confirm_date": "2026-10-05",
+   "base_low": 813.0,
+   "higher_lows": [
+    887.0,
+    914.0
+   ],
+   "stop_ref": 914.0,
+   "dist_to_stop_pct": -49.12,
+   "last_close": 465.0,
+   "shadow": true
+  },
+  {
+   "code": "6657",
+   "name": "華安",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-09",
+   "confirm_date": "2026-10-06",
+   "base_low": 28.35,
+   "higher_lows": [
+    31.85,
+    32.0,
+    32.25,
+    29.05
+   ],
+   "stop_ref": 29.05,
+   "dist_to_stop_pct": 9.64,
+   "last_close": 31.85,
+   "shadow": true
+  },
+  {
+   "code": "6689",
+   "name": "伊雲谷",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-14",
+   "confirm_date": "2026-11-11",
+   "base_low": 53.6,
+   "higher_lows": [
+    63.8,
+    62.2,
+    69.3,
+    64.4
+   ],
+   "stop_ref": 64.4,
+   "dist_to_stop_pct": 0.93,
+   "last_close": 65.0,
+   "shadow": true
+  },
+  {
+   "code": "6789",
+   "name": "采鈺",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-01",
+   "confirm_date": "2026-09-30",
+   "base_low": 402.5,
+   "higher_lows": [
+    458.0,
+    425.0,
+    455.5,
+    416.0
+   ],
+   "stop_ref": 416.0,
+   "dist_to_stop_pct": -25.48,
+   "last_close": 310.0,
+   "shadow": true
+  },
+  {
+   "code": "6838",
+   "name": "台新藥",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-23",
+   "confirm_date": "2026-10-16",
+   "base_low": 22.35,
+   "higher_lows": [
+    24.55,
+    24.6
+   ],
+   "stop_ref": 24.6,
+   "dist_to_stop_pct": -31.5,
+   "last_close": 16.85,
+   "shadow": true
+  },
+  {
+   "code": "6885",
+   "name": "全福生技",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-26",
+   "confirm_date": "2026-10-15",
+   "base_low": 20.05,
+   "higher_lows": [
+    26.0,
+    28.25,
+    28.7,
+    23.6
+   ],
+   "stop_ref": 23.6,
+   "dist_to_stop_pct": 10.59,
+   "last_close": 26.1,
+   "shadow": true
+  },
+  {
+   "code": "6909",
+   "name": "創控",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-11",
+   "confirm_date": "2026-10-12",
+   "base_low": 38.75,
+   "higher_lows": [
+    40.9,
+    42.9
+   ],
+   "stop_ref": 42.9,
+   "dist_to_stop_pct": -8.16,
+   "last_close": 39.4,
+   "shadow": true
+  },
+  {
+   "code": "7730",
+   "name": "暉盛-創",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-25",
+   "confirm_date": "2026-10-21",
+   "base_low": 135.5,
+   "higher_lows": [
+    170.5,
+    166.0,
+    169.0,
+    188.0
+   ],
+   "stop_ref": 188.0,
+   "dist_to_stop_pct": -10.64,
+   "last_close": 168.0,
+   "shadow": true
+  },
+  {
+   "code": "8070",
+   "name": "長華*",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-18",
+   "confirm_date": "2026-10-05",
+   "base_low": 40.85,
+   "higher_lows": [
+    47.8,
+    49.2,
+    48.25,
+    48.75
+   ],
+   "stop_ref": 48.75,
+   "dist_to_stop_pct": -16.92,
+   "last_close": 40.5,
+   "shadow": true
+  },
+  {
+   "code": "8162",
+   "name": "微矽電子-創",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-25",
+   "confirm_date": "2026-09-24",
+   "base_low": 44.7,
+   "higher_lows": [
+    58.9,
+    58.1,
+    59.0,
+    64.2
+   ],
+   "stop_ref": 64.2,
+   "dist_to_stop_pct": -33.72,
+   "last_close": 42.55,
+   "shadow": true
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-08-13",
+   "confirm_date": "2026-09-09",
+   "base_low": 774.0,
+   "higher_lows": [
+    1070.0,
+    1140.0,
+    1200.0,
+    1470.0
+   ],
+   "stop_ref": 1470.0,
+   "dist_to_stop_pct": -5.1,
+   "last_close": 1395.0,
+   "shadow": true
+  },
+  {
+   "code": "1326",
+   "name": "台化",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 63.8,
+   "higher_lows": [
+    74.0,
+    73.0
+   ],
+   "stop_ref": 73.0,
+   "dist_to_stop_pct": -18.22,
+   "last_close": 59.7,
+   "shadow": true
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 270.5,
+   "higher_lows": [
+    316.0,
+    311.0
+   ],
+   "stop_ref": 311.0,
+   "dist_to_stop_pct": 25.56,
+   "last_close": 390.5,
+   "shadow": true
+  },
+  {
+   "code": "1587",
+   "name": "吉茂",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 15.65,
+   "higher_lows": [
+    15.9
+   ],
+   "stop_ref": 15.9,
+   "dist_to_stop_pct": 5.97,
+   "last_close": 16.85,
+   "shadow": true
+  },
+  {
+   "code": "1597",
+   "name": "直得",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 78.1,
+   "higher_lows": [
+    106.0,
+    94.0
+   ],
+   "stop_ref": 94.0,
+   "dist_to_stop_pct": 32.98,
+   "last_close": 125.0,
+   "shadow": true
+  },
+  {
+   "code": "1810",
+   "name": "和成",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 23.7,
+   "higher_lows": [
+    24.4,
+    23.9
+   ],
+   "stop_ref": 23.9,
+   "dist_to_stop_pct": -24.27,
+   "last_close": 18.1,
+   "shadow": true
+  },
+  {
+   "code": "2006",
+   "name": "東和鋼鐵",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 77.4,
+   "higher_lows": [
+    84.2
+   ],
+   "stop_ref": 84.2,
+   "dist_to_stop_pct": 4.39,
+   "last_close": 87.9,
+   "shadow": true
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 88.2,
+   "higher_lows": [
+    106.5,
+    88.8
+   ],
+   "stop_ref": 88.8,
+   "dist_to_stop_pct": 16.55,
+   "last_close": 103.5,
+   "shadow": true
+  },
+  {
+   "code": "2375",
+   "name": "凱美",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-13",
+   "confirm_date": null,
+   "base_low": 103.5,
+   "higher_lows": [
+    116.0,
+    118.0,
+    114.5
+   ],
+   "stop_ref": 114.5,
+   "dist_to_stop_pct": -27.42,
+   "last_close": 83.1,
+   "shadow": true
+  },
+  {
+   "code": "2375",
+   "name": "凱美",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 66.3,
+   "higher_lows": [
+    81.1,
+    68.5
+   ],
+   "stop_ref": 68.5,
+   "dist_to_stop_pct": 21.31,
+   "last_close": 83.1,
+   "shadow": true
+  },
+  {
+   "code": "2405",
+   "name": "輔信",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 11.4,
+   "higher_lows": [
+    11.95
+   ],
+   "stop_ref": 11.95,
+   "dist_to_stop_pct": 23.43,
+   "last_close": 14.75,
+   "shadow": true
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-18",
+   "confirm_date": null,
+   "base_low": 40.4,
+   "higher_lows": [
+    40.45,
+    51.6,
+    46.85
+   ],
+   "stop_ref": 46.85,
+   "dist_to_stop_pct": 9.71,
+   "last_close": 51.4,
+   "shadow": true
+  },
+  {
+   "code": "2429",
+   "name": "銘旺科",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 30.0,
+   "higher_lows": [
+    31.5,
+    30.05
+   ],
+   "stop_ref": 30.05,
+   "dist_to_stop_pct": -16.64,
+   "last_close": 25.05,
+   "shadow": true
+  },
+  {
+   "code": "2455",
+   "name": "全新",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 238.5,
+   "higher_lows": [
+    298.5,
+    256.5
+   ],
+   "stop_ref": 256.5,
+   "dist_to_stop_pct": 17.35,
+   "last_close": 301.0,
+   "shadow": true
+  },
+  {
+   "code": "2457",
+   "name": "飛宏",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 13.15,
+   "higher_lows": [
+    15.2
+   ],
+   "stop_ref": 15.2,
+   "dist_to_stop_pct": 0.33,
+   "last_close": 15.25,
+   "shadow": true
+  },
+  {
+   "code": "2484",
+   "name": "希華",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 39.5,
+   "higher_lows": [
+    43.0
+   ],
+   "stop_ref": 43.0,
+   "dist_to_stop_pct": 20.93,
+   "last_close": 52.0,
+   "shadow": true
+  },
+  {
+   "code": "3022",
+   "name": "威強電",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-04",
+   "confirm_date": null,
+   "base_low": 87.1,
+   "higher_lows": [
+    90.1
+   ],
+   "stop_ref": 90.1,
+   "dist_to_stop_pct": 6.44,
+   "last_close": 95.9,
+   "shadow": true
+  },
+  {
+   "code": "3090",
+   "name": "日電貿",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-11",
+   "confirm_date": null,
+   "base_low": 114.0,
+   "higher_lows": [
+    157.5,
+    162.5,
+    157.0
+   ],
+   "stop_ref": 157.0,
+   "dist_to_stop_pct": -23.57,
+   "last_close": 120.0,
+   "shadow": true
+  },
+  {
+   "code": "3543",
+   "name": "州巧",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 41.0,
+   "higher_lows": [
+    46.35
+   ],
+   "stop_ref": 46.35,
+   "dist_to_stop_pct": -16.94,
+   "last_close": 38.5,
+   "shadow": true
+  },
+  {
+   "code": "3550",
+   "name": "聯穎",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 13.75,
+   "higher_lows": [
+    15.5,
+    14.15
+   ],
+   "stop_ref": 14.15,
+   "dist_to_stop_pct": 15.19,
+   "last_close": 16.3,
+   "shadow": true
+  },
+  {
+   "code": "3605",
+   "name": "宏致",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 77.8,
+   "higher_lows": [
+    106.5,
+    91.3
+   ],
+   "stop_ref": 91.3,
+   "dist_to_stop_pct": 24.32,
+   "last_close": 113.5,
+   "shadow": true
+  },
+  {
+   "code": "3701",
+   "name": "大眾控",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-11",
+   "confirm_date": null,
+   "base_low": 47.2,
+   "higher_lows": [
+    54.9,
+    48.0
+   ],
+   "stop_ref": 48.0,
+   "dist_to_stop_pct": 13.54,
+   "last_close": 54.5,
+   "shadow": true
+  },
+  {
+   "code": "4155",
+   "name": "訊映",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-11",
+   "confirm_date": null,
+   "base_low": 15.4,
+   "higher_lows": [
+    16.4
+   ],
+   "stop_ref": 16.4,
+   "dist_to_stop_pct": 14.94,
+   "last_close": 18.85,
+   "shadow": true
+  },
+  {
+   "code": "4564",
+   "name": "元翎",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 15.9,
+   "higher_lows": [
+    16.45
+   ],
+   "stop_ref": 16.45,
+   "dist_to_stop_pct": -38.3,
+   "last_close": 10.15,
+   "shadow": true
+  },
+  {
+   "code": "6133",
+   "name": "金橋",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 15.75,
+   "higher_lows": [
+    17.6
+   ],
+   "stop_ref": 17.6,
+   "dist_to_stop_pct": 1.14,
+   "last_close": 17.8,
+   "shadow": true
+  },
+  {
+   "code": "6176",
+   "name": "瑞儀",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-14",
+   "confirm_date": null,
+   "base_low": 87.9,
+   "higher_lows": [
+    90.2,
+    89.3
+   ],
+   "stop_ref": 89.3,
+   "dist_to_stop_pct": -15.12,
+   "last_close": 75.8,
+   "shadow": true
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 321.5,
+   "higher_lows": [
+    385.5
+   ],
+   "stop_ref": 385.5,
+   "dist_to_stop_pct": 18.94,
+   "last_close": 458.5,
+   "shadow": true
+  },
+  {
+   "code": "6215",
+   "name": "和椿",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 53.1,
+   "higher_lows": [
+    67.1,
+    62.4
+   ],
+   "stop_ref": 62.4,
+   "dist_to_stop_pct": 42.15,
+   "last_close": 88.7,
+   "shadow": true
+  },
+  {
+   "code": "6472",
+   "name": "保瑞",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 264.0,
+   "higher_lows": [
+    294.0
+   ],
+   "stop_ref": 294.0,
+   "dist_to_stop_pct": 19.05,
+   "last_close": 350.0,
+   "shadow": true
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 2600.0,
+   "higher_lows": [
+    3220.0,
+    2650.0
+   ],
+   "stop_ref": 2650.0,
+   "dist_to_stop_pct": 15.66,
+   "last_close": 3065.0,
+   "shadow": true
+  },
+  {
+   "code": "6525",
+   "name": "捷敏-KY",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-13",
+   "confirm_date": null,
+   "base_low": 110.0,
+   "higher_lows": [
+    130.5,
+    119.0
+   ],
+   "stop_ref": 119.0,
+   "dist_to_stop_pct": -16.81,
+   "last_close": 99.0,
+   "shadow": true
+  },
+  {
+   "code": "6598",
+   "name": "ABC-KY",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 20.5,
+   "higher_lows": [
+    21.45
+   ],
+   "stop_ref": 21.45,
+   "dist_to_stop_pct": 13.75,
+   "last_close": 24.4,
+   "shadow": true
+  },
+  {
+   "code": "7721",
+   "name": "微程式",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 42.25,
+   "higher_lows": [
+    50.1
+   ],
+   "stop_ref": 50.1,
+   "dist_to_stop_pct": 13.37,
+   "last_close": 56.8,
+   "shadow": true
+  },
+  {
+   "code": "7730",
+   "name": "暉盛-創",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 118.5,
+   "higher_lows": [
+    142.0
+   ],
+   "stop_ref": 142.0,
+   "dist_to_stop_pct": 18.31,
+   "last_close": 168.0,
+   "shadow": true
+  },
+  {
+   "code": "7788",
+   "name": "松川精密",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-25",
+   "confirm_date": null,
+   "base_low": 158.0,
+   "higher_lows": [
+    212.5,
+    166.0
+   ],
+   "stop_ref": 166.0,
+   "dist_to_stop_pct": 16.87,
+   "last_close": 194.0,
+   "shadow": true
+  },
+  {
+   "code": "7795",
+   "name": "長廣",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 221.5,
+   "higher_lows": [
+    260.0
+   ],
+   "stop_ref": 260.0,
+   "dist_to_stop_pct": -7.12,
+   "last_close": 241.5,
+   "shadow": true
+  },
+  {
+   "code": "8033",
+   "name": "雷虎",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 160.0,
+   "higher_lows": [
+    174.0,
+    171.5,
+    165.5
+   ],
+   "stop_ref": 165.5,
+   "dist_to_stop_pct": -20.54,
+   "last_close": 131.5,
+   "shadow": true
+  },
+  {
+   "code": "8039",
+   "name": "台虹",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 253.0,
+   "higher_lows": [
+    268.5
+   ],
+   "stop_ref": 268.5,
+   "dist_to_stop_pct": -49.72,
+   "last_close": 135.0,
+   "shadow": true
+  },
+  {
+   "code": "8046",
+   "name": "南電",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-22",
+   "confirm_date": null,
+   "base_low": 1015.0,
+   "higher_lows": [
+    1235.0
+   ],
+   "stop_ref": 1235.0,
+   "dist_to_stop_pct": -57.98,
+   "last_close": 519.0,
+   "shadow": true
+  },
+  {
+   "code": "8261",
+   "name": "富鼎",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-13",
+   "confirm_date": null,
+   "base_low": 155.5,
+   "higher_lows": [
+    169.5,
+    173.0,
+    158.0
+   ],
+   "stop_ref": 158.0,
+   "dist_to_stop_pct": -33.54,
+   "last_close": 105.0,
+   "shadow": true
+  },
+  {
+   "code": "8488",
+   "name": "吉源-KY",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 6.36,
+   "higher_lows": [
+    6.78
+   ],
+   "stop_ref": 6.78,
+   "dist_to_stop_pct": 16.81,
+   "last_close": 7.92,
+   "shadow": true
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 831.0,
+   "higher_lows": [
+    1095.0,
+    990.0
+   ],
+   "stop_ref": 990.0,
+   "dist_to_stop_pct": 40.91,
+   "last_close": 1395.0,
+   "shadow": true
+  },
+  {
+   "code": "1310",
+   "name": "台苯",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 8.45,
+   "higher_lows": [
+    9.75
+   ],
+   "stop_ref": 9.75,
+   "dist_to_stop_pct": -30.26,
+   "last_close": 6.8,
+   "shadow": true
+  },
+  {
+   "code": "1310",
+   "name": "台苯",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 7.5,
+   "higher_lows": [
+    9.75,
+    7.62
+   ],
+   "stop_ref": 7.62,
+   "dist_to_stop_pct": -10.76,
+   "last_close": 6.8,
+   "shadow": true
+  },
+  {
+   "code": "1314",
+   "name": "中石化",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 7.79,
+   "higher_lows": [
+    8.68,
+    8.53
+   ],
+   "stop_ref": 8.53,
+   "dist_to_stop_pct": -19.58,
+   "last_close": 6.86,
+   "shadow": true
+  },
+  {
+   "code": "1441",
+   "name": "大東",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 8.55,
+   "higher_lows": [
+    9.5,
+    9.57
+   ],
+   "stop_ref": 9.57,
+   "dist_to_stop_pct": -17.35,
+   "last_close": 7.91,
+   "shadow": true
+  },
+  {
+   "code": "1467",
+   "name": "南緯",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 7.7,
+   "higher_lows": [
+    7.76
+   ],
+   "stop_ref": 7.76,
+   "dist_to_stop_pct": -4.51,
+   "last_close": 7.41,
+   "shadow": true
+  },
+  {
+   "code": "1519",
+   "name": "華城",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-27",
+   "confirm_date": null,
+   "base_low": 636.0,
+   "higher_lows": [
+    722.0,
+    694.0,
+    681.0
+   ],
+   "stop_ref": 681.0,
+   "dist_to_stop_pct": -9.1,
+   "last_close": 619.0,
+   "shadow": true
+  },
+  {
+   "code": "1526",
+   "name": "日馳",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-19",
+   "confirm_date": null,
+   "base_low": 14.45,
+   "higher_lows": [
+    15.35,
+    15.3
+   ],
+   "stop_ref": 15.3,
+   "dist_to_stop_pct": -6.54,
+   "last_close": 14.3,
+   "shadow": true
+  },
+  {
+   "code": "1568",
+   "name": "倉佑",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 27.9,
+   "higher_lows": [
+    29.85,
+    28.15
+   ],
+   "stop_ref": 28.15,
+   "dist_to_stop_pct": -14.03,
+   "last_close": 24.2,
+   "shadow": true
+  },
+  {
+   "code": "1568",
+   "name": "倉佑",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 26.3,
+   "higher_lows": [
+    29.85,
+    28.15
+   ],
+   "stop_ref": 28.15,
+   "dist_to_stop_pct": -14.03,
+   "last_close": 24.2,
+   "shadow": true
+  },
+  {
+   "code": "1617",
+   "name": "榮星",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 17.25,
+   "higher_lows": [
+    22.4,
+    21.3,
+    19.85,
+    17.8
+   ],
+   "stop_ref": 17.8,
+   "dist_to_stop_pct": -15.45,
+   "last_close": 15.05,
+   "shadow": true
+  },
+  {
+   "code": "1623",
+   "name": "大東電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 120.5,
+   "higher_lows": [
+    160.0
+   ],
+   "stop_ref": 160.0,
+   "dist_to_stop_pct": 7.5,
+   "last_close": 172.0,
+   "shadow": true
+  },
+  {
+   "code": "1708",
+   "name": "東鹼",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 38.8,
+   "higher_lows": [
+    39.95
+   ],
+   "stop_ref": 39.95,
+   "dist_to_stop_pct": 13.27,
+   "last_close": 45.25,
+   "shadow": true
+  },
+  {
+   "code": "1711",
+   "name": "永光",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 34.5,
+   "higher_lows": [
+    43.1
+   ],
+   "stop_ref": 43.1,
+   "dist_to_stop_pct": -26.1,
+   "last_close": 31.85,
+   "shadow": true
+  },
+  {
+   "code": "1718",
+   "name": "中纖",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-08",
+   "confirm_date": null,
+   "base_low": 10.2,
+   "higher_lows": [
+    11.3
+   ],
+   "stop_ref": 11.3,
+   "dist_to_stop_pct": -31.42,
+   "last_close": 7.75,
+   "shadow": true
+  },
+  {
+   "code": "1718",
+   "name": "中纖",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-08",
+   "confirm_date": null,
+   "base_low": 10.15,
+   "higher_lows": [
+    11.3
+   ],
+   "stop_ref": 11.3,
+   "dist_to_stop_pct": -31.42,
+   "last_close": 7.75,
+   "shadow": true
+  },
+  {
+   "code": "1721",
+   "name": "國慶科技",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-07",
+   "confirm_date": null,
+   "base_low": 19.0,
+   "higher_lows": [
+    21.1,
+    26.5
+   ],
+   "stop_ref": 26.5,
+   "dist_to_stop_pct": -46.79,
+   "last_close": 14.1,
+   "shadow": true
+  },
+  {
+   "code": "1735",
+   "name": "日勝化",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 19.15,
+   "higher_lows": [
+    21.45,
+    20.7
+   ],
+   "stop_ref": 20.7,
+   "dist_to_stop_pct": -17.39,
+   "last_close": 17.1,
+   "shadow": true
+  },
+  {
+   "code": "1809",
+   "name": "中釉",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-24",
+   "confirm_date": null,
+   "base_low": 36.0,
+   "higher_lows": [
+    44.7,
+    40.2,
+    37.45
+   ],
+   "stop_ref": 37.45,
+   "dist_to_stop_pct": -21.23,
+   "last_close": 29.5,
+   "shadow": true
+  },
+  {
+   "code": "1809",
+   "name": "中釉",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-24",
+   "confirm_date": null,
+   "base_low": 29.3,
+   "higher_lows": [
+    44.7,
+    40.2,
+    37.45,
+    30.35
+   ],
+   "stop_ref": 30.35,
+   "dist_to_stop_pct": -2.8,
+   "last_close": 29.5,
+   "shadow": true
+  },
+  {
+   "code": "2241",
+   "name": "艾姆勒",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 32.8,
+   "higher_lows": [
+    43.1,
+    46.5,
+    42.75
+   ],
+   "stop_ref": 42.75,
+   "dist_to_stop_pct": -36.49,
+   "last_close": 27.15,
+   "shadow": true
+  },
+  {
+   "code": "2241",
+   "name": "艾姆勒",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 29.4,
+   "higher_lows": [
+    43.1,
+    46.5,
+    42.75,
+    31.45
+   ],
+   "stop_ref": 31.45,
+   "dist_to_stop_pct": -13.67,
+   "last_close": 27.15,
+   "shadow": true
+  },
+  {
+   "code": "2243",
+   "name": "宏旭-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 39.05,
+   "higher_lows": [
+    49.7,
+    55.0,
+    42.7
+   ],
+   "stop_ref": 42.7,
+   "dist_to_stop_pct": -40.28,
+   "last_close": 25.5,
+   "shadow": true
+  },
+  {
+   "code": "2303",
+   "name": "聯電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-07",
+   "confirm_date": null,
+   "base_low": 112.0,
+   "higher_lows": [
+    135.0,
+    151.5,
+    126.0
+   ],
+   "stop_ref": 126.0,
+   "dist_to_stop_pct": -29.68,
+   "last_close": 88.6,
+   "shadow": true
+  },
+  {
+   "code": "2305",
+   "name": "全友",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-07",
+   "confirm_date": null,
+   "base_low": 25.7,
+   "higher_lows": [
+    55.8,
+    50.3,
+    39.6,
+    26.7
+   ],
+   "stop_ref": 26.7,
+   "dist_to_stop_pct": 27.15,
+   "last_close": 33.95,
+   "shadow": true
+  },
+  {
+   "code": "2331",
+   "name": "精英",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 17.2,
+   "higher_lows": [
+    19.3,
+    19.25,
+    18.4,
+    18.7
+   ],
+   "stop_ref": 18.7,
+   "dist_to_stop_pct": -23.26,
+   "last_close": 14.35,
+   "shadow": true
+  },
+  {
+   "code": "2342",
+   "name": "茂矽",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-23",
+   "confirm_date": null,
+   "base_low": 36.8,
+   "higher_lows": [
+    48.0,
+    39.6
+   ],
+   "stop_ref": 39.6,
+   "dist_to_stop_pct": -23.23,
+   "last_close": 30.4,
+   "shadow": true
+  },
+  {
+   "code": "2342",
+   "name": "茂矽",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-23",
+   "confirm_date": null,
+   "base_low": 29.45,
+   "higher_lows": [
+    48.0,
+    39.6,
+    30.25
+   ],
+   "stop_ref": 30.25,
+   "dist_to_stop_pct": 0.5,
+   "last_close": 30.4,
+   "shadow": true
+  },
+  {
+   "code": "2363",
+   "name": "矽統",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 49.2,
+   "higher_lows": [
+    57.4,
+    51.3
+   ],
+   "stop_ref": 51.3,
+   "dist_to_stop_pct": -17.93,
+   "last_close": 42.1,
+   "shadow": true
+  },
+  {
+   "code": "2363",
+   "name": "矽統",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 44.3,
+   "higher_lows": [
+    57.4,
+    51.3
+   ],
+   "stop_ref": 51.3,
+   "dist_to_stop_pct": -17.93,
+   "last_close": 42.1,
+   "shadow": true
+  },
+  {
+   "code": "2367",
+   "name": "燿華",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 39.55,
+   "higher_lows": [
+    44.4,
+    42.5
+   ],
+   "stop_ref": 42.5,
+   "dist_to_stop_pct": -15.18,
+   "last_close": 36.05,
+   "shadow": true
+  },
+  {
+   "code": "2374",
+   "name": "佳能",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 38.0,
+   "higher_lows": [
+    49.5
+   ],
+   "stop_ref": 49.5,
+   "dist_to_stop_pct": 17.58,
+   "last_close": 58.2,
+   "shadow": true
+  },
+  {
+   "code": "2404",
+   "name": "漢唐",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-18",
+   "confirm_date": null,
+   "base_low": 992.0,
+   "higher_lows": [
+    1070.0
+   ],
+   "stop_ref": 1070.0,
+   "dist_to_stop_pct": -11.4,
+   "last_close": 948.0,
+   "shadow": true
+  },
+  {
+   "code": "2406",
+   "name": "國碩",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 25.85,
+   "higher_lows": [
+    27.85,
+    26.1,
+    28.1
+   ],
+   "stop_ref": 28.1,
+   "dist_to_stop_pct": -13.88,
+   "last_close": 24.2,
+   "shadow": true
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-09",
+   "confirm_date": null,
+   "base_low": 41.55,
+   "higher_lows": [
+    47.5,
+    50.7,
+    50.7
+   ],
+   "stop_ref": 50.7,
+   "dist_to_stop_pct": 1.38,
+   "last_close": 51.4,
+   "shadow": true
+  },
+  {
+   "code": "2419",
+   "name": "仲琦",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 22.0,
+   "higher_lows": [
+    28.5,
+    26.85,
+    26.9,
+    22.1
+   ],
+   "stop_ref": 22.1,
+   "dist_to_stop_pct": 10.63,
+   "last_close": 24.45,
+   "shadow": true
+  },
+  {
+   "code": "2424",
+   "name": "隴華",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-16",
+   "confirm_date": null,
+   "base_low": 7.68,
+   "higher_lows": [
+    12.3,
+    10.6,
+    8.35,
+    9.38
+   ],
+   "stop_ref": 9.38,
+   "dist_to_stop_pct": 1.28,
+   "last_close": 9.5,
+   "shadow": true
+  },
+  {
+   "code": "2429",
+   "name": "銘旺科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-12",
+   "confirm_date": null,
+   "base_low": 29.6,
+   "higher_lows": [
+    31.8
+   ],
+   "stop_ref": 31.8,
+   "dist_to_stop_pct": -21.23,
+   "last_close": 25.05,
+   "shadow": true
+  },
+  {
+   "code": "2429",
+   "name": "銘旺科",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-15",
+   "confirm_date": null,
+   "base_low": 29.6,
+   "higher_lows": [
+    31.8
+   ],
+   "stop_ref": 31.8,
+   "dist_to_stop_pct": -21.23,
+   "last_close": 25.05,
+   "shadow": true
+  },
+  {
+   "code": "2438",
+   "name": "翔耀",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 17.05,
+   "higher_lows": [
+    18.5,
+    19.2,
+    19.0,
+    18.8
+   ],
+   "stop_ref": 18.8,
+   "dist_to_stop_pct": -27.13,
+   "last_close": 13.7,
+   "shadow": true
+  },
+  {
+   "code": "2444",
+   "name": "兆勁",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-07",
+   "confirm_date": null,
+   "base_low": 10.7,
+   "higher_lows": [
+    11.0,
+    14.7,
+    13.9,
+    13.1
+   ],
+   "stop_ref": 13.1,
+   "dist_to_stop_pct": -13.74,
+   "last_close": 11.3,
+   "shadow": true
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-28",
+   "confirm_date": null,
+   "base_low": 223.5,
+   "higher_lows": [
+    259.0,
+    253.0,
+    292.0,
+    284.0
+   ],
+   "stop_ref": 284.0,
+   "dist_to_stop_pct": -38.03,
+   "last_close": 176.0,
+   "shadow": true
+  },
+  {
+   "code": "2449",
+   "name": "京元電子",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-18",
+   "confirm_date": null,
+   "base_low": 195.0,
+   "higher_lows": [
+    292.0,
+    284.0,
+    255.0,
+    201.0
+   ],
+   "stop_ref": 201.0,
+   "dist_to_stop_pct": -12.44,
+   "last_close": 176.0,
+   "shadow": true
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 111.0,
+   "higher_lows": [
+    160.5,
+    139.5
+   ],
+   "stop_ref": 139.5,
+   "dist_to_stop_pct": 40.14,
+   "last_close": 195.5,
+   "shadow": true
+  },
+  {
+   "code": "2481",
+   "name": "強茂",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-16",
+   "confirm_date": null,
+   "base_low": 129.5,
+   "higher_lows": [
+    170.0,
+    151.0
+   ],
+   "stop_ref": 151.0,
+   "dist_to_stop_pct": -38.74,
+   "last_close": 92.5,
+   "shadow": true
+  },
+  {
+   "code": "2481",
+   "name": "強茂",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-16",
+   "confirm_date": null,
+   "base_low": 105.5,
+   "higher_lows": [
+    170.0,
+    151.0
+   ],
+   "stop_ref": 151.0,
+   "dist_to_stop_pct": -38.74,
+   "last_close": 92.5,
+   "shadow": true
+  },
+  {
+   "code": "2483",
+   "name": "百容",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 29.6,
+   "higher_lows": [
+    33.5
+   ],
+   "stop_ref": 33.5,
+   "dist_to_stop_pct": -25.22,
+   "last_close": 25.05,
+   "shadow": true
+  },
+  {
+   "code": "2484",
+   "name": "希華",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 64.7,
+   "higher_lows": [
+    80.0,
+    78.8
+   ],
+   "stop_ref": 78.8,
+   "dist_to_stop_pct": -34.01,
+   "last_close": 52.0,
+   "shadow": true
+  },
+  {
+   "code": "2485",
+   "name": "兆赫",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 22.5,
+   "higher_lows": [
+    33.15,
+    26.6
+   ],
+   "stop_ref": 26.6,
+   "dist_to_stop_pct": 27.82,
+   "last_close": 34.0,
+   "shadow": true
+  },
+  {
+   "code": "2489",
+   "name": "瑞軒",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-21",
+   "confirm_date": null,
+   "base_low": 24.05,
+   "higher_lows": [
+    39.1,
+    36.2,
+    40.1,
+    37.25
+   ],
+   "stop_ref": 37.25,
+   "dist_to_stop_pct": -21.61,
+   "last_close": 29.2,
+   "shadow": true
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 270.0,
+   "higher_lows": [
+    355.5
+   ],
+   "stop_ref": 355.5,
+   "dist_to_stop_pct": -34.74,
+   "last_close": 232.0,
+   "shadow": true
+  },
+  {
+   "code": "2492",
+   "name": "華新科",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 236.5,
+   "higher_lows": [
+    355.5,
+    253.5
+   ],
+   "stop_ref": 253.5,
+   "dist_to_stop_pct": -8.48,
+   "last_close": 232.0,
+   "shadow": true
+  },
+  {
+   "code": "2493",
+   "name": "揚博",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 167.5,
+   "higher_lows": [
+    181.0
+   ],
+   "stop_ref": 181.0,
+   "dist_to_stop_pct": -33.15,
+   "last_close": 121.0,
+   "shadow": true
+  },
+  {
+   "code": "2605",
+   "name": "新興",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-18",
+   "confirm_date": null,
+   "base_low": 28.65,
+   "higher_lows": [
+    34.3,
+    34.85,
+    35.05,
+    33.85
+   ],
+   "stop_ref": 33.85,
+   "dist_to_stop_pct": -4.43,
+   "last_close": 32.35,
+   "shadow": true
+  },
+  {
+   "code": "3002",
+   "name": "歐格",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 16.55,
+   "higher_lows": [
+    18.55,
+    17.15
+   ],
+   "stop_ref": 17.15,
+   "dist_to_stop_pct": -14.29,
+   "last_close": 14.7,
+   "shadow": true
+  },
+  {
+   "code": "3002",
+   "name": "歐格",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 14.8,
+   "higher_lows": [
+    18.55,
+    17.15
+   ],
+   "stop_ref": 17.15,
+   "dist_to_stop_pct": -14.29,
+   "last_close": 14.7,
+   "shadow": true
+  },
+  {
+   "code": "3013",
+   "name": "晟銘電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 81.5,
+   "higher_lows": [
+    89.0
+   ],
+   "stop_ref": 89.0,
+   "dist_to_stop_pct": -26.07,
+   "last_close": 65.8,
+   "shadow": true
+  },
+  {
+   "code": "3013",
+   "name": "晟銘電",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 78.3,
+   "higher_lows": [
+    89.0
+   ],
+   "stop_ref": 89.0,
+   "dist_to_stop_pct": -26.07,
+   "last_close": 65.8,
+   "shadow": true
+  },
+  {
+   "code": "3016",
+   "name": "嘉晶",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-14",
+   "confirm_date": null,
+   "base_low": 93.9,
+   "higher_lows": [
+    141.0,
+    96.3
+   ],
+   "stop_ref": 96.3,
+   "dist_to_stop_pct": -13.91,
+   "last_close": 82.9,
+   "shadow": true
+  },
+  {
+   "code": "3016",
+   "name": "嘉晶",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-14",
+   "confirm_date": null,
+   "base_low": 72.7,
+   "higher_lows": [
+    141.0,
+    96.3,
+    77.1,
+    83.5
+   ],
+   "stop_ref": 83.5,
+   "dist_to_stop_pct": -0.72,
+   "last_close": 82.9,
+   "shadow": true
+  },
+  {
+   "code": "3021",
+   "name": "鴻名",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-16",
+   "confirm_date": null,
+   "base_low": 18.9,
+   "higher_lows": [
+    24.3,
+    24.6,
+    19.3
+   ],
+   "stop_ref": 19.3,
+   "dist_to_stop_pct": -9.07,
+   "last_close": 17.55,
+   "shadow": true
+  },
+  {
+   "code": "3022",
+   "name": "威強電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 63.6,
+   "higher_lows": [
+    74.2
+   ],
+   "stop_ref": 74.2,
+   "dist_to_stop_pct": 29.25,
+   "last_close": 95.9,
+   "shadow": true
+  },
+  {
+   "code": "3026",
+   "name": "禾伸堂",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-10",
+   "confirm_date": null,
+   "base_low": 590.0,
+   "higher_lows": [
+    760.0,
+    704.0
+   ],
+   "stop_ref": 704.0,
+   "dist_to_stop_pct": -51.21,
+   "last_close": 343.5,
+   "shadow": true
+  },
+  {
+   "code": "3027",
+   "name": "盛達",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 17.4,
+   "higher_lows": [
+    18.4,
+    18.4
+   ],
+   "stop_ref": 18.4,
+   "dist_to_stop_pct": -28.26,
+   "last_close": 13.2,
+   "shadow": true
+  },
+  {
+   "code": "3031",
+   "name": "佰鴻",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 22.1,
+   "higher_lows": [
+    30.1,
+    29.35,
+    27.3
+   ],
+   "stop_ref": 27.3,
+   "dist_to_stop_pct": -21.61,
+   "last_close": 21.4,
+   "shadow": true
+  },
+  {
+   "code": "3031",
+   "name": "佰鴻",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 19.5,
+   "higher_lows": [
+    30.1,
+    29.35,
+    27.3,
+    20.2
+   ],
+   "stop_ref": 20.2,
+   "dist_to_stop_pct": 5.94,
+   "last_close": 21.4,
+   "shadow": true
+  },
+  {
+   "code": "3041",
+   "name": "揚智",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-13",
+   "confirm_date": null,
+   "base_low": 21.8,
+   "higher_lows": [
+    22.5
+   ],
+   "stop_ref": 22.5,
+   "dist_to_stop_pct": -22.44,
+   "last_close": 17.45,
+   "shadow": true
+  },
+  {
+   "code": "3042",
+   "name": "晶技",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-23",
+   "confirm_date": null,
+   "base_low": 170.0,
+   "higher_lows": [
+    202.5
+   ],
+   "stop_ref": 202.5,
+   "dist_to_stop_pct": -37.78,
+   "last_close": 126.0,
+   "shadow": true
+  },
+  {
+   "code": "3054",
+   "name": "立萬利",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-16",
+   "confirm_date": null,
+   "base_low": 52.3,
+   "higher_lows": [
+    54.9,
+    57.0,
+    53.7
+   ],
+   "stop_ref": 53.7,
+   "dist_to_stop_pct": 10.24,
+   "last_close": 59.2,
+   "shadow": true
+  },
+  {
+   "code": "3055",
+   "name": "蔚華科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 103.0,
+   "higher_lows": [
+    191.5,
+    127.0,
+    108.0
+   ],
+   "stop_ref": 108.0,
+   "dist_to_stop_pct": 8.33,
+   "last_close": 117.0,
+   "shadow": true
+  },
+  {
+   "code": "3062",
+   "name": "建漢",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 18.15,
+   "higher_lows": [
+    21.7,
+    21.6
+   ],
+   "stop_ref": 21.6,
+   "dist_to_stop_pct": -14.35,
+   "last_close": 18.5,
+   "shadow": true
+  },
+  {
+   "code": "3149",
+   "name": "正達",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 58.4,
+   "higher_lows": [
+    75.0,
+    66.5
+   ],
+   "stop_ref": 66.5,
+   "dist_to_stop_pct": -5.11,
+   "last_close": 63.1,
+   "shadow": true
+  },
+  {
+   "code": "3149",
+   "name": "正達",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 58.4,
+   "higher_lows": [
+    75.0,
+    66.5
+   ],
+   "stop_ref": 66.5,
+   "dist_to_stop_pct": -5.11,
+   "last_close": 63.1,
+   "shadow": true
+  },
+  {
+   "code": "3296",
+   "name": "勝德",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-11",
+   "confirm_date": null,
+   "base_low": 22.6,
+   "higher_lows": [
+    25.55,
+    27.6,
+    26.75,
+    24.3
+   ],
+   "stop_ref": 24.3,
+   "dist_to_stop_pct": -36.01,
+   "last_close": 15.55,
+   "shadow": true
+  },
+  {
+   "code": "3321",
+   "name": "同泰",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-04",
+   "confirm_date": null,
+   "base_low": 16.15,
+   "higher_lows": [
+    16.85
+   ],
+   "stop_ref": 16.85,
+   "dist_to_stop_pct": -18.1,
+   "last_close": 13.8,
+   "shadow": true
+  },
+  {
+   "code": "3346",
+   "name": "麗清",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 18.3,
+   "higher_lows": [
+    21.35,
+    20.4
+   ],
+   "stop_ref": 20.4,
+   "dist_to_stop_pct": -21.32,
+   "last_close": 16.05,
+   "shadow": true
+  },
+  {
+   "code": "3346",
+   "name": "麗清",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 18.05,
+   "higher_lows": [
+    21.35,
+    20.4
+   ],
+   "stop_ref": 20.4,
+   "dist_to_stop_pct": -21.32,
+   "last_close": 16.05,
+   "shadow": true
+  },
+  {
+   "code": "3380",
+   "name": "明泰",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 26.3,
+   "higher_lows": [
+    29.5,
+    30.9,
+    30.1,
+    31.75
+   ],
+   "stop_ref": 31.75,
+   "dist_to_stop_pct": -5.67,
+   "last_close": 29.95,
+   "shadow": true
+  },
+  {
+   "code": "3380",
+   "name": "明泰",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 25.55,
+   "higher_lows": [
+    30.9,
+    30.1,
+    31.75,
+    26.45
+   ],
+   "stop_ref": 26.45,
+   "dist_to_stop_pct": 13.23,
+   "last_close": 29.95,
+   "shadow": true
+  },
+  {
+   "code": "3437",
+   "name": "榮創",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-10",
+   "confirm_date": null,
+   "base_low": 16.65,
+   "higher_lows": [
+    17.5,
+    21.1,
+    18.55
+   ],
+   "stop_ref": 18.55,
+   "dist_to_stop_pct": -23.72,
+   "last_close": 14.15,
+   "shadow": true
+  },
+  {
+   "code": "3437",
+   "name": "榮創",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 15.3,
+   "higher_lows": [
+    21.1,
+    18.55
+   ],
+   "stop_ref": 18.55,
+   "dist_to_stop_pct": -23.72,
+   "last_close": 14.15,
+   "shadow": true
+  },
+  {
+   "code": "3481",
+   "name": "群創",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 46.25,
+   "higher_lows": [
+    49.5
+   ],
+   "stop_ref": 49.5,
+   "dist_to_stop_pct": -34.44,
+   "last_close": 32.45,
+   "shadow": true
+  },
+  {
+   "code": "3481",
+   "name": "群創",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 43.8,
+   "higher_lows": [
+    49.5,
+    45.65
+   ],
+   "stop_ref": 45.65,
+   "dist_to_stop_pct": -28.92,
+   "last_close": 32.45,
+   "shadow": true
+  },
+  {
+   "code": "3518",
+   "name": "柏騰",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-01",
+   "confirm_date": null,
+   "base_low": 24.95,
+   "higher_lows": [
+    28.8,
+    36.15,
+    27.75
+   ],
+   "stop_ref": 27.75,
+   "dist_to_stop_pct": 3.96,
+   "last_close": 28.85,
+   "shadow": true
+  },
+  {
+   "code": "3518",
+   "name": "柏騰",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-02",
+   "confirm_date": null,
+   "base_low": 21.1,
+   "higher_lows": [
+    25.1
+   ],
+   "stop_ref": 25.1,
+   "dist_to_stop_pct": 14.94,
+   "last_close": 28.85,
+   "shadow": true
+  },
+  {
+   "code": "3530",
+   "name": "晶相光",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-25",
+   "confirm_date": null,
+   "base_low": 49.75,
+   "higher_lows": [
+    58.5,
+    55.1,
+    58.4,
+    55.0
+   ],
+   "stop_ref": 55.0,
+   "dist_to_stop_pct": -26.18,
+   "last_close": 40.6,
+   "shadow": true
+  },
+  {
+   "code": "3550",
+   "name": "聯穎",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 21.2,
+   "higher_lows": [
+    23.1
+   ],
+   "stop_ref": 23.1,
+   "dist_to_stop_pct": -29.44,
+   "last_close": 16.3,
+   "shadow": true
+  },
+  {
+   "code": "3550",
+   "name": "聯穎",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 19.35,
+   "higher_lows": [
+    23.1
+   ],
+   "stop_ref": 23.1,
+   "dist_to_stop_pct": -29.44,
+   "last_close": 16.3,
+   "shadow": true
+  },
+  {
+   "code": "3645",
+   "name": "達邁",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-28",
+   "confirm_date": null,
+   "base_low": 62.8,
+   "higher_lows": [
+    69.7,
+    66.8,
+    72.0,
+    71.0
+   ],
+   "stop_ref": 71.0,
+   "dist_to_stop_pct": -32.89,
+   "last_close": 47.65,
+   "shadow": true
+  },
+  {
+   "code": "3673",
+   "name": "TPK-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 53.5,
+   "higher_lows": [
+    68.5,
+    54.6
+   ],
+   "stop_ref": 54.6,
+   "dist_to_stop_pct": 0.37,
+   "last_close": 54.8,
+   "shadow": true
+  },
+  {
+   "code": "3701",
+   "name": "大眾控",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 35.5,
+   "higher_lows": [
+    58.8,
+    51.3,
+    47.2,
+    46.2
+   ],
+   "stop_ref": 46.2,
+   "dist_to_stop_pct": 17.97,
+   "last_close": 54.5,
+   "shadow": true
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-30",
+   "confirm_date": null,
+   "base_low": 93.2,
+   "higher_lows": [
+    139.5,
+    136.0
+   ],
+   "stop_ref": 136.0,
+   "dist_to_stop_pct": 14.34,
+   "last_close": 155.5,
+   "shadow": true
+  },
+  {
+   "code": "4195",
+   "name": "基米-創",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 12.8,
+   "higher_lows": [
+    15.3,
+    13.1
+   ],
+   "stop_ref": 13.1,
+   "dist_to_stop_pct": -6.11,
+   "last_close": 12.3,
+   "shadow": true
+  },
+  {
+   "code": "4545",
+   "name": "銘鈺",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 30.7,
+   "higher_lows": [
+    36.05,
+    30.8,
+    31.95
+   ],
+   "stop_ref": 31.95,
+   "dist_to_stop_pct": -2.82,
+   "last_close": 31.05,
+   "shadow": true
+  },
+  {
+   "code": "4551",
+   "name": "智伸科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 152.0,
+   "higher_lows": [
+    154.0
+   ],
+   "stop_ref": 154.0,
+   "dist_to_stop_pct": -16.88,
+   "last_close": 128.0,
+   "shadow": true
+  },
+  {
+   "code": "4585",
+   "name": "達明",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 169.0,
+   "higher_lows": [
+    190.0
+   ],
+   "stop_ref": 190.0,
+   "dist_to_stop_pct": 31.58,
+   "last_close": 250.0,
+   "shadow": true
+  },
+  {
+   "code": "4720",
+   "name": "德淵",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 17.55,
+   "higher_lows": [
+    23.85,
+    26.65,
+    26.2,
+    18.7
+   ],
+   "stop_ref": 18.7,
+   "dist_to_stop_pct": 4.55,
+   "last_close": 19.55,
+   "shadow": true
+  },
+  {
+   "code": "4722",
+   "name": "國精化",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 177.0,
+   "higher_lows": [
+    185.0
+   ],
+   "stop_ref": 185.0,
+   "dist_to_stop_pct": -48.86,
+   "last_close": 94.6,
+   "shadow": true
+  },
+  {
+   "code": "4755",
+   "name": "三福化",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 109.0,
+   "higher_lows": [
+    117.0,
+    113.5
+   ],
+   "stop_ref": 113.5,
+   "dist_to_stop_pct": -5.29,
+   "last_close": 107.5,
+   "shadow": true
+  },
+  {
+   "code": "4906",
+   "name": "正文",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 30.4,
+   "higher_lows": [
+    40.5,
+    30.8
+   ],
+   "stop_ref": 30.8,
+   "dist_to_stop_pct": 17.21,
+   "last_close": 36.1,
+   "shadow": true
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 109.0,
+   "higher_lows": [
+    130.0
+   ],
+   "stop_ref": 130.0,
+   "dist_to_stop_pct": -13.46,
+   "last_close": 112.5,
+   "shadow": true
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 109.0,
+   "higher_lows": [
+    130.0
+   ],
+   "stop_ref": 130.0,
+   "dist_to_stop_pct": -13.46,
+   "last_close": 112.5,
+   "shadow": true
+  },
+  {
+   "code": "4927",
+   "name": "泰鼎-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 31.15,
+   "higher_lows": [
+    51.0,
+    41.2,
+    33.45
+   ],
+   "stop_ref": 33.45,
+   "dist_to_stop_pct": -0.3,
+   "last_close": 33.35,
+   "shadow": true
+  },
+  {
+   "code": "4956",
+   "name": "光鋐",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 23.5,
+   "higher_lows": [
+    42.1,
+    38.0,
+    36.6,
+    28.0
+   ],
+   "stop_ref": 28.0,
+   "dist_to_stop_pct": -6.07,
+   "last_close": 26.3,
+   "shadow": true
+  },
+  {
+   "code": "4960",
+   "name": "誠美材",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-19",
+   "confirm_date": null,
+   "base_low": 19.5,
+   "higher_lows": [
+    26.7,
+    20.7,
+    22.9
+   ],
+   "stop_ref": 22.9,
+   "dist_to_stop_pct": -2.4,
+   "last_close": 22.35,
+   "shadow": true
+  },
+  {
+   "code": "4977",
+   "name": "眾達-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-14",
+   "confirm_date": null,
+   "base_low": 142.0,
+   "higher_lows": [
+    165.0,
+    158.5
+   ],
+   "stop_ref": 158.5,
+   "dist_to_stop_pct": -13.25,
+   "last_close": 137.5,
+   "shadow": true
+  },
+  {
+   "code": "4989",
+   "name": "榮科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 58.3,
+   "higher_lows": [
+    62.6
+   ],
+   "stop_ref": 62.6,
+   "dist_to_stop_pct": -39.38,
+   "last_close": 37.95,
+   "shadow": true
+  },
+  {
+   "code": "4989",
+   "name": "榮科",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-07",
+   "confirm_date": null,
+   "base_low": 58.3,
+   "higher_lows": [
+    62.6
+   ],
+   "stop_ref": 62.6,
+   "dist_to_stop_pct": -39.38,
+   "last_close": 37.95,
+   "shadow": true
+  },
+  {
+   "code": "5234",
+   "name": "達興材料",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 278.0,
+   "higher_lows": [
+    284.0
+   ],
+   "stop_ref": 284.0,
+   "dist_to_stop_pct": -23.77,
+   "last_close": 216.5,
+   "shadow": true
+  },
+  {
+   "code": "5243",
+   "name": "乙盛-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-08",
+   "confirm_date": null,
+   "base_low": 85.1,
+   "higher_lows": [
+    92.2
+   ],
+   "stop_ref": 92.2,
+   "dist_to_stop_pct": -16.81,
+   "last_close": 76.7,
+   "shadow": true
+  },
+  {
+   "code": "5258",
+   "name": "虹堡",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-12",
+   "confirm_date": null,
+   "base_low": 40.8,
+   "higher_lows": [
+    43.7,
+    43.45
+   ],
+   "stop_ref": 43.45,
+   "dist_to_stop_pct": 30.96,
+   "last_close": 56.9,
+   "shadow": true
+  },
+  {
+   "code": "5284",
+   "name": "jpp-KY",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 290.0,
+   "higher_lows": [
+    293.5
+   ],
+   "stop_ref": 293.5,
+   "dist_to_stop_pct": -47.02,
+   "last_close": 155.5,
+   "shadow": true
+  },
+  {
+   "code": "5522",
+   "name": "遠雄",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-27",
+   "confirm_date": null,
+   "base_low": 59.8,
+   "higher_lows": [
+    60.4
+   ],
+   "stop_ref": 60.4,
+   "dist_to_stop_pct": 7.28,
+   "last_close": 64.8,
+   "shadow": true
+  },
+  {
+   "code": "5906",
+   "name": "台南-KY",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-09",
+   "confirm_date": null,
+   "base_low": 35.75,
+   "higher_lows": [
+    38.4,
+    36.7
+   ],
+   "stop_ref": 36.7,
+   "dist_to_stop_pct": -4.63,
+   "last_close": 35.0,
+   "shadow": true
+  },
+  {
+   "code": "6116",
+   "name": "彩晶",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-30",
+   "confirm_date": null,
+   "base_low": 12.15,
+   "higher_lows": [
+    14.4
+   ],
+   "stop_ref": 14.4,
+   "dist_to_stop_pct": -21.53,
+   "last_close": 11.3,
+   "shadow": true
+  },
+  {
+   "code": "6117",
+   "name": "迎廣",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 59.8,
+   "higher_lows": [
+    64.7,
+    63.9
+   ],
+   "stop_ref": 63.9,
+   "dist_to_stop_pct": -10.95,
+   "last_close": 56.9,
+   "shadow": true
+  },
+  {
+   "code": "6155",
+   "name": "鈞寶",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 53.8,
+   "higher_lows": [
+    66.7,
+    64.3
+   ],
+   "stop_ref": 64.3,
+   "dist_to_stop_pct": -36.16,
+   "last_close": 41.05,
+   "shadow": true
+  },
+  {
+   "code": "6164",
+   "name": "華興",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 11.05,
+   "higher_lows": [
+    12.0
+   ],
+   "stop_ref": 12.0,
+   "dist_to_stop_pct": -15.83,
+   "last_close": 10.1,
+   "shadow": true
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 107.5,
+   "higher_lows": [
+    125.0
+   ],
+   "stop_ref": 125.0,
+   "dist_to_stop_pct": 11.6,
+   "last_close": 139.5,
+   "shadow": true
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 70.8,
+   "higher_lows": [
+    92.5
+   ],
+   "stop_ref": 92.5,
+   "dist_to_stop_pct": 50.81,
+   "last_close": 139.5,
+   "shadow": true
+  },
+  {
+   "code": "6205",
+   "name": "詮欣",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-31",
+   "confirm_date": null,
+   "base_low": 53.8,
+   "higher_lows": [
+    60.0,
+    70.2,
+    63.0
+   ],
+   "stop_ref": 63.0,
+   "dist_to_stop_pct": -3.17,
+   "last_close": 61.0,
+   "shadow": true
+  },
+  {
+   "code": "6205",
+   "name": "詮欣",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-23",
+   "confirm_date": null,
+   "base_low": 50.1,
+   "higher_lows": [
+    70.2,
+    63.0,
+    51.9
+   ],
+   "stop_ref": 51.9,
+   "dist_to_stop_pct": 17.53,
+   "last_close": 61.0,
+   "shadow": true
+  },
+  {
+   "code": "6224",
+   "name": "聚鼎",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-17",
+   "confirm_date": null,
+   "base_low": 47.7,
+   "higher_lows": [
+    73.9,
+    83.3,
+    70.5,
+    54.1
+   ],
+   "stop_ref": 54.1,
+   "dist_to_stop_pct": -5.36,
+   "last_close": 51.2,
+   "shadow": true
+  },
+  {
+   "code": "6269",
+   "name": "台郡",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-27",
+   "confirm_date": null,
+   "base_low": 46.0,
+   "higher_lows": [
+    64.7,
+    63.0,
+    60.3,
+    58.5
+   ],
+   "stop_ref": 58.5,
+   "dist_to_stop_pct": -7.69,
+   "last_close": 54.0,
+   "shadow": true
+  },
+  {
+   "code": "6269",
+   "name": "台郡",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-27",
+   "confirm_date": null,
+   "base_low": 46.0,
+   "higher_lows": [
+    64.7,
+    63.0,
+    60.3,
+    58.5
+   ],
+   "stop_ref": 58.5,
+   "dist_to_stop_pct": -7.69,
+   "last_close": 54.0,
+   "shadow": true
+  },
+  {
+   "code": "6272",
+   "name": "驊陞",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-28",
+   "confirm_date": null,
+   "base_low": 22.8,
+   "higher_lows": [
+    26.2,
+    25.0,
+    25.0,
+    23.2
+   ],
+   "stop_ref": 23.2,
+   "dist_to_stop_pct": 3.88,
+   "last_close": 24.1,
+   "shadow": true
+  },
+  {
+   "code": "6405",
+   "name": "悅城",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 37.1,
+   "higher_lows": [
+    39.75,
+    37.8
+   ],
+   "stop_ref": 37.8,
+   "dist_to_stop_pct": -20.11,
+   "last_close": 30.2,
+   "shadow": true
+  },
+  {
+   "code": "6405",
+   "name": "悅城",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 34.5,
+   "higher_lows": [
+    39.75,
+    37.8
+   ],
+   "stop_ref": 37.8,
+   "dist_to_stop_pct": -20.11,
+   "last_close": 30.2,
+   "shadow": true
+  },
+  {
+   "code": "6442",
+   "name": "光聖",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 1300.0,
+   "higher_lows": [
+    1495.0,
+    1465.0,
+    1430.0
+   ],
+   "stop_ref": 1430.0,
+   "dist_to_stop_pct": -29.37,
+   "last_close": 1010.0,
+   "shadow": true
+  },
+  {
+   "code": "6442",
+   "name": "光聖",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 1000.0,
+   "higher_lows": [
+    1495.0,
+    1465.0,
+    1430.0
+   ],
+   "stop_ref": 1430.0,
+   "dist_to_stop_pct": -29.37,
+   "last_close": 1010.0,
+   "shadow": true
+  },
+  {
+   "code": "6443",
+   "name": "元晶",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 22.7,
+   "higher_lows": [
+    24.55
+   ],
+   "stop_ref": 24.55,
+   "dist_to_stop_pct": -2.04,
+   "last_close": 24.05,
+   "shadow": true
+  },
+  {
+   "code": "6446",
+   "name": "藥華藥",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-09",
+   "confirm_date": null,
+   "base_low": 1075.0,
+   "higher_lows": [
+    1210.0,
+    1135.0
+   ],
+   "stop_ref": 1135.0,
+   "dist_to_stop_pct": 13.66,
+   "last_close": 1290.0,
+   "shadow": true
+  },
+  {
+   "code": "6449",
+   "name": "鈺邦",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-07",
+   "confirm_date": null,
+   "base_low": 205.0,
+   "higher_lows": [
+    230.0
+   ],
+   "stop_ref": 230.0,
+   "dist_to_stop_pct": -49.78,
+   "last_close": 115.5,
+   "shadow": true
+  },
+  {
+   "code": "6449",
+   "name": "鈺邦",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-08",
+   "confirm_date": null,
+   "base_low": 202.0,
+   "higher_lows": [
+    230.0
+   ],
+   "stop_ref": 230.0,
+   "dist_to_stop_pct": -49.78,
+   "last_close": 115.5,
+   "shadow": true
+  },
+  {
+   "code": "6451",
+   "name": "訊芯-KY",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-02",
+   "confirm_date": null,
+   "base_low": 384.5,
+   "higher_lows": [
+    393.5,
+    408.5
+   ],
+   "stop_ref": 408.5,
+   "dist_to_stop_pct": -47.74,
+   "last_close": 213.5,
+   "shadow": true
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-08",
+   "confirm_date": null,
+   "base_low": 5155.0,
+   "higher_lows": [
+    5530.0,
+    5445.0
+   ],
+   "stop_ref": 5445.0,
+   "dist_to_stop_pct": -43.71,
+   "last_close": 3065.0,
+   "shadow": true
+  },
+  {
+   "code": "6658",
+   "name": "聯策",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-01",
+   "confirm_date": null,
+   "base_low": 143.0,
+   "higher_lows": [
+    162.5,
+    187.0,
+    180.0
+   ],
+   "stop_ref": 180.0,
+   "dist_to_stop_pct": -11.94,
+   "last_close": 158.5,
+   "shadow": true
+  },
+  {
+   "code": "6658",
+   "name": "聯策",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 147.0,
+   "higher_lows": [
+    187.0,
+    180.0
+   ],
+   "stop_ref": 180.0,
+   "dist_to_stop_pct": -11.94,
+   "last_close": 158.5,
+   "shadow": true
+  },
+  {
+   "code": "6691",
+   "name": "洋基工程",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-18",
+   "confirm_date": null,
+   "base_low": 592.0,
+   "higher_lows": [
+    644.0
+   ],
+   "stop_ref": 644.0,
+   "dist_to_stop_pct": -7.45,
+   "last_close": 596.0,
+   "shadow": true
+  },
+  {
+   "code": "6695",
+   "name": "芯鼎",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 45.6,
+   "higher_lows": [
+    47.85,
+    52.3
+   ],
+   "stop_ref": 52.3,
+   "dist_to_stop_pct": -12.91,
+   "last_close": 45.55,
+   "shadow": true
+  },
+  {
+   "code": "6706",
+   "name": "惠特",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-14",
+   "confirm_date": null,
+   "base_low": 87.8,
+   "higher_lows": [
+    140.5,
+    141.5,
+    148.0,
+    137.0
+   ],
+   "stop_ref": 137.0,
+   "dist_to_stop_pct": -33.5,
+   "last_close": 91.1,
+   "shadow": true
+  },
+  {
+   "code": "6742",
+   "name": "澤米",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 41.65,
+   "higher_lows": [
+    56.0,
+    57.4,
+    44.1,
+    42.7
+   ],
+   "stop_ref": 42.7,
+   "dist_to_stop_pct": 6.91,
+   "last_close": 45.65,
+   "shadow": true
+  },
+  {
+   "code": "6742",
+   "name": "澤米",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-17",
+   "confirm_date": null,
+   "base_low": 38.8,
+   "higher_lows": [
+    56.0,
+    57.4,
+    44.1,
+    42.7
+   ],
+   "stop_ref": 42.7,
+   "dist_to_stop_pct": 6.91,
+   "last_close": 45.65,
+   "shadow": true
+  },
+  {
+   "code": "6830",
+   "name": "汎銓",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-21",
+   "confirm_date": null,
+   "base_low": 307.0,
+   "higher_lows": [
+    501.0,
+    509.0,
+    530.0,
+    454.0
+   ],
+   "stop_ref": 454.0,
+   "dist_to_stop_pct": -24.78,
+   "last_close": 341.5,
+   "shadow": true
+  },
+  {
+   "code": "6861",
+   "name": "睿生光電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-22",
+   "confirm_date": null,
+   "base_low": 178.5,
+   "higher_lows": [
+    227.0
+   ],
+   "stop_ref": 227.0,
+   "dist_to_stop_pct": -36.34,
+   "last_close": 144.5,
+   "shadow": true
+  },
+  {
+   "code": "6861",
+   "name": "睿生光電",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-22",
+   "confirm_date": null,
+   "base_low": 168.0,
+   "higher_lows": [
+    227.0
+   ],
+   "stop_ref": 227.0,
+   "dist_to_stop_pct": -36.34,
+   "last_close": 144.5,
+   "shadow": true
+  },
+  {
+   "code": "6890",
+   "name": "來億-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-13",
+   "confirm_date": null,
+   "base_low": 131.0,
+   "higher_lows": [
+    138.5
+   ],
+   "stop_ref": 138.5,
+   "dist_to_stop_pct": -18.05,
+   "last_close": 113.5,
+   "shadow": true
+  },
+  {
+   "code": "6901",
+   "name": "鑽石投資",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 14.5,
+   "higher_lows": [
+    16.45,
+    16.2
+   ],
+   "stop_ref": 16.2,
+   "dist_to_stop_pct": -17.59,
+   "last_close": 13.35,
+   "shadow": true
+  },
+  {
+   "code": "6906",
+   "name": "現觀科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-28",
+   "confirm_date": null,
+   "base_low": 67.2,
+   "higher_lows": [
+    75.9,
+    80.1,
+    79.4,
+    78.0
+   ],
+   "stop_ref": 78.0,
+   "dist_to_stop_pct": -20.64,
+   "last_close": 61.9,
+   "shadow": true
+  },
+  {
+   "code": "6908",
+   "name": "宏碁遊戲-創",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-27",
+   "confirm_date": null,
+   "base_low": 19.5,
+   "higher_lows": [
+    25.6
+   ],
+   "stop_ref": 25.6,
+   "dist_to_stop_pct": -0.39,
+   "last_close": 25.5,
+   "shadow": true
+  },
+  {
+   "code": "6919",
+   "name": "康霈*",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 54.8,
+   "higher_lows": [
+    70.4
+   ],
+   "stop_ref": 70.4,
+   "dist_to_stop_pct": 19.74,
+   "last_close": 84.3,
+   "shadow": true
+  },
+  {
+   "code": "6921",
+   "name": "嘉雨思-創",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 54.4,
+   "higher_lows": [
+    67.6,
+    61.1,
+    59.4,
+    61.2
+   ],
+   "stop_ref": 61.2,
+   "dist_to_stop_pct": -1.96,
+   "last_close": 60.0,
+   "shadow": true
+  },
+  {
+   "code": "6931",
+   "name": "青松健康",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-13",
+   "confirm_date": null,
+   "base_low": 36.1,
+   "higher_lows": [
+    40.2,
+    40.5,
+    38.1,
+    38.7
+   ],
+   "stop_ref": 38.7,
+   "dist_to_stop_pct": -10.72,
+   "last_close": 34.55,
+   "shadow": true
+  },
+  {
+   "code": "6944",
+   "name": "兆聯實業",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-24",
+   "confirm_date": null,
+   "base_low": 676.0,
+   "higher_lows": [
+    750.0
+   ],
+   "stop_ref": 750.0,
+   "dist_to_stop_pct": -20.67,
+   "last_close": 595.0,
+   "shadow": true
+  },
+  {
+   "code": "7730",
+   "name": "暉盛-創",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 153.0,
+   "higher_lows": [
+    188.0,
+    160.0
+   ],
+   "stop_ref": 160.0,
+   "dist_to_stop_pct": 5.0,
+   "last_close": 168.0,
+   "shadow": true
+  },
+  {
+   "code": "7749",
+   "name": "意騰-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-23",
+   "confirm_date": null,
+   "base_low": 300.0,
+   "higher_lows": [
+    315.0
+   ],
+   "stop_ref": 315.0,
+   "dist_to_stop_pct": -17.46,
+   "last_close": 260.0,
+   "shadow": true
+  },
+  {
+   "code": "7768",
+   "name": "頌勝科技",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 161.5,
+   "higher_lows": [
+    197.0,
+    193.0
+   ],
+   "stop_ref": 193.0,
+   "dist_to_stop_pct": 12.95,
+   "last_close": 218.0,
+   "shadow": true
+  },
+  {
+   "code": "8011",
+   "name": "台通",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 15.35,
+   "higher_lows": [
+    16.05,
+    16.0
+   ],
+   "stop_ref": 16.0,
+   "dist_to_stop_pct": -10.31,
+   "last_close": 14.35,
+   "shadow": true
+  },
+  {
+   "code": "8021",
+   "name": "尖點",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-28",
+   "confirm_date": null,
+   "base_low": 323.0,
+   "higher_lows": [
+    413.0,
+    410.5,
+    466.0
+   ],
+   "stop_ref": 466.0,
+   "dist_to_stop_pct": -52.79,
+   "last_close": 220.0,
+   "shadow": true
+  },
+  {
+   "code": "8028",
+   "name": "昇陽半導體",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 216.5,
+   "higher_lows": [
+    242.0
+   ],
+   "stop_ref": 242.0,
+   "dist_to_stop_pct": -40.91,
+   "last_close": 143.0,
+   "shadow": true
+  },
+  {
+   "code": "8028",
+   "name": "昇陽半導體",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 216.5,
+   "higher_lows": [
+    242.0
+   ],
+   "stop_ref": 242.0,
+   "dist_to_stop_pct": -40.91,
+   "last_close": 143.0,
+   "shadow": true
+  },
+  {
+   "code": "8103",
+   "name": "瀚荃",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-20",
+   "confirm_date": null,
+   "base_low": 66.3,
+   "higher_lows": [
+    108.5,
+    116.0,
+    101.0,
+    76.0
+   ],
+   "stop_ref": 76.0,
+   "dist_to_stop_pct": -5.13,
+   "last_close": 72.1,
+   "shadow": true
+  },
+  {
+   "code": "8110",
+   "name": "華東",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-18",
+   "confirm_date": null,
+   "base_low": 40.5,
+   "higher_lows": [
+    48.0,
+    48.5,
+    44.5
+   ],
+   "stop_ref": 44.5,
+   "dist_to_stop_pct": -30.0,
+   "last_close": 31.15,
+   "shadow": true
+  },
+  {
+   "code": "8131",
+   "name": "福懋科",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-07",
+   "confirm_date": null,
+   "base_low": 57.5,
+   "higher_lows": [
+    60.7
+   ],
+   "stop_ref": 60.7,
+   "dist_to_stop_pct": -25.04,
+   "last_close": 45.5,
+   "shadow": true
+  },
+  {
+   "code": "8131",
+   "name": "福懋科",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-10-07",
+   "confirm_date": null,
+   "base_low": 57.5,
+   "higher_lows": [
+    60.7
+   ],
+   "stop_ref": 60.7,
+   "dist_to_stop_pct": -25.04,
+   "last_close": 45.5,
+   "shadow": true
+  },
+  {
+   "code": "8150",
+   "name": "南茂",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-21",
+   "confirm_date": null,
+   "base_low": 82.8,
+   "higher_lows": [
+    104.5,
+    95.7
+   ],
+   "stop_ref": 95.7,
+   "dist_to_stop_pct": -32.29,
+   "last_close": 64.8,
+   "shadow": true
+  },
+  {
+   "code": "8374",
+   "name": "羅昇",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 47.5,
+   "higher_lows": [
+    55.9
+   ],
+   "stop_ref": 55.9,
+   "dist_to_stop_pct": 27.01,
+   "last_close": 71.0,
+   "shadow": true
+  },
+  {
+   "code": "8438",
+   "name": "昶昕",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-22",
+   "confirm_date": null,
+   "base_low": 66.1,
+   "higher_lows": [
+    79.6,
+    67.5
+   ],
+   "stop_ref": 67.5,
+   "dist_to_stop_pct": -20.15,
+   "last_close": 53.9,
+   "shadow": true
+  },
+  {
+   "code": "8438",
+   "name": "昶昕",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-09-22",
+   "confirm_date": null,
+   "base_low": 52.7,
+   "higher_lows": [
+    79.6,
+    67.5
+   ],
+   "stop_ref": 67.5,
+   "dist_to_stop_pct": -20.15,
+   "last_close": 53.9,
+   "shadow": true
+  },
+  {
+   "code": "8442",
+   "name": "威宏-KY",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-24",
+   "confirm_date": null,
+   "base_low": 40.1,
+   "higher_lows": [
+    45.15,
+    44.8,
+    44.05,
+    47.9
+   ],
+   "stop_ref": 47.9,
+   "dist_to_stop_pct": -13.47,
+   "last_close": 41.45,
+   "shadow": true
+  },
+  {
+   "code": "1416",
+   "name": "廣豐",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 13.7,
+   "higher_lows": [],
+   "stop_ref": 13.7,
+   "dist_to_stop_pct": 5.84,
+   "last_close": 14.5,
+   "shadow": true
+  },
+  {
+   "code": "1795",
+   "name": "美時",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 98.7,
+   "higher_lows": [],
+   "stop_ref": 98.7,
+   "dist_to_stop_pct": 74.27,
+   "last_close": 172.0,
+   "shadow": true
+  },
+  {
+   "code": "2314",
+   "name": "台揚",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 1.47,
+   "higher_lows": [],
+   "stop_ref": 1.47,
+   "dist_to_stop_pct": 42.86,
+   "last_close": 2.1,
+   "shadow": true
+  },
+  {
+   "code": "2645",
+   "name": "長榮航太",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-08-14",
+   "confirm_date": null,
+   "base_low": 178.5,
+   "higher_lows": [],
+   "stop_ref": 178.5,
+   "dist_to_stop_pct": -2.8,
+   "last_close": 173.5,
+   "shadow": true
+  },
+  {
+   "code": "3257",
+   "name": "虹冠電",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 30.5,
+   "higher_lows": [],
+   "stop_ref": 30.5,
+   "dist_to_stop_pct": 19.18,
+   "last_close": 36.35,
+   "shadow": true
+  },
+  {
+   "code": "3714",
+   "name": "富采",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 65.5,
+   "higher_lows": [],
+   "stop_ref": 65.5,
+   "dist_to_stop_pct": 17.4,
+   "last_close": 76.9,
+   "shadow": true
+  },
+  {
+   "code": "6669",
+   "name": "緯穎",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 2075.0,
+   "higher_lows": [],
+   "stop_ref": 2075.0,
+   "dist_to_stop_pct": -19.28,
+   "last_close": 1675.0,
+   "shadow": true
+  },
+  {
+   "code": "6805",
+   "name": "富世達",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 1290.0,
+   "higher_lows": [],
+   "stop_ref": 1290.0,
+   "dist_to_stop_pct": 5.43,
+   "last_close": 1360.0,
+   "shadow": true
+  },
+  {
+   "code": "6902",
+   "name": "GOGOLOOK",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-21",
+   "confirm_date": null,
+   "base_low": 130.5,
+   "higher_lows": [],
+   "stop_ref": 130.5,
+   "dist_to_stop_pct": -1.53,
+   "last_close": 128.5,
+   "shadow": true
+  },
+  {
+   "code": "6924",
+   "name": "榮惠-KY創",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-11-11",
+   "confirm_date": null,
+   "base_low": 118.0,
+   "higher_lows": [],
+   "stop_ref": 118.0,
+   "dist_to_stop_pct": 1.27,
+   "last_close": 119.5,
+   "shadow": true
+  },
+  {
+   "code": "6994",
+   "name": "富威電力",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 25.6,
+   "higher_lows": [],
+   "stop_ref": 25.6,
+   "dist_to_stop_pct": -47.85,
+   "last_close": 13.35,
+   "shadow": true
+  },
+  {
+   "code": "7750",
+   "name": "新代",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 1875.0,
+   "higher_lows": [],
+   "stop_ref": 1875.0,
+   "dist_to_stop_pct": -13.07,
+   "last_close": 1630.0,
+   "shadow": true
+  },
+  {
+   "code": "7795",
+   "name": "長廣",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 463.0,
+   "higher_lows": [],
+   "stop_ref": 463.0,
+   "dist_to_stop_pct": -47.84,
+   "last_close": 241.5,
+   "shadow": true
+  },
+  {
+   "code": "9919",
+   "name": "康那香",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 10.45,
+   "higher_lows": [],
+   "stop_ref": 10.45,
+   "dist_to_stop_pct": 5.74,
+   "last_close": 11.05,
+   "shadow": true
+  },
+  {
+   "code": "1309",
+   "name": "台達化",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-14",
+   "confirm_date": null,
+   "base_low": 12.6,
+   "higher_lows": [],
+   "stop_ref": 12.6,
+   "dist_to_stop_pct": -19.84,
+   "last_close": 10.1,
+   "shadow": true
+  },
+  {
+   "code": "1449",
+   "name": "佳和",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 9.13,
+   "higher_lows": [],
+   "stop_ref": 9.13,
+   "dist_to_stop_pct": 12.27,
+   "last_close": 10.25,
+   "shadow": true
+  },
+  {
+   "code": "1519",
+   "name": "華城",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 390.5,
+   "higher_lows": [],
+   "stop_ref": 390.5,
+   "dist_to_stop_pct": 58.51,
+   "last_close": 619.0,
+   "shadow": true
+  },
+  {
+   "code": "1536",
+   "name": "和大",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 28.8,
+   "higher_lows": [],
+   "stop_ref": 28.8,
+   "dist_to_stop_pct": 39.93,
+   "last_close": 40.3,
+   "shadow": true
+  },
+  {
+   "code": "1795",
+   "name": "美時",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-16",
+   "confirm_date": null,
+   "base_low": 94.8,
+   "higher_lows": [],
+   "stop_ref": 94.8,
+   "dist_to_stop_pct": 81.43,
+   "last_close": 172.0,
+   "shadow": true
+  },
+  {
+   "code": "2233",
+   "name": "宇隆",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 79.0,
+   "higher_lows": [],
+   "stop_ref": 79.0,
+   "dist_to_stop_pct": 41.77,
+   "last_close": 112.0,
+   "shadow": true
+  },
+  {
+   "code": "2365",
+   "name": "昆盈",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 17.35,
+   "higher_lows": [],
+   "stop_ref": 17.35,
+   "dist_to_stop_pct": 40.92,
+   "last_close": 24.45,
+   "shadow": true
+  },
+  {
+   "code": "2415",
+   "name": "錩新",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-06",
+   "confirm_date": null,
+   "base_low": 26.6,
+   "higher_lows": [],
+   "stop_ref": 26.6,
+   "dist_to_stop_pct": -20.11,
+   "last_close": 21.25,
+   "shadow": true
+  },
+  {
+   "code": "2472",
+   "name": "立隆電",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-07",
+   "confirm_date": null,
+   "base_low": 205.0,
+   "higher_lows": [],
+   "stop_ref": 205.0,
+   "dist_to_stop_pct": -31.46,
+   "last_close": 140.5,
+   "shadow": true
+  },
+  {
+   "code": "2491",
+   "name": "吉祥全",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-11-02",
+   "confirm_date": null,
+   "base_low": 32.25,
+   "higher_lows": [],
+   "stop_ref": 32.25,
+   "dist_to_stop_pct": -20.62,
+   "last_close": 25.6,
+   "shadow": true
+  },
+  {
+   "code": "2605",
+   "name": "新興",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 28.0,
+   "higher_lows": [],
+   "stop_ref": 28.0,
+   "dist_to_stop_pct": 15.54,
+   "last_close": 32.35,
+   "shadow": true
+  },
+  {
+   "code": "2630",
+   "name": "亞航",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-15",
+   "confirm_date": null,
+   "base_low": 24.95,
+   "higher_lows": [],
+   "stop_ref": 24.95,
+   "dist_to_stop_pct": 27.45,
+   "last_close": 31.8,
+   "shadow": true
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-16",
+   "confirm_date": null,
+   "base_low": 89.7,
+   "higher_lows": [],
+   "stop_ref": 89.7,
+   "dist_to_stop_pct": 34.89,
+   "last_close": 121.0,
+   "shadow": true
+  },
+  {
+   "code": "3025",
+   "name": "星通",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-15",
+   "confirm_date": null,
+   "base_low": 36.5,
+   "higher_lows": [],
+   "stop_ref": 36.5,
+   "dist_to_stop_pct": 47.4,
+   "last_close": 53.8,
+   "shadow": true
+  },
+  {
+   "code": "3416",
+   "name": "融程電",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 123.5,
+   "higher_lows": [],
+   "stop_ref": 123.5,
+   "dist_to_stop_pct": 22.67,
+   "last_close": 151.5,
+   "shadow": true
+  },
+  {
+   "code": "3447",
+   "name": "展達",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 15.9,
+   "higher_lows": [],
+   "stop_ref": 15.9,
+   "dist_to_stop_pct": 33.65,
+   "last_close": 21.25,
+   "shadow": true
+  },
+  {
+   "code": "3535",
+   "name": "晶彩科",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-16",
+   "confirm_date": null,
+   "base_low": 81.1,
+   "higher_lows": [],
+   "stop_ref": 81.1,
+   "dist_to_stop_pct": -40.07,
+   "last_close": 48.6,
+   "shadow": true
+  },
+  {
+   "code": "3588",
+   "name": "通嘉",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-01",
+   "confirm_date": null,
+   "base_low": 50.6,
+   "higher_lows": [],
+   "stop_ref": 50.6,
+   "dist_to_stop_pct": -14.33,
+   "last_close": 43.35,
+   "shadow": true
+  },
+  {
+   "code": "3607",
+   "name": "谷崧",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 10.0,
+   "higher_lows": [],
+   "stop_ref": 10.0,
+   "dist_to_stop_pct": 13.0,
+   "last_close": 11.3,
+   "shadow": true
+  },
+  {
+   "code": "3694",
+   "name": "海華",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 31.0,
+   "higher_lows": [],
+   "stop_ref": 31.0,
+   "dist_to_stop_pct": 33.55,
+   "last_close": 41.4,
+   "shadow": true
+  },
+  {
+   "code": "3706",
+   "name": "神達",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 51.0,
+   "higher_lows": [],
+   "stop_ref": 51.0,
+   "dist_to_stop_pct": 36.67,
+   "last_close": 69.7,
+   "shadow": true
+  },
+  {
+   "code": "4169",
+   "name": "泰宗",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 90.0,
+   "higher_lows": [],
+   "stop_ref": 90.0,
+   "dist_to_stop_pct": 17.22,
+   "last_close": 105.5,
+   "shadow": true
+  },
+  {
+   "code": "4178",
+   "name": "永笙-KY",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 11.8,
+   "higher_lows": [],
+   "stop_ref": 11.8,
+   "dist_to_stop_pct": 24.58,
+   "last_close": 14.7,
+   "shadow": true
+  },
+  {
+   "code": "4555",
+   "name": "氣立",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-27",
+   "confirm_date": null,
+   "base_low": 41.05,
+   "higher_lows": [],
+   "stop_ref": 41.05,
+   "dist_to_stop_pct": -14.13,
+   "last_close": 35.25,
+   "shadow": true
+  },
+  {
+   "code": "4566",
+   "name": "時碩工業",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 48.5,
+   "higher_lows": [],
+   "stop_ref": 48.5,
+   "dist_to_stop_pct": 52.16,
+   "last_close": 73.8,
+   "shadow": true
+  },
+  {
+   "code": "4590",
+   "name": "富田-創",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 58.0,
+   "higher_lows": [],
+   "stop_ref": 58.0,
+   "dist_to_stop_pct": 26.38,
+   "last_close": 73.3,
+   "shadow": true
+  },
+  {
+   "code": "4906",
+   "name": "正文",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 25.1,
+   "higher_lows": [],
+   "stop_ref": 25.1,
+   "dist_to_stop_pct": 43.82,
+   "last_close": 36.1,
+   "shadow": true
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 70.0,
+   "higher_lows": [],
+   "stop_ref": 70.0,
+   "dist_to_stop_pct": 60.71,
+   "last_close": 112.5,
+   "shadow": true
+  },
+  {
+   "code": "4968",
+   "name": "立積",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 62.4,
+   "higher_lows": [],
+   "stop_ref": 62.4,
+   "dist_to_stop_pct": 29.97,
+   "last_close": 81.1,
+   "shadow": true
+  },
+  {
+   "code": "6153",
+   "name": "嘉聯益",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-14",
+   "confirm_date": null,
+   "base_low": 16.1,
+   "higher_lows": [],
+   "stop_ref": 16.1,
+   "dist_to_stop_pct": -19.57,
+   "last_close": 12.95,
+   "shadow": true
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 70.8,
+   "higher_lows": [],
+   "stop_ref": 70.8,
+   "dist_to_stop_pct": 97.03,
+   "last_close": 139.5,
+   "shadow": true
+  },
+  {
+   "code": "6202",
+   "name": "盛群",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-02",
+   "confirm_date": null,
+   "base_low": 53.5,
+   "higher_lows": [],
+   "stop_ref": 53.5,
+   "dist_to_stop_pct": -19.91,
+   "last_close": 42.85,
+   "shadow": true
+  },
+  {
+   "code": "6215",
+   "name": "和椿",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 53.1,
+   "higher_lows": [],
+   "stop_ref": 53.1,
+   "dist_to_stop_pct": 67.04,
+   "last_close": 88.7,
+   "shadow": true
+  },
+  {
+   "code": "6235",
+   "name": "華孚",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 22.1,
+   "higher_lows": [],
+   "stop_ref": 22.1,
+   "dist_to_stop_pct": 25.57,
+   "last_close": 27.75,
+   "shadow": true
+  },
+  {
+   "code": "6277",
+   "name": "宏正",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-15",
+   "confirm_date": null,
+   "base_low": 63.5,
+   "higher_lows": [],
+   "stop_ref": 63.5,
+   "dist_to_stop_pct": 34.33,
+   "last_close": 85.3,
+   "shadow": true
+  },
+  {
+   "code": "6282",
+   "name": "康舒",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-12",
+   "confirm_date": null,
+   "base_low": 41.55,
+   "higher_lows": [],
+   "stop_ref": 41.55,
+   "dist_to_stop_pct": -19.13,
+   "last_close": 33.6,
+   "shadow": true
+  },
+  {
+   "code": "6414",
+   "name": "樺漢",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 281.0,
+   "higher_lows": [],
+   "stop_ref": 281.0,
+   "dist_to_stop_pct": 29.89,
+   "last_close": 365.0,
+   "shadow": true
+  },
+  {
+   "code": "6415",
+   "name": "矽力*-KY",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-28",
+   "confirm_date": null,
+   "base_low": 385.0,
+   "higher_lows": [],
+   "stop_ref": 385.0,
+   "dist_to_stop_pct": -10.52,
+   "last_close": 344.5,
+   "shadow": true
+  },
+  {
+   "code": "6515",
+   "name": "穎崴",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-09-08",
+   "confirm_date": null,
+   "base_low": 5890.0,
+   "higher_lows": [],
+   "stop_ref": 5890.0,
+   "dist_to_stop_pct": -47.96,
+   "last_close": 3065.0,
+   "shadow": true
+  },
+  {
+   "code": "6550",
+   "name": "北極星藥業-KY",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-11",
+   "confirm_date": null,
+   "base_low": 10.35,
+   "higher_lows": [],
+   "stop_ref": 10.35,
+   "dist_to_stop_pct": 67.15,
+   "last_close": 17.3,
+   "shadow": true
+  },
+  {
+   "code": "6698",
+   "name": "旭暉應材",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-09-29",
+   "confirm_date": null,
+   "base_low": 30.9,
+   "higher_lows": [],
+   "stop_ref": 30.9,
+   "dist_to_stop_pct": -11.81,
+   "last_close": 27.25,
+   "shadow": true
+  },
+  {
+   "code": "6753",
+   "name": "龍德造船",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 98.6,
+   "higher_lows": [],
+   "stop_ref": 98.6,
+   "dist_to_stop_pct": 20.69,
+   "last_close": 119.0,
+   "shadow": true
+  },
+  {
+   "code": "6949",
+   "name": "沛爾*-創",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 32.4,
+   "higher_lows": [],
+   "stop_ref": 32.4,
+   "dist_to_stop_pct": 31.17,
+   "last_close": 42.5,
+   "shadow": true
+  },
+  {
+   "code": "7750",
+   "name": "新代",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 1010.0,
+   "higher_lows": [],
+   "stop_ref": 1010.0,
+   "dist_to_stop_pct": 61.39,
+   "last_close": 1630.0,
+   "shadow": true
+  },
+  {
+   "code": "8045",
+   "name": "達運光電",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-15",
+   "confirm_date": null,
+   "base_low": 32.55,
+   "higher_lows": [],
+   "stop_ref": 32.55,
+   "dist_to_stop_pct": 28.57,
+   "last_close": 41.85,
+   "shadow": true
+  },
+  {
+   "code": "8045",
+   "name": "達運光電",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-28",
+   "confirm_date": null,
+   "base_low": 45.25,
+   "higher_lows": [],
+   "stop_ref": 45.25,
+   "dist_to_stop_pct": -7.51,
+   "last_close": 41.85,
+   "shadow": true
+  },
+  {
+   "code": "8261",
+   "name": "富鼎",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-10-05",
+   "confirm_date": null,
+   "base_low": 158.0,
+   "higher_lows": [],
+   "stop_ref": 158.0,
+   "dist_to_stop_pct": -33.54,
+   "last_close": 105.0,
+   "shadow": true
+  },
+  {
+   "code": "8374",
+   "name": "羅昇",
+   "scale": "long",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 47.5,
+   "higher_lows": [],
+   "stop_ref": 47.5,
+   "dist_to_stop_pct": 49.47,
+   "last_close": 71.0,
+   "shadow": true
+  },
+  {
+   "code": "8926",
+   "name": "台汽電",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-16",
+   "confirm_date": null,
+   "base_low": 41.4,
+   "higher_lows": [],
+   "stop_ref": 41.4,
+   "dist_to_stop_pct": 32.61,
+   "last_close": 54.9,
+   "shadow": true
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 831.0,
+   "higher_lows": [],
+   "stop_ref": 831.0,
+   "dist_to_stop_pct": 67.87,
+   "last_close": 1395.0,
+   "shadow": true
+  }
+ ],
+ "bottom_note": "谷底候選為影子運行（shadow），僅供追蹤驗證，非買進建議。",
+ "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。"
 }
