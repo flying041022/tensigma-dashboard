@@ -1,32 +1,20 @@
 {
- "generated_at": "2026-12-21T10:37:45+08:00",
- "data_date": "2026-12-21",
+ "generated_at": "2026-12-22T12:09:46+08:00",
+ "data_date": "2026-12-22",
  "source": "證交所 ETF e添富配息清單（僅上市 ETF）",
  "note": "最後買進日為除息日前一平日推算，遇休市請以證交所公告為準；金額以投信公告為準。非投資建議。",
  "dividends": [
-  {
-   "code": "00713",
-   "name": "元大台灣高息低波",
-   "ex_date": "2026-12-21",
-   "pay_date": "2027-01-11",
-   "amount": 1.25,
-   "last_buy_date": "2026-12-18",
-   "frequency": "雙月配",
-   "close": 59.1,
-   "yield_percent": 2.12,
-   "amount_status": "實際（e添富公告）"
-  },
   {
    "code": "00907",
    "name": "永豐優息存股",
    "ex_date": "2026-12-23",
    "pay_date": "2027-01-19",
-   "amount": null,
+   "amount": 0.268,
    "last_buy_date": "2026-12-22",
    "frequency": "雙月配",
-   "close": 16.18,
-   "yield_percent": null,
-   "amount_status": "預估（金額待投信公告）"
+   "close": 16.51,
+   "yield_percent": 1.62,
+   "amount_status": "實際（e添富公告）"
   },
   {
    "code": "00406A",
@@ -36,7 +24,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 6.34,
+   "close": 6.44,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -48,7 +36,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "月配",
-   "close": 20.44,
+   "close": 20.84,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -60,7 +48,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 9.57,
+   "close": 9.59,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -72,7 +60,31 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 12.95,
+   "close": 13.43,
+   "yield_percent": null,
+   "amount_status": "預估（金額待投信公告）"
+  },
+  {
+   "code": "00953B",
+   "name": "群益優選非投等債",
+   "ex_date": "2027-01-06",
+   "pay_date": "2027-01-29",
+   "amount": null,
+   "last_buy_date": "2027-01-05",
+   "frequency": "月配",
+   "close": 9.57,
+   "yield_percent": null,
+   "amount_status": "預估（金額待投信公告）"
+  },
+  {
+   "code": "00985B",
+   "name": "群益ESG投等債0-5",
+   "ex_date": "2027-01-06",
+   "pay_date": "2027-01-29",
+   "amount": null,
+   "last_buy_date": "2027-01-05",
+   "frequency": "月配",
+   "close": 10.39,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -84,7 +96,19 @@
    "amount": null,
    "last_buy_date": "2027-01-06",
    "frequency": "雙月配",
-   "close": 10.87,
+   "close": 11.04,
+   "yield_percent": null,
+   "amount_status": "預估（金額待投信公告）"
+  },
+  {
+   "code": "00940",
+   "name": "元大台灣價值高息",
+   "ex_date": "2027-01-07",
+   "pay_date": "2027-02-01",
+   "amount": null,
+   "last_buy_date": "2027-01-06",
+   "frequency": "月配",
+   "close": 11.4,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   }
