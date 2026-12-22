@@ -7443,7 +7443,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-22T10:30:44+08:00",
+    "updated_at": "2026-12-22T11:30:42+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -7455,8 +7455,8 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 92.35,
-        "change_pct": -0.97
+        "price": 92.0,
+        "change_pct": -1.34
       },
       {
         "symbol": "2330",
@@ -7470,8 +7470,8 @@
       {
         "symbol": "6183",
         "name": "關貿",
-        "price": 118.5,
-        "change_pct": 2.6,
+        "price": 125.5,
+        "change_pct": 8.66,
         "support": "109",
         "stop": "106",
         "take_profit": "117",
@@ -7480,8 +7480,8 @@
       {
         "symbol": "4919",
         "name": "新唐",
-        "price": 122.0,
-        "change_pct": 8.44,
+        "price": 123.5,
+        "change_pct": 9.78,
         "support": "102.5",
         "stop": "99.5",
         "take_profit": "115",
@@ -7490,8 +7490,8 @@
       {
         "symbol": "7749",
         "name": "意騰-KY",
-        "price": 278.0,
-        "change_pct": 6.92,
+        "price": 281.0,
+        "change_pct": 8.08,
         "support": "241",
         "stop": "234",
         "take_profit": "266",
@@ -7510,8 +7510,8 @@
       {
         "symbol": "2049",
         "name": "上銀",
-        "price": 403.0,
-        "change_pct": 5.36,
+        "price": 413.5,
+        "change_pct": 8.1,
         "support": "323.5",
         "stop": "313.5",
         "take_profit": "393.5",
@@ -7530,8 +7530,8 @@
       {
         "symbol": "4906",
         "name": "正文",
-        "price": 39.7,
-        "change_pct": 9.97,
+        "price": 38.4,
+        "change_pct": 6.37,
         "support": "32.85",
         "stop": "31.85",
         "take_profit": "37",
@@ -7540,8 +7540,8 @@
       {
         "symbol": "3152",
         "name": "璟德",
-        "price": 212.5,
-        "change_pct": 5.99,
+        "price": 209.0,
+        "change_pct": 4.24,
         "support": "183.5",
         "stop": "178",
         "take_profit": "205",
@@ -7550,8 +7550,8 @@
       {
         "symbol": "3213",
         "name": "茂訊",
-        "price": 116.0,
-        "change_pct": 2.65,
+        "price": 115.5,
+        "change_pct": 2.21,
         "support": "106.5",
         "stop": "103",
         "take_profit": "115",
@@ -7560,8 +7560,8 @@
       {
         "symbol": "3645",
         "name": "達邁",
-        "price": 51.6,
-        "change_pct": 8.29,
+        "price": 52.4,
+        "change_pct": 9.97,
         "support": "43.4",
         "stop": "42.1",
         "take_profit": "48.7",
@@ -7570,8 +7570,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 75.9,
-        "change_pct": 0.13,
+        "price": 75.7,
+        "change_pct": -0.13,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7580,8 +7580,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.57,
-        "change_pct": -0.95,
+        "price": 13.55,
+        "change_pct": -1.09,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7590,8 +7590,8 @@
       {
         "symbol": "00936",
         "name": "台新永續高息中小",
-        "price": 19.5,
-        "change_pct": 1.51,
+        "price": 19.51,
+        "change_pct": 1.56,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7610,8 +7610,8 @@
       {
         "symbol": "00762",
         "name": "元大全球AI",
-        "price": 100.45,
-        "change_pct": -0.15,
+        "price": 100.2,
+        "change_pct": -0.4,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7620,7 +7620,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 2.13,
+      "score_pct": 2.23,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
