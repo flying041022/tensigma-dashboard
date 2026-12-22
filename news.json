@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:57:09+08:00",
+ "generated_at": "2026-12-23T00:09:07+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -30,10 +30,130 @@
  ],
  "items": [
   {
+   "title": "塞爾維亞大爆炸增至20死　俄羅斯駁涉案指控",
+   "link": "https://www.cna.com.tw/news/aopl/202612220321.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 23:03:17 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "沈伯洋直播改錄播　與妻女露營烤肉、跟幕僚玩遊戲",
+   "link": "https://www.cna.com.tw/news/aipl/202612220320.aspx",
+   "source": "中央社政治",
+   "published_at": "Tue, 22 Dec 2026 23:01:15 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美國會通過最嚴晶片管制法案  學者：中國AI發展恐放緩",
+   "link": "https://www.cna.com.tw/news/acn/202612220319.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Tue, 22 Dec 2026 22:57:13 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "北京展出近400件追回國寶　含圓明園馬首、兔首",
+   "link": "https://www.cna.com.tw/news/acn/202612220317.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Tue, 22 Dec 2026 22:53:09 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "晶片出口管制法案衝擊AI類股　美股開低",
+   "link": "https://www.cna.com.tw/news/afe/202612220316.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 22:49:05 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "部長信箱申訴案轉給被申訴主官處理　空軍：組專案小組檢視",
+   "link": "https://www.cna.com.tw/news/aipl/202612220315.aspx",
+   "source": "中央社政治",
+   "published_at": "Tue, 22 Dec 2026 22:29:02 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "經部：70億委託貿協行銷台灣　奧美10年拿2.64億未達4%",
+   "link": "https://www.cna.com.tw/news/afe/202612220314.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 22:25:00 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "美國將加嚴晶片管制  分析指中國可能再爆提前採購潮",
    "link": "https://www.cna.com.tw/news/acn/202612220313.aspx",
    "source": "中央社兩岸",
    "published_at": "Tue, 22 Dec 2026 22:22:58 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "八方雲集美國布局加速　鎖定德州台商聚落商機",
+   "link": "https://www.cna.com.tw/news/afe/202612220312.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 22:17:56 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "副總統盼中央地方共推均衡發展　讓全民共享經濟紅利",
+   "link": "https://www.cna.com.tw/news/aipl/202612220311.aspx",
+   "source": "中央社政治",
+   "published_at": "Tue, 22 Dec 2026 22:14:53 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "富士山封山期救援將收費　山梨縣直升機5分鐘2100元",
+   "link": "https://www.cna.com.tw/news/aopl/202612220310.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 22:12:51 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "今彩539第115308期　頭獎3注中獎",
+   "link": "https://www.cna.com.tw/news/ahel/202612220309.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 22:10:49 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "大樂透頭獎1億元1注獨得　獎落台北信義區",
+   "link": "https://www.cna.com.tw/news/ahel/202612220308.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 22 Dec 2026 22:08:47 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "東京診所問中國籍患者「會不會插隊」　法院認定歧視判賠",
+   "link": "https://www.cna.com.tw/news/aopl/202612220307.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 22:07:45 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "索馬利蘭「台灣醫學中心」工程期中會勘　盼促進醫療合作",
+   "link": "https://www.cna.com.tw/news/aopl/202612220306.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 21:59:43 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "殺警犯判無期惹議　藍綠白再掀死刑存廢司改政治攻防",
+   "link": "https://www.cna.com.tw/news/aipl/202612220304.aspx",
+   "source": "中央社政治",
+   "published_at": "Tue, 22 Dec 2026 21:57:38 +0800",
    "level": null,
    "keyword": null
   },
@@ -46,10 +166,42 @@
    "keyword": null
   },
   {
-   "title": "新保單定價鬆綁　可不受過去資料限制、醫療險影響大",
+   "title": "日本調查安保重要區外國人購置不動產情況　中國件數居冠、台灣第2",
+   "link": "https://www.cna.com.tw/news/aopl/202612220302.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 21:37:32 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "墨西哥小說家寫飲血殺人魔　被控啟發犯罪遭逮",
+   "link": "https://www.cna.com.tw/news/aopl/202612220301.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 21:36:30 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "韓美達共識　2027年初公布戰時作戰指揮權移交目標年分",
+   "link": "https://www.cna.com.tw/news/aopl/202612220300.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 21:30:25 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "新保單定價鬆綁最快明年3月底上路　產壽險皆適用、醫療險影響大",
    "link": "https://www.cna.com.tw/news/afe/202612220299.aspx",
    "source": "中央社財經",
    "published_at": "Tue, 22 Dec 2026 21:21:23 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "傳尼坦雅胡下台前擬攻伊朗　因華府與以軍不支持作罷",
+   "link": "https://www.cna.com.tw/news/aopl/202612220298.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 22 Dec 2026 21:20:21 +0800",
    "level": null,
    "keyword": null
   },
@@ -238,14 +390,6 @@
    "keyword": null
   },
   {
-   "title": "青安貸款利率循中華郵政調整　財部促行庫留意還款能力",
-   "link": "https://www.cna.com.tw/news/afe/202612220261.aspx",
-   "source": "中央社財經",
-   "published_at": "Tue, 22 Dec 2026 18:48:00 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "日本自衛隊員虐死案　防相稱光看郵件未聯想集體施暴",
    "link": "https://www.cna.com.tw/news/aopl/202612220260.aspx",
    "source": "中央社國際",
@@ -256,32 +400,8 @@
   {
    "title": "路透：英特爾AI晶片獲中國大額採購承諾　趁輝達受挫搶攻市場",
    "link": "https://www.cna.com.tw/news/aopl/202612220258.aspx",
-   "source": "中央社財經",
+   "source": "中央社國際",
    "published_at": "Tue, 22 Dec 2026 18:40:54 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "經部：沙拉油供應逐步回穩　未發現聯合漲價囤貨",
-   "link": "https://www.cna.com.tw/news/afe/202612220257.aspx",
-   "source": "中央社財經",
-   "published_at": "Tue, 22 Dec 2026 18:32:52 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "承攬商測量遭網友質疑　台電證實確為人員、籲民眾謹慎查證",
-   "link": "https://www.cna.com.tw/news/afe/202612220256.aspx",
-   "source": "中央社財經",
-   "published_at": "Tue, 22 Dec 2026 18:29:50 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "華南銀行申設東京分行　金管會核准",
-   "link": "https://www.cna.com.tw/news/afe/202612220254.aspx",
-   "source": "中央社財經",
-   "published_at": "Tue, 22 Dec 2026 18:28:45 +0800",
    "level": null,
    "keyword": null
   },
@@ -386,126 +506,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612220206.aspx",
    "source": "中央社政治",
    "published_at": "Tue, 22 Dec 2026 17:19:04 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "盧秀燕拜會民眾黨　黃國昌：支持現任台中正副議長連任",
-   "link": "https://www.cna.com.tw/news/aipl/202612220204.aspx",
-   "source": "中央社政治",
-   "published_at": "Tue, 22 Dec 2026 17:14:00 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美國會通過晶片出口管制法案　東京威力科創、尼康恐受波及",
-   "link": "https://www.cna.com.tw/news/ait/202612220199.aspx",
-   "source": "中央社科技",
-   "published_at": "Tue, 22 Dec 2026 17:05:47 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美晶片出口管制延伸海外　中企衝擊一次看",
-   "link": "https://www.cna.com.tw/news/aopl/202612220198.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 22 Dec 2026 17:04:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中共政治局常委會召開會議  研究甘肅會寧抗震救災工作",
-   "link": "https://www.cna.com.tw/news/acn/202612220197.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Tue, 22 Dec 2026 16:58:42 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "11架次共機越中線配合共艦擾台　國軍嚴密監控應處",
-   "link": "https://www.cna.com.tw/news/aipl/202612220193.aspx",
-   "source": "中央社政治",
-   "published_at": "Tue, 22 Dec 2026 16:32:34 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "癌症新藥基金入法？卓榮泰：朝此大方向努力",
-   "link": "https://www.cna.com.tw/news/aipl/202612220188.aspx",
-   "source": "中央社政治",
-   "published_at": "Tue, 22 Dec 2026 16:27:23 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "勞工育兒減工時不減薪　卓榮泰：公教應一體適用",
-   "link": "https://www.cna.com.tw/news/aipl/202612220185.aspx",
-   "source": "中央社政治",
-   "published_at": "Tue, 22 Dec 2026 16:16:17 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日本南鳥島稀土開發新計畫曝光　力拚2031年度商業化生產",
-   "link": "https://www.cna.com.tw/news/aopl/202612220174.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 22 Dec 2026 15:50:53 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "AI造AI時代將至　Anthropic估最快2027夏天實現",
-   "link": "https://www.cna.com.tw/news/ait/202612220173.aspx",
-   "source": "中央社科技",
-   "published_at": "Tue, 22 Dec 2026 15:45:51 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-   "link": "https://www.cna.com.tw/news/acn/202612220168.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Tue, 22 Dec 2026 15:29:40 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美收緊晶片管制  分析：星國銀行放款曝險有限",
-   "link": "https://www.cna.com.tw/news/aopl/202612220156.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 22 Dec 2026 15:04:14 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "卓榮泰盼透過大法官運作　對死刑執行有新一代社會認知",
-   "link": "https://www.cna.com.tw/news/aipl/202612220151.aspx",
-   "source": "中央社政治",
-   "published_at": "Tue, 22 Dec 2026 14:48:04 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美國會通過AI晶片出口管制法案　中國商務部：將採取反制措施",
-   "link": "https://www.cna.com.tw/news/acn/202612220134.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Tue, 22 Dec 2026 14:22:27 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美軍在古巴關達那摩灣附近軍演　緊張情勢升溫",
-   "link": "https://www.cna.com.tw/news/aopl/202612220133.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 22 Dec 2026 14:18:25 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "英國前地方議員迷昏妻子供網友性侵　判刑至少24年",
-   "link": "https://www.cna.com.tw/news/aopl/202612220132.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 22 Dec 2026 14:16:23 +0800",
    "level": null,
    "keyword": null
   }
