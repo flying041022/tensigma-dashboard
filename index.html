@@ -206,7 +206,24 @@ function viewBrief(){
   const chip=(k,v)=>`<div class="stat"><div class="k">${k}</div><div class="v ${sign(v)}">${v==null?"—":(v>0?"+":"")+num(v,1)+" 億"}</div></div>`;
   h+=chip("外資買賣超",c.foreign_today)+chip("投信買賣超",c.trust_today)+chip("自營商買賣超",c.dealer_today);
   h+='</div></section><section class="card"><h2>重要新聞</h2>'+newsList(8)+"</section>";
+h+=renderBottom(d);
   return h;
+}
+/* ---------- 谷底候選（影子運行） ---------- */
+function renderBottom(d){
+const list=(d&&d.bottom_candidates)||[];
+let h='<section class="card" id="bottom-candidates"><h2>谷底候選（影子運行）</h2>';
+h+='<p class="muted">'+esc((d&&d.bottom_note)||'谷底候選為影子運行（shadow），僅供追蹤驗證，非買進建議。')+'</p>';
+if(!list.length)return h+'<p class="muted">目前無谷底候選。</p></section>';
+const stages=[['confirmed','已確認'],['confirming','確認中'],['suspect','疑似']];
+const scales={short:'短線',mid:'中線',long:'長線'};
+for(const [stage,label] of stages){
+const rows=list.filter(x=>x.stage===stage);
+if(!rows.length)continue;
+h+='<h3>'+label+'（'+rows.length+'）</h3>';
+h+=gtable('2fr .8fr 1fr 1fr .9fr .9fr 1fr',['代號／名稱','尺度','觸發日','確認日','谷底低點','停損參考','距停損'],rows.map(x=>({main:'<b>'+esc(x.code)+'</b> '+esc(x.name||'')+'<div class="rec-sub">'+esc(x.stage_zh||label)+'・更高低點 '+esc(x.higher_lows??'—')+'</div>',cells:[{h:esc(scales[x.scale]||x.scale||'—')},{h:esc(x.trigger_date||'—')},{h:esc(x.confirm_date||'—')},{h:num(x.base_low)},{h:num(x.stop_ref)},{h:pct(x.dist_to_stop_pct)}],meta:mi('尺度',esc(scales[x.scale]||x.scale||'—'))+mi('觸發',esc(x.trigger_date||'—'))+mi('確認',esc(x.confirm_date||'—'))+mi('谷底低點',num(x.base_low))+mi('停損參考',num(x.stop_ref))+mi('距停損',pct(x.dist_to_stop_pct))+mi('收盤',num(x.last_close))})));
+}
+return h+'</section>';
 }
 /* ---------- 趨勢推薦 ---------- */
 function recTable(list){
