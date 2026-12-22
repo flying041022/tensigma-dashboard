@@ -7443,7 +7443,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-22T13:00:51+08:00",
+    "updated_at": "2026-12-22T13:30:44+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -7455,14 +7455,14 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 90.55,
-        "change_pct": -2.9
+        "price": 90.85,
+        "change_pct": -2.57
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2140.0,
-        "change_pct": -2.51
+        "price": 2155.0,
+        "change_pct": -1.82
       }
     ],
     "overnight": [],
@@ -7470,8 +7470,8 @@
       {
         "symbol": "6183",
         "name": "關貿",
-        "price": 120.5,
-        "change_pct": 4.33,
+        "price": 127.0,
+        "change_pct": 9.96,
         "support": "109",
         "stop": "106",
         "take_profit": "117",
@@ -7510,8 +7510,8 @@
       {
         "symbol": "2049",
         "name": "上銀",
-        "price": 405.0,
-        "change_pct": 5.88,
+        "price": 411.0,
+        "change_pct": 7.45,
         "support": "323.5",
         "stop": "313.5",
         "take_profit": "393.5",
@@ -7530,8 +7530,8 @@
       {
         "symbol": "4906",
         "name": "正文",
-        "price": 37.7,
-        "change_pct": 4.43,
+        "price": 38.05,
+        "change_pct": 5.4,
         "support": "32.85",
         "stop": "31.85",
         "take_profit": "37",
@@ -7540,18 +7540,18 @@
       {
         "symbol": "3152",
         "name": "璟德",
-        "price": 203.5,
-        "change_pct": 1.5,
+        "price": 206.5,
+        "change_pct": 2.99,
         "support": "183.5",
         "stop": "178",
         "take_profit": "205",
-        "position": "支撐之上"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "3213",
         "name": "茂訊",
-        "price": 115.0,
-        "change_pct": 1.77,
+        "price": 115.5,
+        "change_pct": 2.21,
         "support": "106.5",
         "stop": "103",
         "take_profit": "115",
@@ -7560,8 +7560,8 @@
       {
         "symbol": "3645",
         "name": "達邁",
-        "price": 51.4,
-        "change_pct": 7.87,
+        "price": 51.6,
+        "change_pct": 8.29,
         "support": "43.4",
         "stop": "42.1",
         "take_profit": "48.7",
@@ -7570,8 +7570,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 75.6,
-        "change_pct": -0.26,
+        "price": 75.5,
+        "change_pct": -0.4,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7580,8 +7580,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.41,
-        "change_pct": -2.12,
+        "price": 13.43,
+        "change_pct": -1.97,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7590,8 +7590,8 @@
       {
         "symbol": "00936",
         "name": "台新永續高息中小",
-        "price": 19.24,
-        "change_pct": 0.16,
+        "price": 19.28,
+        "change_pct": 0.36,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7600,8 +7600,8 @@
       {
         "symbol": "00989A",
         "name": "主動摩根美國科技",
-        "price": 16.26,
-        "change_pct": -0.06,
+        "price": 16.27,
+        "change_pct": 0.0,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -7619,8 +7619,8 @@
       }
     ],
     "very_short": {
-      "stance": "中性",
-      "score_pct": 0.02,
+      "stance": "偏多",
+      "score_pct": 0.51,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
