@@ -2129,7 +2129,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-23T10:00:49+08:00",
+    "updated_at": "2026-12-23T10:30:54+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -2141,14 +2141,14 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 88.6,
-        "change_pct": -2.05
+        "price": 88.15,
+        "change_pct": -2.54
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2100.0,
-        "change_pct": -2.1
+        "price": 2085.0,
+        "change_pct": -2.8
       }
     ],
     "overnight": [],
@@ -2156,8 +2156,8 @@
       {
         "symbol": "7805",
         "name": "威聯通",
-        "price": 424.5,
-        "change_pct": -2.75,
+        "price": 423.0,
+        "change_pct": -3.09,
         "support": "381.5",
         "stop": "370",
         "take_profit": "443.5",
@@ -2166,8 +2166,8 @@
       {
         "symbol": "6418",
         "name": "詠昇",
-        "price": 44.3,
-        "change_pct": -1.12,
+        "price": 43.45,
+        "change_pct": -3.01,
         "support": "42.3",
         "stop": "41.05",
         "take_profit": "46.25",
@@ -2176,8 +2176,8 @@
       {
         "symbol": "2379",
         "name": "瑞昱",
-        "price": 845.0,
-        "change_pct": -0.59,
+        "price": 835.0,
+        "change_pct": -1.76,
         "support": "735",
         "stop": "713",
         "take_profit": "870",
@@ -2186,8 +2186,8 @@
       {
         "symbol": "8033",
         "name": "雷虎",
-        "price": 139.0,
-        "change_pct": -3.81,
+        "price": 135.5,
+        "change_pct": -6.23,
         "support": "130",
         "stop": "126",
         "take_profit": "149",
@@ -2196,18 +2196,18 @@
       {
         "symbol": "6902",
         "name": "GOGOLOOK",
-        "price": 144.0,
-        "change_pct": 2.13,
+        "price": 138.5,
+        "change_pct": -1.77,
         "support": "126.5",
         "stop": "123",
         "take_profit": "144",
-        "position": "已到／超過停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "6829",
         "name": "千附精密",
-        "price": 178.5,
-        "change_pct": -5.05,
+        "price": 175.0,
+        "change_pct": -6.91,
         "support": "171",
         "stop": "166",
         "take_profit": "193.5",
@@ -2216,8 +2216,8 @@
       {
         "symbol": "6861",
         "name": "睿生光電",
-        "price": 140.0,
-        "change_pct": -3.78,
+        "price": 138.5,
+        "change_pct": -4.81,
         "support": "141.5",
         "stop": "137.5",
         "take_profit": "147.5",
@@ -2226,8 +2226,8 @@
       {
         "symbol": "2376",
         "name": "技嘉",
-        "price": 242.5,
-        "change_pct": 1.46,
+        "price": 239.0,
+        "change_pct": 0.0,
         "support": "236.5",
         "stop": "229.5",
         "take_profit": "249.5",
@@ -2236,18 +2236,18 @@
       {
         "symbol": "2316",
         "name": "楠梓電",
-        "price": 151.0,
-        "change_pct": 3.42,
+        "price": 148.0,
+        "change_pct": 1.37,
         "support": "129.5",
         "stop": "125.5",
         "take_profit": "151",
-        "position": "已到／超過停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "3048",
         "name": "益登",
-        "price": 43.0,
-        "change_pct": -7.43,
+        "price": 42.4,
+        "change_pct": -8.72,
         "support": "41.65",
         "stop": "40.4",
         "take_profit": "47.35",
@@ -2256,8 +2256,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.17,
-        "change_pct": -1.57,
+        "price": 13.08,
+        "change_pct": -2.24,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2266,8 +2266,8 @@
       {
         "symbol": "00989A",
         "name": "主動摩根美國科技",
-        "price": 15.96,
-        "change_pct": -1.91,
+        "price": 15.9,
+        "change_pct": -2.27,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2276,8 +2276,8 @@
       {
         "symbol": "00983A",
         "name": "主動中信ARK創新",
-        "price": 11.63,
-        "change_pct": -1.44,
+        "price": 11.61,
+        "change_pct": -1.61,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2296,8 +2296,8 @@
       {
         "symbol": "009819",
         "name": "中信數據及電力",
-        "price": 9.61,
-        "change_pct": -1.03,
+        "price": 9.58,
+        "change_pct": -1.34,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2306,7 +2306,7 @@
     ],
     "very_short": {
       "stance": "偏空",
-      "score_pct": -1.89,
+      "score_pct": -2.63,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
