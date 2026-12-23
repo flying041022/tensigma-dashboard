@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T12:09:46+08:00",
- "data_date": "2026-12-22",
+ "generated_at": "2026-12-23T11:38:45+08:00",
+ "data_date": "2026-12-23",
  "source": "證交所 ETF e添富配息清單（僅上市 ETF）",
  "note": "最後買進日為除息日前一平日推算，遇休市請以證交所公告為準；金額以投信公告為準。非投資建議。",
  "dividends": [
@@ -12,8 +12,8 @@
    "amount": 0.268,
    "last_buy_date": "2026-12-22",
    "frequency": "雙月配",
-   "close": 16.51,
-   "yield_percent": 1.62,
+   "close": 16.31,
+   "yield_percent": 1.64,
    "amount_status": "實際（e添富公告）"
   },
   {
@@ -24,7 +24,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 6.44,
+   "close": 6.2,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -36,7 +36,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "月配",
-   "close": 20.84,
+   "close": 20.58,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -48,7 +48,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 9.59,
+   "close": 9.62,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -60,7 +60,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 13.43,
+   "close": 13.4,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -72,7 +72,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 9.57,
+   "close": 9.6,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -84,7 +84,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 10.39,
+   "close": 10.42,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -96,7 +96,7 @@
    "amount": null,
    "last_buy_date": "2027-01-06",
    "frequency": "雙月配",
-   "close": 11.04,
+   "close": 10.65,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -108,7 +108,7 @@
    "amount": null,
    "last_buy_date": "2027-01-06",
    "frequency": "月配",
-   "close": 11.4,
+   "close": 11.45,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   }
