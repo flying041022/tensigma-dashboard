@@ -138,7 +138,7 @@ function breakingBlock(){
   if(major.length||watch.length)h+=major.map(line).join("")+watch.map(line).join("");
   else h+='<p>目前無重大突發</p>';
   if(d&&d.alerts&&d.alerts.length)for(const a of d.alerts)
-    h+=typeof a==="string"?`<div class="alert">${esc(a)}</div>`:`<div class="alert"><b>${esc(a.level||"")} ${esc(a.title||"")}</b><div>${esc(a.detail||"")}</div></div>`;
+    h+=typeof a==="string"?(a.trim()?`<div class="alert">${esc(a)}</div>`:""):`<div class="alert"><b>${esc(a.level||"")} ${esc(a.title||a.group||"")}</b><div>${esc(a.detail||(Array.isArray(a.reasons)?a.reasons.join("、"):a.reasons||""))}</div></div>`;
   return h+"</section>";
 }
 function newsList(limit){
