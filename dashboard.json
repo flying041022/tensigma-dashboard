@@ -2134,7 +2134,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-24T11:30:43+08:00",
+    "updated_at": "2026-12-24T12:00:48+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -2146,8 +2146,8 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 89.15,
-        "change_pct": 2.35
+        "price": 89.1,
+        "change_pct": 2.3
       },
       {
         "symbol": "2330",
@@ -2161,8 +2161,8 @@
       {
         "symbol": "5203",
         "name": "訊連",
-        "price": 66.9,
-        "change_pct": -6.95,
+        "price": 65.7,
+        "change_pct": -8.62,
         "support": "67.7",
         "stop": "65.6",
         "take_profit": "74.2",
@@ -2171,8 +2171,8 @@
       {
         "symbol": "2323",
         "name": "中環",
-        "price": 10.65,
-        "change_pct": -4.48,
+        "price": 10.75,
+        "change_pct": -3.59,
         "support": "10.5",
         "stop": "10.2",
         "take_profit": "11.7",
@@ -2181,8 +2181,8 @@
       {
         "symbol": "6751",
         "name": "智聯服務",
-        "price": 89.7,
-        "change_pct": 6.15,
+        "price": 88.1,
+        "change_pct": 4.26,
         "support": "79.4",
         "stop": "77",
         "take_profit": "88",
@@ -2191,8 +2191,8 @@
       {
         "symbol": "6446",
         "name": "藥華藥",
-        "price": 1435.0,
-        "change_pct": -0.35,
+        "price": 1430.0,
+        "change_pct": -0.69,
         "support": "1,310",
         "stop": "1,270",
         "take_profit": "1,485",
@@ -2201,8 +2201,8 @@
       {
         "symbol": "6409",
         "name": "旭隼",
-        "price": 786.0,
-        "change_pct": -2.72,
+        "price": 772.0,
+        "change_pct": -4.46,
         "support": "767",
         "stop": "744",
         "take_profit": "825",
@@ -2211,18 +2211,18 @@
       {
         "symbol": "6584",
         "name": "南俊國際",
-        "price": 308.0,
-        "change_pct": 4.05,
+        "price": 301.0,
+        "change_pct": 1.69,
         "support": "270",
         "stop": "262",
         "take_profit": "307",
-        "position": "已到／超過停利"
+        "position": "支撐之上"
       },
       {
         "symbol": "6467",
         "name": "泰合",
-        "price": 222.0,
-        "change_pct": -0.67,
+        "price": 221.5,
+        "change_pct": -0.89,
         "support": "209",
         "stop": "202.5",
         "take_profit": "231.5",
@@ -2231,8 +2231,8 @@
       {
         "symbol": "2535",
         "name": "達欣工",
-        "price": 93.3,
-        "change_pct": 0.76,
+        "price": 93.0,
+        "change_pct": 0.43,
         "support": "89",
         "stop": "86.3",
         "take_profit": "93.7",
@@ -2241,8 +2241,8 @@
       {
         "symbol": "5522",
         "name": "遠雄",
-        "price": 65.4,
-        "change_pct": 1.55,
+        "price": 65.5,
+        "change_pct": 1.71,
         "support": "64.3",
         "stop": "62.3",
         "take_profit": "66.4",
@@ -2251,8 +2251,8 @@
       {
         "symbol": "6782",
         "name": "視陽",
-        "price": 365.5,
-        "change_pct": 2.09,
+        "price": 364.0,
+        "change_pct": 1.68,
         "support": "346",
         "stop": "335.5",
         "take_profit": "366.5",
@@ -2261,8 +2261,8 @@
       {
         "symbol": "00965",
         "name": "元大航太防衛科技",
-        "price": 24.7,
-        "change_pct": 1.19,
+        "price": 24.69,
+        "change_pct": 1.15,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2310,8 +2310,8 @@
       }
     ],
     "very_short": {
-      "stance": "偏多",
-      "score_pct": 0.52,
+      "stance": "中性",
+      "score_pct": 0.29,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
