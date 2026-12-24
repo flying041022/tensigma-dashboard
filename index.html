@@ -31,7 +31,7 @@ nav.tabs{position:sticky;top:0;background:var(--bg);z-index:10;border-bottom:1px
 .b-neu{background:var(--surface2);color:var(--dim)}
 .b-warn{background:#fdf0d5;color:var(--gold)}
 .b-gold{background:var(--accent);color:#fff}
-.alert{border:1px solid var(--up);background:var(--up-bg);border-radius:10px;padding:10px 12px;margin:8px 0}
+.alert{border:1px solid var(--up);background:var(--up-bg);border-radius:10px;padding:10px 12px;margin:8px 0;color:var(--text)}
 .watch{border:1px solid var(--accent);background:#fdf6e0;border-radius:10px;padding:10px 12px;margin:8px 0}
 .subbox{background:var(--surface2);border-radius:10px;padding:10px 12px;margin:8px 0}
 .goldbox{border:2px solid var(--gold);border-radius:var(--r);padding:12px 16px;margin:12px 0;background:var(--surface)}
@@ -181,7 +181,7 @@ function viewBrief(){
       meta:mi("現價",x.price==null?"—":num(x.price))+mi("漲跌",pct(x.change_pct),sign(x.change_pct))+(x.position?mi("位置",esc(x.position)):"")});
     h+=`<p class="muted">${it.mode==="premarket"?"盤前":"盤中"}更新 ${esc(new Date(it.updated_at).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}))}・${esc(it.delay_note||"")}</p>`;
     const vs=it.very_short||{};
-    if(vs.stance)h+=`<p class="conclusion" style="font-size:19px">非常短期推估：${esc(vs.stance)}（${pct(vs.score_pct)}）</p><p class="muted">${esc(vs.basis||"")}</p>`;
+    if(vs.stance)h+=`<p class="conclusion" style="font-size:19px">非常短期推估：${esc(vs.stance)}（${pct(vs.score_pct)}）</p><p class="muted">${esc(vs.basis||"")}${vs.basis&&!/\d/.test(vs.basis)?" "+pct(vs.score_pct):""}</p>`;
     if(it.overnight&&it.overnight.length)h+="<h3>隔夜美股</h3>"+gtable("2fr 1fr 1fr 1.2fr",["標的","價格","漲跌",""],it.overnight.map(row));
     if(it.proxies&&it.proxies.length)h+="<h3>大盤代理</h3>"+gtable("2fr 1fr 1fr 1.2fr",["標的","價格","漲跌",""],it.proxies.map(row));
     if(it.recommendations&&it.recommendations.length)h+="<h3>推薦股現價位置</h3>"+gtable("2fr 1fr 1fr 1.2fr",["標的","現價","漲跌","位置"],it.recommendations.map(row));
