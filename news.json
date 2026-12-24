@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T23:55:04+08:00",
+ "generated_at": "2026-12-25T03:41:11+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -29,6 +29,38 @@
   }
  ],
  "items": [
+  {
+   "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+   "link": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 25 Dec 2026 02:49:36 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普：很快會簽署晶片出口管制法案",
+   "link": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 25 Dec 2026 02:38:34 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+   "link": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 25 Dec 2026 01:43:31 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美中延長貿易休兵　倫敦、巴黎股市收高",
+   "link": "https://www.cna.com.tw/news/afe/202612250002.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 25 Dec 2026 00:40:28 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "美中貿易休戰延長提振市場情緒　美股開盤走揚",
    "link": "https://www.cna.com.tw/news/afe/202612240367.aspx",
@@ -326,22 +358,6 @@
    "keyword": null
   },
   {
-   "title": "瑞興銀疑遭駭客開數位帳戶　金管會收到重大偶發通報",
-   "link": "https://www.cna.com.tw/news/afe/202612240308.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 24 Dec 2026 18:57:05 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "強化防衛韌性　經長：民生物資推無償配給　安全存量提高至4個月",
-   "link": "https://www.cna.com.tw/news/afe/202612240307.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 24 Dec 2026 18:55:03 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "韓國前11月外籍遊客2115萬人次　台灣224萬人次排第3",
    "link": "https://www.cna.com.tw/news/aopl/202612240306.aspx",
    "source": "中央社國際",
@@ -490,22 +506,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612240236.aspx",
    "source": "中央社兩岸",
    "published_at": "Thu, 24 Dec 2026 16:59:30 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日銀總裁稱緊盯AI發展　視為制定政策關鍵因素",
-   "link": "https://www.cna.com.tw/news/aopl/202612240235.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 24 Dec 2026 16:56:28 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日本前軍官持刀闖中國大使館案判刑  北京稱避重就輕、強烈不滿",
-   "link": "https://www.cna.com.tw/news/acn/202612240233.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Thu, 24 Dec 2026 16:49:23 +0800",
    "level": null,
    "keyword": null
   }
