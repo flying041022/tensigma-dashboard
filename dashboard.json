@@ -1,2318 +1,2124 @@
 {
-  "schema_version": "1.0",
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T05:35:04+08:00",
-  "data_dates": null,
-  "brief": {
-    "conclusion": "規則版早報（未使用 Claude）：中線中性（信心 0.07）；加權指數 37,271（-3.61%）；短線偏多、中線中性，節奏不一致。",
-    "top3": "1. 趨勢：短線偏多、中線中性、長線中性；翻轉條件見趨勢表\n2. 推薦觀察（前 3 檔）：5203 訊連、2323 中環、6751 智聯服務，進出依支撐／停損，不追高\n3. 今日情境：盤整",
-    "max_risk": "警示：見警示區。",
-    "key_events": "今日無已知重大事件（規則版）"
+ "schema_version": "1.0",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T05:35:00+08:00",
+ "data_dates": null,
+ "brief": {
+  "conclusion": "規則版早報（未使用 Claude）：中線中性（信心 0.22）；加權指數 38,040（+2.06%）；短線偏空、中線中性，節奏不一致。",
+  "top3": "1. 趨勢：短線偏空、中線中性、長線中性；翻轉條件見趨勢表\n2. 推薦觀察（前 3 檔）：8431 匯鑽科、4510 高鋒、4763 材料*-KY，進出依支撐／停損，不追高\n3. 今日情境：盤整",
+  "max_risk": "短線偏空，逆勢做多勝率低；3028 增你強 距停損僅 4.9%，開低易觸發停損。",
+  "key_events": "今日無已知重大事件（規則版）"
+ },
+ "market": {
+  "taiex": {
+   "close": 38040.02,
+   "change": 768.89,
+   "change_pct": 2.06,
+   "change_3d_pct": -3.75,
+   "change_20d_pct": -2.84,
+   "ma5": 38387.34,
+   "ma5_slope_pct": 1.45,
+   "dist_ma5_pct": -0.9,
+   "ma20": 38930.89,
+   "ma20_slope_pct": 0.21,
+   "dist_ma20_pct": -2.29,
+   "ma60": 41859.95,
+   "ma60_slope_pct": 13.49,
+   "dist_ma60_pct": -9.13,
+   "ma240": 25047.57,
+   "ma240_slope_pct": 8.64,
+   "dist_ma240_pct": 51.87,
+   "rsi14": 46.34,
+   "macd_dif": -671.8,
+   "macd_dea": -719.39,
+   "macd_hist": 47.59,
+   "macd_hist_prev": 29.8,
+   "high_52w": 49822.55,
+   "low_52w": 12666.12,
+   "pos_52w": 0.68,
+   "turnover_100m": 5882.9
   },
-  "market": {
-    "taiex": {
-      "close": 37271.13,
-      "change": -1396.36,
-      "change_pct": -3.61,
-      "change_3d_pct": -3.03,
-      "change_20d_pct": -2.42,
-      "ma5": 38432.78,
-      "ma5_slope_pct": 2.93,
-      "dist_ma5_pct": -3.02,
-      "ma20": 38986.48,
-      "ma20_slope_pct": 0.33,
-      "dist_ma20_pct": -4.4,
-      "ma60": 41634.61,
-      "ma60_slope_pct": 13.69,
-      "dist_ma60_pct": -10.48,
-      "ma240": 24950.76,
-      "ma240_slope_pct": 8.69,
-      "dist_ma240_pct": 49.38,
-      "rsi14": 43.17,
-      "macd_dif": -701.49,
-      "macd_dea": -731.29,
-      "macd_hist": 29.8,
-      "macd_hist_prev": 87.86,
-      "high_52w": 49822.55,
-      "low_52w": 12666.12,
-      "pos_52w": 0.66,
-      "turnover_100m": 7329.9
-    },
-    "chips": {
-      "institutional": {
-        "unit": "億元",
-        "date": "2026-12-23",
-        "foreign_today": 104.37,
-        "foreign_5d": 563.34,
-        "foreign_20d": -1074.52,
-        "foreign_streak": 1,
-        "trust_today": -95.12,
-        "trust_5d": 110.38,
-        "trust_20d": 610.41,
-        "trust_streak": -2,
-        "dealer_today": -58.75,
-        "dealer_5d": 113.95,
-        "dealer_20d": 174.41,
-        "dealer_streak": -1,
-        "total_today": -49.49
-      },
-      "futures_oi": {
-        "unit": "口",
-        "date": "2026-12-23",
-        "foreign_net": -98603.0,
-        "foreign_change_1d": 6563.0,
-        "foreign_change_5d": 968.0,
-        "trust_net": 96365.0,
-        "trust_change_1d": -3889.0,
-        "trust_change_5d": 1539.0,
-        "dealer_net": -2083.0,
-        "dealer_change_1d": 1194.0,
-        "dealer_change_5d": -2203.0
-      },
-      "margin": {
-        "unit": "張（金額為億元）",
-        "date": "2026-12-23",
-        "balance": 8563149.0,
-        "change_1d_pct": 0.7,
-        "change_5d_pct": 0.78,
-        "short_balance": 225216.0,
-        "amount_100m": 4202.3
-      }
-    },
-    "overnight": {
-      "us": {
-        "^SOX": {
-          "name": "費城半導體",
-          "date": "2026-12-23",
-          "close": 9831.26,
-          "change_pct": 1.75
-        },
-        "^IXIC": {
-          "name": "那斯達克",
-          "date": "2026-12-23",
-          "close": 25028.96,
-          "change_pct": 1.14
-        },
-        "^GSPC": {
-          "name": "標普 500",
-          "date": "2026-12-23",
-          "close": 7378.44,
-          "change_pct": 0.82
-        },
-        "^VIX": {
-          "name": "VIX 恐慌指數",
-          "date": "2026-12-23",
-          "close": 15.68,
-          "change_pct": -9.63
-        },
-        "TWD=X": {
-          "name": "美元兌台幣",
-          "date": "2026-12-23",
-          "close": 33.04,
-          "change_pct": 0.08
-        }
-      },
-      "tsm_adr": {
-        "date": "2026-12-23",
-        "close": 349.85,
-        "change_pct": 0.8
-      },
-      "night_session": {
-        "label_date": "2026-12-24",
-        "contract": "202701",
-        "close": 38162.0,
-        "change_pct": 2.14,
-        "high": 38203.0,
-        "low": 37272.0
-      },
-      "day_session": {
-        "date": "2026-12-23",
-        "contract": "202701",
-        "close": 37391.0,
-        "change_pct": -3.94
-      }
-    }
+  "chips": {
+   "institutional": {
+    "unit": "億元",
+    "date": "2026-12-24",
+    "foreign_today": 253.0,
+    "foreign_5d": 912.56,
+    "foreign_20d": -329.71,
+    "foreign_streak": 2,
+    "trust_today": -49.9,
+    "trust_5d": -134.64,
+    "trust_20d": 348.38,
+    "trust_streak": -3,
+    "dealer_today": 20.69,
+    "dealer_5d": 77.69,
+    "dealer_20d": 66.45,
+    "dealer_streak": 1,
+    "total_today": 223.79
+   },
+   "futures_oi": {
+    "unit": "口",
+    "date": "2026-12-24",
+    "foreign_net": -99484.0,
+    "foreign_change_1d": -881.0,
+    "foreign_change_5d": 2451.0,
+    "trust_net": 98617.0,
+    "trust_change_1d": 2252.0,
+    "trust_change_5d": -1159.0,
+    "dealer_net": -2671.0,
+    "dealer_change_1d": -588.0,
+    "dealer_change_5d": -1516.0
+   },
+   "margin": {
+    "unit": "張（金額為億元）",
+    "date": "2026-12-24",
+    "balance": 8542124.0,
+    "change_1d_pct": -0.25,
+    "change_5d_pct": 0.12,
+    "short_balance": 240891.0,
+    "amount_100m": 4203.95
+   }
   },
-  "trends": {
-    "market": {
-      "short": {
-        "stance": "bullish",
-        "confidence": 0.87,
-        "flip_conditions": "跌破 MA5 38,432.78 轉中性/偏空",
-        "score": 58.1,
-        "calibrated_probability": null
-      },
-      "mid": {
-        "stance": "neutral",
-        "confidence": 0.07,
-        "flip_conditions": "站上 MA20 38,986.48 轉偏多、跌破 MA20 38,986.48 轉偏空",
-        "score": 4.4,
-        "calibrated_probability": null
-      },
-      "long": {
-        "stance": "neutral",
-        "confidence": 0.3,
-        "flip_conditions": "站上 MA60 41,634.61 轉偏多、跌破 MA60 41,634.61 轉偏空",
-        "score": -20.2,
-        "calibrated_probability": null
-      },
-      "very_short": null
+  "overnight": {
+   "us": {
+    "^SOX": {
+     "name": "費城半導體",
+     "date": "2026-12-24",
+     "close": 9743.25,
+     "change_pct": -0.9
     },
-    "stocks": [
-      {
-        "symbol": "2059",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.9,
-            "flip_conditions": "站回 MA5 5,678.00 轉中性/偏多",
-            "score": -59.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.81,
-            "flip_conditions": "站回 MA20 6,449.75 轉中性/偏多",
-            "score": -54.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.51,
-            "flip_conditions": "站回 MA60 8,367.25 轉中性/偏多",
-            "score": -34.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2308",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.06,
-            "flip_conditions": "站上 MA5 1,049.00 轉偏多、跌破 MA5 1,049.00 轉偏空",
-            "score": -3.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.07,
-            "flip_conditions": "站上 MA20 1,070.25 轉偏多、跌破 MA20 1,070.25 轉偏空",
-            "score": -4.5,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.59,
-            "flip_conditions": "站回 MA60 1,339.58 轉中性/偏多",
-            "score": -39.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2317",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.18,
-            "flip_conditions": "站上 MA5 222.30 轉偏多、跌破 MA5 222.30 轉偏空",
-            "score": 12.2,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.63,
-            "flip_conditions": "跌破 MA20 218.43 轉中性/偏空",
-            "score": 42.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.19,
-            "flip_conditions": "站上 MA60 232.40 轉偏多、跌破 MA60 232.40 轉偏空",
-            "score": -12.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2330",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.03,
-            "flip_conditions": "站上 MA5 2,124.00 轉偏多、跌破 MA5 2,124.00 轉偏空",
-            "score": -1.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.19,
-            "flip_conditions": "站上 MA20 2,148.50 轉偏多、跌破 MA20 2,148.50 轉偏空",
-            "score": -12.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.21,
-            "flip_conditions": "站上 MA60 2,287.67 轉偏多、跌破 MA60 2,287.67 轉偏空",
-            "score": -14.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2345",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.62,
-            "flip_conditions": "站回 MA5 1,733.00 轉中性/偏多",
-            "score": -41.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.06,
-            "flip_conditions": "站上 MA20 1,638.75 轉偏多、跌破 MA20 1,638.75 轉偏空",
-            "score": -3.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.5,
-            "flip_conditions": "站回 MA60 1,680.50 轉中性/偏多",
-            "score": -33.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2356",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.02,
-            "flip_conditions": "站上 MA5 40.76 轉偏多、跌破 MA5 40.76 轉偏空",
-            "score": -1.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.03,
-            "flip_conditions": "站上 MA20 40.95 轉偏多、跌破 MA20 40.95 轉偏空",
-            "score": -1.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.59,
-            "flip_conditions": "站回 MA60 49.85 轉中性/偏多",
-            "score": -39.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2376",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.17,
-            "flip_conditions": "站上 MA5 239.50 轉偏多、跌破 MA5 239.50 轉偏空",
-            "score": 11.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.2,
-            "flip_conditions": "站上 MA20 245.47 轉偏多、跌破 MA20 245.47 轉偏空",
-            "score": 13.1,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.52,
-            "flip_conditions": "站回 MA60 300.65 轉中性/偏多",
-            "score": -34.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2382",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA5 282.60 轉中性/偏空",
-            "score": 75.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA20 273.07 轉中性/偏空",
-            "score": 91.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.14,
-            "flip_conditions": "站上 MA60 295.40 轉偏多、跌破 MA60 295.40 轉偏空",
-            "score": -9.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2383",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 1.0,
-            "flip_conditions": "站回 MA5 3,599.00 轉中性/偏多",
-            "score": -66.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.39,
-            "flip_conditions": "站回 MA20 3,854.25 轉中性/偏多",
-            "score": -26.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.45,
-            "flip_conditions": "站回 MA60 4,371.42 轉中性/偏多",
-            "score": -30.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "2454",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.04,
-            "flip_conditions": "站上 MA5 3,662.00 轉偏多、跌破 MA5 3,662.00 轉偏空",
-            "score": -2.8,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.04,
-            "flip_conditions": "站上 MA20 3,716.00 轉偏多、跌破 MA20 3,716.00 轉偏空",
-            "score": -2.7,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.53,
-            "flip_conditions": "站回 MA60 4,023.75 轉中性/偏多",
-            "score": -35.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3017",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.66,
-            "flip_conditions": "站回 MA5 2,406.00 轉中性/偏多",
-            "score": -44.1,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.61,
-            "flip_conditions": "站回 MA20 2,586.50 轉中性/偏多",
-            "score": -40.9,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.44,
-            "flip_conditions": "站回 MA60 2,887.25 轉中性/偏多",
-            "score": -29.5,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3037",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.67,
-            "flip_conditions": "站回 MA5 611.60 轉中性/偏多",
-            "score": -44.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.73,
-            "flip_conditions": "站回 MA20 665.45 轉中性/偏多",
-            "score": -48.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.47,
-            "flip_conditions": "站回 MA60 868.88 轉中性/偏多",
-            "score": -31.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3163",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.04,
-            "flip_conditions": "站上 MA5 357.90 轉偏多、跌破 MA5 357.90 轉偏空",
-            "score": -2.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.62,
-            "flip_conditions": "站回 MA20 377.60 轉中性/偏多",
-            "score": -41.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.62,
-            "flip_conditions": "站回 MA60 482.18 轉中性/偏多",
-            "score": -41.5,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3231",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.01,
-            "flip_conditions": "站上 MA5 147.30 轉偏多、跌破 MA5 147.30 轉偏空",
-            "score": -1.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 0.73,
-            "flip_conditions": "站回 MA20 155.15 轉中性/偏多",
-            "score": -48.3,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.44,
-            "flip_conditions": "站回 MA60 169.70 轉中性/偏多",
-            "score": -29.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3324",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.4,
-            "flip_conditions": "站回 MA5 852.80 轉中性/偏多",
-            "score": -26.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.25,
-            "flip_conditions": "站上 MA20 859.90 轉偏多、跌破 MA20 859.90 轉偏空",
-            "score": -16.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.6,
-            "flip_conditions": "站回 MA60 1,148.57 轉中性/偏多",
-            "score": -40.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3443",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.42,
-            "flip_conditions": "站回 MA5 6,637.00 轉中性/偏多",
-            "score": -28.3,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.31,
-            "flip_conditions": "站上 MA20 6,288.25 轉偏多、跌破 MA20 6,288.25 轉偏空",
-            "score": 20.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "neutral",
-            "confidence": 0.01,
-            "flip_conditions": "站上 MA60 7,035.33 轉偏多、跌破 MA60 7,035.33 轉偏空",
-            "score": 0.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "3661",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.41,
-            "flip_conditions": "站回 MA5 4,525.00 轉中性/偏多",
-            "score": -27.4,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.71,
-            "flip_conditions": "跌破 MA20 4,166.00 轉中性/偏空",
-            "score": 47.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 1.0,
-            "flip_conditions": "跌破 MA60 3,833.33 轉中性/偏空",
-            "score": 73.7,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "4958",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.74,
-            "flip_conditions": "站回 MA5 287.40 轉中性/偏多",
-            "score": -49.1,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bearish",
-            "confidence": 1.0,
-            "flip_conditions": "站回 MA20 337.40 轉中性/偏多",
-            "score": -82.6,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.49,
-            "flip_conditions": "站回 MA60 430.74 轉中性/偏多",
-            "score": -32.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "5274",
-        "trends": {
-          "short": {
-            "stance": "bearish",
-            "confidence": 0.46,
-            "flip_conditions": "站回 MA5 11,914.00 轉中性/偏多",
-            "score": -30.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.12,
-            "flip_conditions": "站上 MA20 11,232.75 轉偏多、跌破 MA20 11,232.75 轉偏空",
-            "score": 7.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.47,
-            "flip_conditions": "站回 MA60 13,527.42 轉中性/偏多",
-            "score": -31.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6488",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.06,
-            "flip_conditions": "站上 MA5 539.40 轉偏多、跌破 MA5 539.40 轉偏空",
-            "score": -3.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.16,
-            "flip_conditions": "站上 MA20 539.25 轉偏多、跌破 MA20 539.25 轉偏空",
-            "score": -10.6,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 1.0,
-            "flip_conditions": "站回 MA60 710.03 轉中性/偏多",
-            "score": -70.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6669",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.11,
-            "flip_conditions": "站上 MA5 1,602.00 轉偏多、跌破 MA5 1,602.00 轉偏空",
-            "score": 7.3,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.83,
-            "flip_conditions": "跌破 MA20 1,548.50 轉中性/偏空",
-            "score": 55.6,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.59,
-            "flip_conditions": "站回 MA60 1,735.50 轉中性/偏多",
-            "score": -39.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "6944",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.08,
-            "flip_conditions": "站上 MA5 580.80 轉偏多、跌破 MA5 580.80 轉偏空",
-            "score": 5.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.16,
-            "flip_conditions": "站上 MA20 563.40 轉偏多、跌破 MA20 563.40 轉偏空",
-            "score": 10.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.51,
-            "flip_conditions": "站回 MA60 655.09 轉中性/偏多",
-            "score": -34.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AMD",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.22,
-            "flip_conditions": "站上 MA5 497.64 轉偏多、跌破 MA5 497.64 轉偏空",
-            "score": 16.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.82,
-            "flip_conditions": "跌破 MA20 450.08 轉中性/偏空",
-            "score": 65.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.58,
-            "flip_conditions": "站回 MA60 509.65 轉中性/偏多",
-            "score": -45.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AMZN",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 267.90 轉中性/偏空",
-            "score": 70.6,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 258.20 轉中性/偏空",
-            "score": 81.2,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.6,
-            "flip_conditions": "跌破 MA60 256.93 轉中性/偏空",
-            "score": 47.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "ANET",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 226.93 轉中性/偏空",
-            "score": 79.3,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 199.43 轉中性/偏空",
-            "score": 100.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.85,
-            "flip_conditions": "跌破 MA60 192.08 轉中性/偏空",
-            "score": 66.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "ARM",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.2,
-            "flip_conditions": "站上 MA5 191.96 轉偏多、跌破 MA5 191.96 轉偏空",
-            "score": 14.1,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 170.76 轉中性/偏空",
-            "score": 75.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 204.78 轉中性/偏多",
-            "score": -82.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "AVGO",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 393.70 轉中性/偏空",
-            "score": 70.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 346.01 轉中性/偏空",
-            "score": 75.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.51,
-            "flip_conditions": "跌破 MA60 340.87 轉中性/偏空",
-            "score": 39.9,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "GOOGL",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.82,
-            "flip_conditions": "跌破 MA5 286.38 轉中性/偏空",
-            "score": 59.0,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.77,
-            "flip_conditions": "跌破 MA20 281.73 轉中性/偏空",
-            "score": 61.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 302.71 轉中性/偏多",
-            "score": -67.8,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "META",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.69,
-            "flip_conditions": "跌破 MA5 720.20 轉中性/偏空",
-            "score": 49.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 665.73 轉中性/偏空",
-            "score": 75.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bullish",
-            "confidence": 0.68,
-            "flip_conditions": "跌破 MA60 662.87 轉中性/偏空",
-            "score": 53.0,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "MSFT",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 453.85 轉中性/偏空",
-            "score": 72.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "neutral",
-            "confidence": 0.15,
-            "flip_conditions": "站上 MA20 457.80 轉偏多、跌破 MA20 457.80 轉偏空",
-            "score": 11.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.64,
-            "flip_conditions": "站回 MA60 501.99 轉中性/偏多",
-            "score": -50.6,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "MU",
-        "trends": {
-          "short": {
-            "stance": "neutral",
-            "confidence": 0.34,
-            "flip_conditions": "站上 MA5 802.23 轉偏多、跌破 MA5 802.23 轉偏空",
-            "score": -24.5,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 736.13 轉中性/偏空",
-            "score": 73.4,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.79,
-            "flip_conditions": "站回 MA60 823.47 轉中性/偏多",
-            "score": -62.2,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "NVDA",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 139.23 轉中性/偏空",
-            "score": 73.7,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.37,
-            "flip_conditions": "跌破 MA20 137.95 轉中性/偏空",
-            "score": 29.6,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 179.39 轉中性/偏多",
-            "score": -92.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "SMCI",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.93,
-            "flip_conditions": "跌破 MA5 26.27 轉中性/偏空",
-            "score": 79.1,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.84,
-            "flip_conditions": "跌破 MA20 24.12 轉中性/偏空",
-            "score": 100.0,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 29.98 轉中性/偏多",
-            "score": -84.1,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "TSM",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.5,
-            "flip_conditions": "跌破 MA5 353.42 轉中性/偏空",
-            "score": 35.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.48,
-            "flip_conditions": "跌破 MA20 348.03 轉中性/偏空",
-            "score": 37.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 391.85 轉中性/偏多",
-            "score": -88.4,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      },
-      {
-        "symbol": "VRT",
-        "trends": {
-          "short": {
-            "stance": "bullish",
-            "confidence": 0.46,
-            "flip_conditions": "跌破 MA5 189.18 轉中性/偏空",
-            "score": 32.9,
-            "calibrated_probability": null
-          },
-          "mid": {
-            "stance": "bullish",
-            "confidence": 0.35,
-            "flip_conditions": "跌破 MA20 184.49 轉中性/偏空",
-            "score": 27.8,
-            "calibrated_probability": null
-          },
-          "long": {
-            "stance": "bearish",
-            "confidence": 0.85,
-            "flip_conditions": "站回 MA60 204.24 轉中性/偏多",
-            "score": -88.3,
-            "calibrated_probability": null
-          },
-          "very_short": null
-        }
-      }
-    ]
-  },
-  "recommendations": {
-    "line": "今日情境：**盤整** → 推薦清單列出 短線個股、中線 ETF（見個人頻道，試行中）",
-    "date": "2026-12-23",
-    "regime": "盤整",
-    "risk": "穩健",
-    "stocks": {
-      "short": [
-        {
-          "rank": 1,
-          "symbol": "5203",
-          "name": "訊連",
-          "industry": "資訊服務",
-          "score": 89.8,
-          "close": "71.9",
-          "close_raw": 71.9,
-          "support": "67.7",
-          "stop": "65.6",
-          "take_profit": "74.2",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 2,
-          "symbol": "2323",
-          "name": "中環",
-          "industry": "光電",
-          "score": 89.0,
-          "close": "11.3",
-          "close_raw": 11.3,
-          "support": "10.5",
-          "stop": "10.2",
-          "take_profit": "11.7",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 3,
-          "symbol": "6751",
-          "name": "智聯服務",
-          "industry": "資訊服務",
-          "score": 87.9,
-          "close": "84.5",
-          "close_raw": 84.5,
-          "support": "79.4",
-          "stop": "77",
-          "take_profit": "88",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 4,
-          "symbol": "6446",
-          "name": "藥華藥",
-          "industry": "生技醫療",
-          "score": 87.9,
-          "close": "1,445",
-          "close_raw": 1445.0,
-          "support": "1,310",
-          "stop": "1,270",
-          "take_profit": "1,485",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 5,
-          "symbol": "6409",
-          "name": "旭隼",
-          "industry": "其他電子",
-          "score": 87.4,
-          "close": "808",
-          "close_raw": 808.0,
-          "support": "767",
-          "stop": "744",
-          "take_profit": "825",
-          "reasons": "距 MA5、MA5 方向",
-          "push": true,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 6,
-          "symbol": "6584",
-          "name": "南俊國際",
-          "industry": "電子零組件",
-          "score": 86.8,
-          "close": "296",
-          "close_raw": 296.0,
-          "support": "270",
-          "stop": "262",
-          "take_profit": "307",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 7,
-          "symbol": "6467",
-          "name": "泰合",
-          "industry": "生技醫療",
-          "score": 86.2,
-          "close": "225",
-          "close_raw": 225.0,
-          "support": "209",
-          "stop": "202.5",
-          "take_profit": "231.5",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 8,
-          "symbol": "2535",
-          "name": "達欣工",
-          "industry": "建材營造",
-          "score": 84.2,
-          "close": "92.8",
-          "close_raw": 92.8,
-          "support": "89",
-          "stop": "86.3",
-          "take_profit": "93.7",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 9,
-          "symbol": "5522",
-          "name": "遠雄",
-          "industry": "建材營造",
-          "score": 84.0,
-          "close": "65.7",
-          "close_raw": 65.7,
-          "support": "64.3",
-          "stop": "62.3",
-          "take_profit": "66.4",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        },
-        {
-          "rank": 10,
-          "symbol": "6782",
-          "name": "視陽",
-          "industry": "生技醫療",
-          "score": 83.4,
-          "close": "359",
-          "close_raw": 359.0,
-          "support": "346",
-          "stop": "335.5",
-          "take_profit": "366.5",
-          "reasons": "距 MA5、MA5 方向",
-          "push": false,
-          "disposal_until": null,
-          "also_in": []
-        }
-      ]
+    "^IXIC": {
+     "name": "那斯達克",
+     "date": "2026-12-24",
+     "close": 25187.15,
+     "change_pct": 0.63
     },
-    "etfs": {
-      "mid": [
-        {
-          "symbol": "00965",
-          "name": "元大航太防衛科技",
-          "class": "產業主題",
-          "score": 98.3,
-          "close_raw": 24.38,
-          "close": "24.38",
-          "warn": ""
-        },
-        {
-          "symbol": "00757",
-          "name": "統一FANG+",
-          "class": "大盤型",
-          "score": 90.4,
-          "close_raw": 136.7,
-          "close": "136.7",
-          "warn": ""
-        },
-        {
-          "symbol": "009819",
-          "name": "中信數據及電力",
-          "class": "大盤型",
-          "score": 75.3,
-          "close_raw": 9.57,
-          "close": "9.57",
-          "warn": ""
-        },
-        {
-          "symbol": "00983A",
-          "name": "主動中信ARK創新",
-          "class": "大盤型",
-          "score": 73.8,
-          "close_raw": 11.6,
-          "close": "11.6",
-          "warn": ""
-        },
-        {
-          "symbol": "00762",
-          "name": "元大全球AI",
-          "class": "海外指數",
-          "score": 72.0,
-          "close_raw": 97.6,
-          "close": "97.6",
-          "warn": ""
-        }
-      ]
+    "^GSPC": {
+     "name": "標普 500",
+     "date": "2026-12-24",
+     "close": 7430.93,
+     "change_pct": 0.71
     },
-    "paused": false,
-    "restricted_count": 30,
-    "restricted_note": "",
-    "check_excluded": [],
-    "check_status": "未經 Claude 排除檢查（檢查步驟失敗或未執行）"
-  },
-  "accuracy": {
-    "rules": {
-      "short": {
-        "1d_direction": {
-          "samples": 20,
-          "hits": 7,
-          "pending": 0,
-          "hit_rate": 0.35,
-          "status": "ok"
-        },
-        "5d_band": {
-          "samples": 20,
-          "hits": 6,
-          "pending": 144,
-          "hit_rate": 0.3,
-          "status": "ok"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 20,
-          "hits": 13,
-          "pending": 661,
-          "hit_rate": 0.65,
-          "status": "ok"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 1152,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
+    "^VIX": {
+     "name": "VIX 恐慌指數",
+     "date": "2026-12-24",
+     "close": 14.82,
+     "change_pct": -5.48
     },
-    "llm": {
-      "short": {
-        "1d_direction": {
-          "samples": 20,
-          "hits": 17,
-          "pending": 0,
-          "hit_rate": 0.85,
-          "status": "ok"
-        },
-        "5d_band": {
-          "samples": 20,
-          "hits": 0,
-          "pending": 0,
-          "hit_rate": 0.0,
-          "status": "ok"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 20,
-          "hits": 13,
-          "pending": 445,
-          "hit_rate": 0.65,
-          "status": "ok"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 936,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
-    },
-    "recommend": {
-      "short": {
-        "1d_direction": {
-          "samples": 4,
-          "hits": 3,
-          "pending": 156,
-          "hit_rate": null,
-          "status": "insufficient"
-        },
-        "5d_band": {
-          "samples": 4,
-          "hits": 3,
-          "pending": 156,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      },
-      "mid": {
-        "20d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 160,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      },
-      "long": {
-        "60d_band": {
-          "samples": 0,
-          "hits": 0,
-          "pending": 0,
-          "hit_rate": null,
-          "status": "insufficient"
-        }
-      }
+    "TWD=X": {
+     "name": "美元兌台幣",
+     "date": "2026-12-24",
+     "close": 33.0,
+     "change_pct": -0.24
     }
-  },
-  "alerts": [
-    {
-      "group": "IC 設計／ASIC",
-      "market": "TW",
-      "reasons": [
-        "3/4 檔跌停"
-      ]
-    }
-  ],
-  "news": null,
-  "data_quality": [
-    "market.md 不存在，brief 欄位為 null",
-    "predictions.json 不存在",
-    "predictions.json 缺檔，trends 改由 snapshot market.scores 與 stocks scores 規則產生",
-    "calibration: snapshot 無 prediction_history，calibration=null",
-    "brief 結論為 null，已用 rule_brief 規則早報補齊（無 Claude）"
-  ],
-  "calibration": null,
-  "bottom_candidates": [
-    {
-      "code": "1476",
-      "name": "儒鴻",
-      "scale": "mid",
-      "stage": "confirmed",
-      "stage_zh": "已確認",
-      "trigger_date": "2026-10-08",
-      "confirm_date": "2026-12-08",
-      "base_low": 270.5,
-      "higher_lows": [
-        316.0,
-        311.0,
-        358.0,
-        359.5
-      ],
-      "stop_ref": 358.0,
-      "dist_to_stop_pct": 7.96,
-      "last_close": 386.5,
-      "shadow": true
-    },
-    {
-      "code": "2254",
-      "name": "巨鎧精密-創",
-      "scale": "long",
-      "stage": "confirmed",
-      "stage_zh": "已確認",
-      "trigger_date": "2026-09-14",
-      "confirm_date": "2026-11-06",
-      "base_low": 57.1,
-      "higher_lows": [
-        91.4,
-        87.2,
-        99.1
-      ],
-      "stop_ref": 99.1,
-      "dist_to_stop_pct": 38.24,
-      "last_close": 137.0,
-      "shadow": true
-    },
-    {
-      "code": "2355",
-      "name": "敬鵬",
-      "scale": "long",
-      "stage": "confirmed",
-      "stage_zh": "已確認",
-      "trigger_date": "2026-10-12",
-      "confirm_date": "2026-12-01",
-      "base_low": 40.25,
-      "higher_lows": [
-        48.9,
-        43.35,
-        48.3
-      ],
-      "stop_ref": 48.3,
-      "dist_to_stop_pct": 21.12,
-      "last_close": 58.5,
-      "shadow": true
-    },
-    {
-      "code": "2413",
-      "name": "環科",
-      "scale": "long",
-      "stage": "confirmed",
-      "stage_zh": "已確認",
-      "trigger_date": "2026-09-09",
-      "confirm_date": "2026-11-30",
-      "base_low": 34.5,
-      "higher_lows": [
-        47.5,
-        50.7,
-        50.7,
-        40.4
-      ],
-      "stop_ref": 40.45,
-      "dist_to_stop_pct": 22.87,
-      "last_close": 49.7,
-      "shadow": true
-    },
-    {
-      "code": "1597",
-      "name": "直得",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 78.1,
-      "higher_lows": [
-        106.0,
-        94.0
-      ],
-      "stop_ref": 94.0,
-      "dist_to_stop_pct": 29.79,
-      "last_close": 122.0,
-      "shadow": true
-    },
-    {
-      "code": "2344",
-      "name": "華邦電",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 88.2,
-      "higher_lows": [
-        106.5,
-        88.8
-      ],
-      "stop_ref": 88.8,
-      "dist_to_stop_pct": 12.61,
-      "last_close": 100.0,
-      "shadow": true
-    },
-    {
-      "code": "2375",
-      "name": "凱美",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 66.3,
-      "higher_lows": [
-        81.1,
-        68.5
-      ],
-      "stop_ref": 68.5,
-      "dist_to_stop_pct": 12.26,
-      "last_close": 76.9,
-      "shadow": true
-    },
-    {
-      "code": "2455",
-      "name": "全新",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 238.5,
-      "higher_lows": [
-        298.5,
-        256.5
-      ],
-      "stop_ref": 256.5,
-      "dist_to_stop_pct": 3.9,
-      "last_close": 266.5,
-      "shadow": true
-    },
-    {
-      "code": "2484",
-      "name": "希華",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 39.5,
-      "higher_lows": [
-        43.0
-      ],
-      "stop_ref": 43.0,
-      "dist_to_stop_pct": 10.58,
-      "last_close": 47.55,
-      "shadow": true
-    },
-    {
-      "code": "3605",
-      "name": "宏致",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-03",
-      "confirm_date": null,
-      "base_low": 77.8,
-      "higher_lows": [
-        106.5,
-        91.3
-      ],
-      "stop_ref": 91.3,
-      "dist_to_stop_pct": 9.42,
-      "last_close": 99.9,
-      "shadow": true
-    },
-    {
-      "code": "6213",
-      "name": "聯茂",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 321.5,
-      "higher_lows": [
-        385.5
-      ],
-      "stop_ref": 385.5,
-      "dist_to_stop_pct": 1.69,
-      "last_close": 392.0,
-      "shadow": true
-    },
-    {
-      "code": "6472",
-      "name": "保瑞",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-09",
-      "confirm_date": null,
-      "base_low": 264.0,
-      "higher_lows": [
-        294.0
-      ],
-      "stop_ref": 294.0,
-      "dist_to_stop_pct": 26.53,
-      "last_close": 372.0,
-      "shadow": true
-    },
-    {
-      "code": "6515",
-      "name": "穎崴",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 2600.0,
-      "higher_lows": [
-        3220.0,
-        2650.0
-      ],
-      "stop_ref": 2650.0,
-      "dist_to_stop_pct": 0.57,
-      "last_close": 2665.0,
-      "shadow": true
-    },
-    {
-      "code": "7788",
-      "name": "松川精密",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-11-25",
-      "confirm_date": null,
-      "base_low": 158.0,
-      "higher_lows": [
-        212.5,
-        166.0
-      ],
-      "stop_ref": 166.0,
-      "dist_to_stop_pct": 6.33,
-      "last_close": 176.5,
-      "shadow": true
-    },
-    {
-      "code": "8996",
-      "name": "高力",
-      "scale": "short",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-03",
-      "confirm_date": null,
-      "base_low": 831.0,
-      "higher_lows": [
-        1095.0,
-        990.0
-      ],
-      "stop_ref": 990.0,
-      "dist_to_stop_pct": 14.65,
-      "last_close": 1135.0,
-      "shadow": true
-    },
-    {
-      "code": "2374",
-      "name": "佳能",
-      "scale": "mid",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-10",
-      "confirm_date": null,
-      "base_low": 38.0,
-      "higher_lows": [
-        49.5
-      ],
-      "stop_ref": 49.5,
-      "dist_to_stop_pct": 20.2,
-      "last_close": 59.5,
-      "shadow": true
-    },
-    {
-      "code": "2464",
-      "name": "盟立",
-      "scale": "mid",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-03",
-      "confirm_date": null,
-      "base_low": 111.0,
-      "higher_lows": [
-        160.5,
-        139.5
-      ],
-      "stop_ref": 139.5,
-      "dist_to_stop_pct": 26.16,
-      "last_close": 176.0,
-      "shadow": true
-    },
-    {
-      "code": "2485",
-      "name": "兆赫",
-      "scale": "mid",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-01",
-      "confirm_date": null,
-      "base_low": 22.5,
-      "higher_lows": [
-        33.15,
-        26.6
-      ],
-      "stop_ref": 26.6,
-      "dist_to_stop_pct": 42.86,
-      "last_close": 38.0,
-      "shadow": true
-    },
-    {
-      "code": "3022",
-      "name": "威強電",
-      "scale": "mid",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-08",
-      "confirm_date": null,
-      "base_low": 63.6,
-      "higher_lows": [
-        74.2
-      ],
-      "stop_ref": 74.2,
-      "dist_to_stop_pct": 23.85,
-      "last_close": 91.9,
-      "shadow": true
-    },
-    {
-      "code": "3715",
-      "name": "定穎投控",
-      "scale": "long",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-11-30",
-      "confirm_date": null,
-      "base_low": 93.2,
-      "higher_lows": [
-        139.5,
-        136.0
-      ],
-      "stop_ref": 136.0,
-      "dist_to_stop_pct": 11.4,
-      "last_close": 151.5,
-      "shadow": true
-    },
-    {
-      "code": "6166",
-      "name": "凌華",
-      "scale": "mid",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-08",
-      "confirm_date": null,
-      "base_low": 70.8,
-      "higher_lows": [
-        92.5
-      ],
-      "stop_ref": 92.5,
-      "dist_to_stop_pct": 41.08,
-      "last_close": 130.5,
-      "shadow": true
-    },
-    {
-      "code": "6269",
-      "name": "台郡",
-      "scale": "long",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-08-27",
-      "confirm_date": null,
-      "base_low": 46.0,
-      "higher_lows": [
-        64.7,
-        63.0,
-        60.3,
-        58.5
-      ],
-      "stop_ref": 47.4,
-      "dist_to_stop_pct": 8.44,
-      "last_close": 51.4,
-      "shadow": true
-    },
-    {
-      "code": "6919",
-      "name": "康霈*",
-      "scale": "long",
-      "stage": "confirming",
-      "stage_zh": "確認中",
-      "trigger_date": "2026-12-10",
-      "confirm_date": null,
-      "base_low": 54.8,
-      "higher_lows": [
-        70.4
-      ],
-      "stop_ref": 70.4,
-      "dist_to_stop_pct": 14.49,
-      "last_close": 80.6,
-      "shadow": true
-    },
-    {
-      "code": "1795",
-      "name": "美時",
-      "scale": "short",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-09",
-      "confirm_date": null,
-      "base_low": 98.7,
-      "higher_lows": [],
-      "stop_ref": 98.7,
-      "dist_to_stop_pct": 85.41,
-      "last_close": 183.0,
-      "shadow": true
-    },
-    {
-      "code": "2323",
-      "name": "中環",
-      "scale": "short",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-23",
-      "confirm_date": null,
-      "base_low": 9.35,
-      "higher_lows": [],
-      "stop_ref": 9.35,
-      "dist_to_stop_pct": 20.86,
-      "last_close": 11.3,
-      "shadow": true
-    },
-    {
-      "code": "3714",
-      "name": "富采",
-      "scale": "short",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-04",
-      "confirm_date": null,
-      "base_low": 65.5,
-      "higher_lows": [],
-      "stop_ref": 65.5,
-      "dist_to_stop_pct": 8.85,
-      "last_close": 71.3,
-      "shadow": true
-    },
-    {
-      "code": "1519",
-      "name": "華城",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-17",
-      "confirm_date": null,
-      "base_low": 390.5,
-      "higher_lows": [],
-      "stop_ref": 390.5,
-      "dist_to_stop_pct": 51.09,
-      "last_close": 590.0,
-      "shadow": true
-    },
-    {
-      "code": "2316",
-      "name": "楠梓電",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-22",
-      "confirm_date": null,
-      "base_low": 97.3,
-      "higher_lows": [],
-      "stop_ref": 97.3,
-      "dist_to_stop_pct": 46.97,
-      "last_close": 143.0,
-      "shadow": true
-    },
-    {
-      "code": "2328",
-      "name": "廣宇",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-22",
-      "confirm_date": null,
-      "base_low": 36.0,
-      "higher_lows": [],
-      "stop_ref": 36.0,
-      "dist_to_stop_pct": 20.56,
-      "last_close": 43.4,
-      "shadow": true
-    },
-    {
-      "code": "3005",
-      "name": "神基",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-16",
-      "confirm_date": null,
-      "base_low": 89.7,
-      "higher_lows": [],
-      "stop_ref": 89.7,
-      "dist_to_stop_pct": 37.12,
-      "last_close": 123.0,
-      "shadow": true
-    },
-    {
-      "code": "3706",
-      "name": "神達",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-21",
-      "confirm_date": null,
-      "base_low": 51.0,
-      "higher_lows": [],
-      "stop_ref": 51.0,
-      "dist_to_stop_pct": 43.14,
-      "last_close": 73.0,
-      "shadow": true
-    },
-    {
-      "code": "4566",
-      "name": "時碩工業",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-18",
-      "confirm_date": null,
-      "base_low": 48.5,
-      "higher_lows": [],
-      "stop_ref": 48.5,
-      "dist_to_stop_pct": 48.66,
-      "last_close": 72.1,
-      "shadow": true
-    },
-    {
-      "code": "4906",
-      "name": "正文",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-21",
-      "confirm_date": null,
-      "base_low": 25.1,
-      "higher_lows": [],
-      "stop_ref": 25.1,
-      "dist_to_stop_pct": 45.62,
-      "last_close": 36.55,
-      "shadow": true
-    },
-    {
-      "code": "4919",
-      "name": "新唐",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-21",
-      "confirm_date": null,
-      "base_low": 70.0,
-      "higher_lows": [],
-      "stop_ref": 70.0,
-      "dist_to_stop_pct": 67.86,
-      "last_close": 117.5,
-      "shadow": true
-    },
-    {
-      "code": "6409",
-      "name": "旭隼",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-23",
-      "confirm_date": null,
-      "base_low": 666.0,
-      "higher_lows": [],
-      "stop_ref": 666.0,
-      "dist_to_stop_pct": 21.32,
-      "last_close": 808.0,
-      "shadow": true
-    },
-    {
-      "code": "6414",
-      "name": "樺漢",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-18",
-      "confirm_date": null,
-      "base_low": 281.0,
-      "higher_lows": [],
-      "stop_ref": 281.0,
-      "dist_to_stop_pct": 32.21,
-      "last_close": 371.5,
-      "shadow": true
-    },
-    {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-17",
-      "confirm_date": null,
-      "base_low": 32.4,
-      "higher_lows": [],
-      "stop_ref": 32.4,
-      "dist_to_stop_pct": 12.96,
-      "last_close": 36.6,
-      "shadow": true
-    },
-    {
-      "code": "7750",
-      "name": "新代",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-18",
-      "confirm_date": null,
-      "base_low": 1010.0,
-      "higher_lows": [],
-      "stop_ref": 1010.0,
-      "dist_to_stop_pct": 59.9,
-      "last_close": 1615.0,
-      "shadow": true
-    },
-    {
-      "code": "8033",
-      "name": "雷虎",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-22",
-      "confirm_date": null,
-      "base_low": 103.5,
-      "higher_lows": [],
-      "stop_ref": 103.5,
-      "dist_to_stop_pct": 31.88,
-      "last_close": 136.5,
-      "shadow": true
-    },
-    {
-      "code": "8926",
-      "name": "台汽電",
-      "scale": "mid",
-      "stage": "suspect",
-      "stage_zh": "疑似谷底",
-      "trigger_date": "2026-12-16",
-      "confirm_date": null,
-      "base_low": 41.4,
-      "higher_lows": [],
-      "stop_ref": 41.4,
-      "dist_to_stop_pct": 35.99,
-      "last_close": 56.3,
-      "shadow": true
-    }
-  ],
-  "bottom_note": "谷底候選為影子運行（shadow），僅供追蹤驗證，非買進建議。",
-  "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
-  "intraday": {
-    "mode": "intraday",
-    "updated_at": "2026-12-24T13:30:45+08:00",
-    "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
-    "proxies": [
-      {
-        "symbol": "006204",
-        "name": "豐臺灣",
-        "price": 192.05,
-        "change_pct": 1.4
-      },
-      {
-        "symbol": "0050",
-        "name": "元大台灣50",
-        "price": 89.05,
-        "change_pct": 2.24
-      },
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "price": 2120.0,
-        "change_pct": 2.17
-      }
-    ],
-    "overnight": [],
-    "recommendations": [
-      {
-        "symbol": "5203",
-        "name": "訊連",
-        "price": 64.8,
-        "change_pct": -9.87,
-        "support": "67.7",
-        "stop": "65.6",
-        "take_profit": "74.2",
-        "position": "已跌破停損"
-      },
-      {
-        "symbol": "2323",
-        "name": "中環",
-        "price": 10.75,
-        "change_pct": -3.59,
-        "support": "10.5",
-        "stop": "10.2",
-        "take_profit": "11.7",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "6751",
-        "name": "智聯服務",
-        "price": 81.8,
-        "change_pct": -3.2,
-        "support": "79.4",
-        "stop": "77",
-        "take_profit": "88",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "6446",
-        "name": "藥華藥",
-        "price": 1430.0,
-        "change_pct": -0.69,
-        "support": "1,310",
-        "stop": "1,270",
-        "take_profit": "1,485",
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "6409",
-        "name": "旭隼",
-        "price": 784.0,
-        "change_pct": -2.97,
-        "support": "767",
-        "stop": "744",
-        "take_profit": "825",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "6584",
-        "name": "南俊國際",
-        "price": 287.0,
-        "change_pct": -3.04,
-        "support": "270",
-        "stop": "262",
-        "take_profit": "307",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "6467",
-        "name": "泰合",
-        "price": 220.5,
-        "change_pct": -1.34,
-        "support": "209",
-        "stop": "202.5",
-        "take_profit": "231.5",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "2535",
-        "name": "達欣工",
-        "price": 92.8,
-        "change_pct": 0.22,
-        "support": "89",
-        "stop": "86.3",
-        "take_profit": "93.7",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "5522",
-        "name": "遠雄",
-        "price": 65.1,
-        "change_pct": 1.09,
-        "support": "64.3",
-        "stop": "62.3",
-        "take_profit": "66.4",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "6782",
-        "name": "視陽",
-        "price": 363.5,
-        "change_pct": 1.54,
-        "support": "346",
-        "stop": "335.5",
-        "take_profit": "366.5",
-        "position": "支撐之上"
-      },
-      {
-        "symbol": "00965",
-        "name": "元大航太防衛科技",
-        "price": 24.65,
-        "change_pct": 0.98,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00757",
-        "name": "統一FANG+",
-        "price": 138.7,
-        "change_pct": 1.39,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "009819",
-        "name": "中信數據及電力",
-        "price": 9.76,
-        "change_pct": 1.99,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00983A",
-        "name": "主動中信ARK創新",
-        "price": 11.72,
-        "change_pct": 1.03,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      },
-      {
-        "symbol": "00762",
-        "name": "元大全球AI",
-        "price": 99.0,
-        "change_pct": 1.43,
-        "support": null,
-        "stop": null,
-        "take_profit": null,
-        "position": "TenSigma 未給支撐／停損／停利"
-      }
-    ],
-    "very_short": {
-      "stance": "偏多",
-      "score_pct": 0.76,
-      "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
-    }
+   },
+   "tsm_adr": {
+    "date": "2026-12-24",
+    "close": 348.11,
+    "change_pct": -0.5
+   },
+   "night_session": {
+    "label_date": "2026-12-28",
+    "contract": "202701",
+    "close": 37988.0,
+    "change_pct": -0.78,
+    "high": 38746.0,
+    "low": 37901.0
+   },
+   "day_session": {
+    "date": "2026-12-24",
+    "contract": "202701",
+    "close": 38306.0,
+    "change_pct": 2.52
+   }
   }
+ },
+ "trends": {
+  "market": {
+   "short": {
+    "stance": "bearish",
+    "confidence": 0.4,
+    "flip_conditions": "站回 MA5 38,387.34 轉中性/偏多",
+    "score": -26.4,
+    "calibrated_probability": null
+   },
+   "mid": {
+    "stance": "neutral",
+    "confidence": 0.22,
+    "flip_conditions": "站上 MA20 38,930.89 轉偏多、跌破 MA20 38,930.89 轉偏空",
+    "score": 14.4,
+    "calibrated_probability": null
+   },
+   "long": {
+    "stance": "neutral",
+    "confidence": 0.09,
+    "flip_conditions": "站上 MA60 41,859.95 轉偏多、跌破 MA60 41,859.95 轉偏空",
+    "score": -6.2,
+    "calibrated_probability": null
+   },
+   "very_short": null
+  },
+  "stocks": [
+   {
+    "symbol": "2059",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.69,
+      "flip_conditions": "站回 MA5 5,585.00 轉中性/偏多",
+      "score": -46.1,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.19,
+      "flip_conditions": "站上 MA20 6,368.25 轉偏多、跌破 MA20 6,368.25 轉偏空",
+      "score": -12.6,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.5,
+      "flip_conditions": "站回 MA60 8,253.50 轉中性/偏多",
+      "score": -33.1,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2308",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.11,
+      "flip_conditions": "站上 MA5 1,049.00 轉偏多、跌破 MA5 1,049.00 轉偏空",
+      "score": 7.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.3,
+      "flip_conditions": "站上 MA20 1,066.00 轉偏多、跌破 MA20 1,066.00 轉偏空",
+      "score": 20.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.58,
+      "flip_conditions": "站回 MA60 1,325.00 轉中性/偏多",
+      "score": -38.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2317",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.57,
+      "flip_conditions": "跌破 MA5 224.10 轉中性/偏空",
+      "score": 38.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 218.85 轉中性/偏空",
+      "score": 73.6,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.05,
+      "flip_conditions": "站上 MA60 231.97 轉偏多、跌破 MA60 231.97 轉偏空",
+      "score": -3.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2330",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.38,
+      "flip_conditions": "跌破 MA5 2,130.00 轉中性/偏空",
+      "score": 25.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.36,
+      "flip_conditions": "站上 MA20 2,147.25 轉偏多、跌破 MA20 2,147.25 轉偏空",
+      "score": 24.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.07,
+      "flip_conditions": "站上 MA60 2,281.75 轉偏多、跌破 MA60 2,281.75 轉偏空",
+      "score": -4.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2345",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.82,
+      "flip_conditions": "站回 MA5 1,685.00 轉中性/偏多",
+      "score": -54.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.31,
+      "flip_conditions": "站上 MA20 1,637.25 轉偏多、跌破 MA20 1,637.25 轉偏空",
+      "score": -20.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.25,
+      "flip_conditions": "站上 MA60 1,675.42 轉偏多、跌破 MA60 1,675.42 轉偏空",
+      "score": -16.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2356",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.32,
+      "flip_conditions": "站上 MA5 40.70 轉偏多、跌破 MA5 40.70 轉偏空",
+      "score": -21.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.05,
+      "flip_conditions": "站上 MA20 40.86 轉偏多、跌破 MA20 40.86 轉偏空",
+      "score": 3.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.59,
+      "flip_conditions": "站回 MA60 49.52 轉中性/偏多",
+      "score": -39.1,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2376",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.58,
+      "flip_conditions": "跌破 MA5 239.90 轉中性/偏空",
+      "score": 38.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.41,
+      "flip_conditions": "跌破 MA20 243.85 轉中性/偏空",
+      "score": 27.6,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.51,
+      "flip_conditions": "站回 MA60 298.64 轉中性/偏多",
+      "score": -34.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2382",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.92,
+      "flip_conditions": "跌破 MA5 287.70 轉中性/偏空",
+      "score": 61.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 273.82 轉中性/偏空",
+      "score": 91.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.01,
+      "flip_conditions": "站上 MA60 294.69 轉偏多、跌破 MA60 294.69 轉偏空",
+      "score": -0.6,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2383",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.79,
+      "flip_conditions": "站回 MA5 3,447.00 轉中性/偏多",
+      "score": -52.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.52,
+      "flip_conditions": "站回 MA20 3,833.75 轉中性/偏多",
+      "score": -34.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.44,
+      "flip_conditions": "站回 MA60 4,341.42 轉中性/偏多",
+      "score": -29.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "2454",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.26,
+      "flip_conditions": "站上 MA5 3,643.00 轉偏多、跌破 MA5 3,643.00 轉偏空",
+      "score": -17.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.12,
+      "flip_conditions": "站上 MA20 3,706.50 轉偏多、跌破 MA20 3,706.50 轉偏空",
+      "score": -8.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.53,
+      "flip_conditions": "站回 MA60 3,994.25 轉中性/偏多",
+      "score": -35.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3017",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.62,
+      "flip_conditions": "站回 MA5 2,355.00 轉中性/偏多",
+      "score": -41.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.29,
+      "flip_conditions": "站上 MA20 2,563.00 轉偏多、跌破 MA20 2,563.00 轉偏空",
+      "score": -19.3,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.41,
+      "flip_conditions": "站回 MA60 2,866.75 轉中性/偏多",
+      "score": -27.1,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3037",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.91,
+      "flip_conditions": "站回 MA5 592.60 轉中性/偏多",
+      "score": -60.5,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.84,
+      "flip_conditions": "站回 MA20 661.35 轉中性/偏多",
+      "score": -56.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.46,
+      "flip_conditions": "站回 MA60 858.48 轉中性/偏多",
+      "score": -30.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3163",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.01,
+      "flip_conditions": "站上 MA5 354.80 轉偏多、跌破 MA5 354.80 轉偏空",
+      "score": -0.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.62,
+      "flip_conditions": "站回 MA20 376.02 轉中性/偏多",
+      "score": -41.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.62,
+      "flip_conditions": "站回 MA60 476.93 轉中性/偏多",
+      "score": -41.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3231",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.31,
+      "flip_conditions": "站上 MA5 147.90 轉偏多、跌破 MA5 147.90 轉偏空",
+      "score": 21.0,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.27,
+      "flip_conditions": "站上 MA20 154.15 轉偏多、跌破 MA20 154.15 轉偏空",
+      "score": 18.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.44,
+      "flip_conditions": "站回 MA60 169.07 轉中性/偏多",
+      "score": -29.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3324",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.67,
+      "flip_conditions": "站回 MA5 839.20 轉中性/偏多",
+      "score": -44.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.41,
+      "flip_conditions": "站回 MA20 856.75 轉中性/偏多",
+      "score": -27.3,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.58,
+      "flip_conditions": "站回 MA60 1,133.32 轉中性/偏多",
+      "score": -38.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3443",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.6,
+      "flip_conditions": "站回 MA5 6,547.00 轉中性/偏多",
+      "score": -40.1,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.76,
+      "flip_conditions": "跌破 MA20 6,341.00 轉中性/偏空",
+      "score": 50.7,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.11,
+      "flip_conditions": "站上 MA60 7,000.67 轉偏多、跌破 MA60 7,000.67 轉偏空",
+      "score": 7.2,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "3661",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.88,
+      "flip_conditions": "站回 MA5 4,454.00 轉中性/偏多",
+      "score": -58.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.06,
+      "flip_conditions": "站上 MA20 4,185.50 轉偏多、跌破 MA20 4,185.50 轉偏空",
+      "score": 4.1,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA60 3,839.25 轉中性/偏空",
+      "score": 67.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "4958",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.97,
+      "flip_conditions": "站回 MA5 278.10 轉中性/偏多",
+      "score": -64.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bearish",
+      "confidence": 0.79,
+      "flip_conditions": "站回 MA20 332.75 轉中性/偏多",
+      "score": -52.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.49,
+      "flip_conditions": "站回 MA60 427.19 轉中性/偏多",
+      "score": -32.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "5274",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 1.0,
+      "flip_conditions": "站回 MA5 11,279.00 轉中性/偏多",
+      "score": -78.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.09,
+      "flip_conditions": "站上 MA20 11,246.25 轉偏多、跌破 MA20 11,246.25 轉偏空",
+      "score": 6.2,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.5,
+      "flip_conditions": "站回 MA60 13,357.67 轉中性/偏多",
+      "score": -33.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6488",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.14,
+      "flip_conditions": "站上 MA5 537.60 轉偏多、跌破 MA5 537.60 轉偏空",
+      "score": -9.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.09,
+      "flip_conditions": "站上 MA20 539.55 轉偏多、跌破 MA20 539.55 轉偏空",
+      "score": 5.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 1.0,
+      "flip_conditions": "站回 MA60 702.97 轉中性/偏多",
+      "score": -69.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6669",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA5 1,624.00 轉中性/偏空",
+      "score": 71.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 1.0,
+      "flip_conditions": "跌破 MA20 1,553.75 轉中性/偏空",
+      "score": 100.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "neutral",
+      "confidence": 0.27,
+      "flip_conditions": "站上 MA60 1,728.17 轉偏多、跌破 MA60 1,728.17 轉偏空",
+      "score": -17.7,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "6944",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.79,
+      "flip_conditions": "跌破 MA5 586.20 轉中性/偏空",
+      "score": 52.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.79,
+      "flip_conditions": "跌破 MA20 568.05 轉中性/偏空",
+      "score": 52.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.46,
+      "flip_conditions": "站回 MA60 652.29 轉中性/偏多",
+      "score": -30.5,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AMD",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.06,
+      "flip_conditions": "站上 MA5 492.43 轉偏多、跌破 MA5 492.43 轉偏空",
+      "score": -4.1,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 453.83 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.66,
+      "flip_conditions": "站回 MA60 507.47 轉中性/偏多",
+      "score": -52.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AMZN",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.64,
+      "flip_conditions": "跌破 MA5 270.86 轉中性/偏空",
+      "score": 46.5,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 259.69 轉中性/偏空",
+      "score": 88.9,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.64,
+      "flip_conditions": "跌破 MA60 257.35 轉中性/偏空",
+      "score": 50.1,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "ANET",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 229.91 轉中性/偏空",
+      "score": 71.7,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 202.96 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.85,
+      "flip_conditions": "跌破 MA60 192.60 轉中性/偏空",
+      "score": 69.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "ARM",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.04,
+      "flip_conditions": "站上 MA5 190.39 轉偏多、跌破 MA5 190.39 轉偏空",
+      "score": -3.2,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 171.92 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 203.03 轉中性/偏多",
+      "score": -85.3,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "AVGO",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.51,
+      "flip_conditions": "跌破 MA5 395.56 轉中性/偏空",
+      "score": 36.9,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 350.89 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.55,
+      "flip_conditions": "跌破 MA60 341.65 轉中性/偏空",
+      "score": 42.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "GOOGL",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 288.98 轉中性/偏空",
+      "score": 71.4,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 282.72 轉中性/偏空",
+      "score": 71.8,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.77,
+      "flip_conditions": "站回 MA60 301.86 轉中性/偏多",
+      "score": -60.4,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "META",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.79,
+      "flip_conditions": "跌破 MA5 726.82 轉中性/偏空",
+      "score": 56.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 672.08 轉中性/偏空",
+      "score": 75.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bullish",
+      "confidence": 0.69,
+      "flip_conditions": "跌破 MA60 663.06 轉中性/偏空",
+      "score": 54.0,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "MSFT",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.93,
+      "flip_conditions": "跌破 MA5 459.33 轉中性/偏空",
+      "score": 76.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.37,
+      "flip_conditions": "跌破 MA20 456.63 轉中性/偏空",
+      "score": 29.5,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.56,
+      "flip_conditions": "站回 MA60 501.22 轉中性/偏多",
+      "score": -43.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "MU",
+    "trends": {
+     "short": {
+      "stance": "bearish",
+      "confidence": 0.93,
+      "flip_conditions": "站回 MA5 782.30 轉中性/偏多",
+      "score": -79.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.68,
+      "flip_conditions": "跌破 MA20 744.08 轉中性/偏空",
+      "score": 53.6,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.84,
+      "flip_conditions": "站回 MA60 818.38 轉中性/偏多",
+      "score": -65.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "NVDA",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.91,
+      "flip_conditions": "跌破 MA5 140.05 轉中性/偏空",
+      "score": 65.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.5,
+      "flip_conditions": "跌破 MA20 137.58 轉中性/偏空",
+      "score": 39.5,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 177.95 轉中性/偏多",
+      "score": -91.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "SMCI",
+    "trends": {
+     "short": {
+      "stance": "bullish",
+      "confidence": 0.92,
+      "flip_conditions": "跌破 MA5 26.71 轉中性/偏空",
+      "score": 66.3,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "bullish",
+      "confidence": 0.84,
+      "flip_conditions": "跌破 MA20 24.34 轉中性/偏空",
+      "score": 100.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 29.76 轉中性/偏多",
+      "score": -76.8,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "TSM",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.18,
+      "flip_conditions": "站上 MA5 351.63 轉偏多、跌破 MA5 351.63 轉偏空",
+      "score": 12.8,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.13,
+      "flip_conditions": "站上 MA20 348.32 轉偏多、跌破 MA20 348.32 轉偏空",
+      "score": 10.4,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 390.05 轉中性/偏多",
+      "score": -88.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   },
+   {
+    "symbol": "VRT",
+    "trends": {
+     "short": {
+      "stance": "neutral",
+      "confidence": 0.04,
+      "flip_conditions": "站上 MA5 188.22 轉偏多、跌破 MA5 188.22 轉偏空",
+      "score": 2.6,
+      "calibrated_probability": null
+     },
+     "mid": {
+      "stance": "neutral",
+      "confidence": 0.3,
+      "flip_conditions": "站上 MA20 185.10 轉偏多、跌破 MA20 185.10 轉偏空",
+      "score": 24.0,
+      "calibrated_probability": null
+     },
+     "long": {
+      "stance": "bearish",
+      "confidence": 0.85,
+      "flip_conditions": "站回 MA60 203.31 轉中性/偏多",
+      "score": -89.9,
+      "calibrated_probability": null
+     },
+     "very_short": null
+    }
+   }
+  ]
+ },
+ "recommendations": {
+  "line": "今日情境：**盤整** → 推薦清單列出 短線個股、中線 ETF（見個人頻道，試行中）",
+  "date": "2026-12-24",
+  "regime": "盤整",
+  "risk": "穩健",
+  "stocks": {
+   "short": [
+    {
+     "rank": 1,
+     "symbol": "8431",
+     "name": "匯鑽科",
+     "industry": "其他電子",
+     "score": 90.6,
+     "close": "43.9",
+     "close_raw": 43.9,
+     "support": "41.35",
+     "stop": "40.1",
+     "take_profit": "44.85",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 2,
+     "symbol": "4510",
+     "name": "高鋒",
+     "industry": "電機機械",
+     "score": 90.4,
+     "close": "41.05",
+     "close_raw": 41.05,
+     "support": "40.2",
+     "stop": "39",
+     "take_profit": "41.8",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 3,
+     "symbol": "4763",
+     "name": "材料*-KY",
+     "industry": "生技醫療",
+     "score": 89.1,
+     "close": "35",
+     "close_raw": 35.0,
+     "support": "33.05",
+     "stop": "32.05",
+     "take_profit": "35.45",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 4,
+     "symbol": "9945",
+     "name": "潤泰新",
+     "industry": "其他",
+     "score": 89.1,
+     "close": "26.25",
+     "close_raw": 26.25,
+     "support": "25.7",
+     "stop": "24.9",
+     "take_profit": "26.35",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 5,
+     "symbol": "6669",
+     "name": "緯穎",
+     "industry": "電腦及週邊設備",
+     "score": 89.0,
+     "close": "1,675",
+     "close_raw": 1675.0,
+     "support": "1,625",
+     "stop": "1,575",
+     "take_profit": "1,715",
+     "reasons": "距 MA5、MA5 方向",
+     "push": true,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 6,
+     "symbol": "6890",
+     "name": "來億-KY",
+     "industry": "運動休閒",
+     "score": 88.8,
+     "close": "120",
+     "close_raw": 120.0,
+     "support": "115.5",
+     "stop": "112",
+     "take_profit": "123",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 7,
+     "symbol": "6465",
+     "name": "威潤",
+     "industry": "通信網路",
+     "score": 88.0,
+     "close": "40.65",
+     "close_raw": 40.65,
+     "support": "39.6",
+     "stop": "38.4",
+     "take_profit": "41.35",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 8,
+     "symbol": "9958",
+     "name": "世紀鋼",
+     "industry": "鋼鐵工業",
+     "score": 86.7,
+     "close": "64.6",
+     "close_raw": 64.6,
+     "support": "62.2",
+     "stop": "60.3",
+     "take_profit": "65.3",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 9,
+     "symbol": "1536",
+     "name": "和大",
+     "industry": "汽車工業",
+     "score": 84.2,
+     "close": "42.15",
+     "close_raw": 42.15,
+     "support": "40.1",
+     "stop": "38.9",
+     "take_profit": "42.3",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    },
+    {
+     "rank": 10,
+     "symbol": "3028",
+     "name": "增你強",
+     "industry": "電子通路",
+     "score": 83.9,
+     "close": "52.7",
+     "close_raw": 52.7,
+     "support": "51.7",
+     "stop": "50.1",
+     "take_profit": "53.3",
+     "reasons": "距 MA5、MA5 方向",
+     "push": false,
+     "disposal_until": null,
+     "also_in": []
+    }
+   ]
+  },
+  "etfs": {
+   "mid": [
+    {
+     "symbol": "00965",
+     "name": "元大航太防衛科技",
+     "class": "產業主題",
+     "score": 100.0,
+     "close_raw": 24.63,
+     "close": "24.63",
+     "warn": ""
+    },
+    {
+     "symbol": "00988A",
+     "name": "主動統一全球創新",
+     "class": "海外指數",
+     "score": 99.8,
+     "close_raw": 13.49,
+     "close": "13.49",
+     "warn": ""
+    },
+    {
+     "symbol": "009819",
+     "name": "中信數據及電力",
+     "class": "大盤型",
+     "score": 97.9,
+     "close_raw": 9.77,
+     "close": "9.77",
+     "warn": ""
+    },
+    {
+     "symbol": "00997A",
+     "name": "主動群益美國增長",
+     "class": "海外指數",
+     "score": 94.7,
+     "close_raw": 9.44,
+     "close": "9.44",
+     "warn": ""
+    },
+    {
+     "symbol": "00757",
+     "name": "統一FANG+",
+     "class": "大盤型",
+     "score": 94.6,
+     "close_raw": 138.85,
+     "close": "138.85",
+     "warn": ""
+    }
+   ]
+  },
+  "paused": false,
+  "restricted_count": 30,
+  "restricted_note": "",
+  "check_excluded": [],
+  "check_status": "未經 Claude 排除檢查（檢查步驟失敗或未執行）"
+ },
+ "accuracy": {
+  "rules": {
+   "short": {
+    "1d_direction": {
+     "samples": 20,
+     "hits": 6,
+     "pending": 0,
+     "hit_rate": 0.3,
+     "status": "ok"
+    },
+    "5d_band": {
+     "samples": 20,
+     "hits": 3,
+     "pending": 144,
+     "hit_rate": 0.15,
+     "status": "ok"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 20,
+     "hits": 12,
+     "pending": 648,
+     "hit_rate": 0.6,
+     "status": "ok"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 1188,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  },
+  "llm": {
+   "short": {
+    "1d_direction": {
+     "samples": 20,
+     "hits": 17,
+     "pending": 0,
+     "hit_rate": 0.85,
+     "status": "ok"
+    },
+    "5d_band": {
+     "samples": 20,
+     "hits": 0,
+     "pending": 0,
+     "hit_rate": 0.0,
+     "status": "ok"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 20,
+     "hits": 12,
+     "pending": 396,
+     "hit_rate": 0.6,
+     "status": "ok"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 936,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  },
+  "recommend": {
+   "short": {
+    "1d_direction": {
+     "samples": 4,
+     "hits": 3,
+     "pending": 161,
+     "hit_rate": null,
+     "status": "insufficient"
+    },
+    "5d_band": {
+     "samples": 4,
+     "hits": 3,
+     "pending": 161,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   },
+   "mid": {
+    "20d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 165,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   },
+   "long": {
+    "60d_band": {
+     "samples": 0,
+     "hits": 0,
+     "pending": 0,
+     "hit_rate": null,
+     "status": "insufficient"
+    }
+   }
+  }
+ },
+ "alerts": [],
+ "news": null,
+ "data_quality": [
+  "market.md 不存在，brief 欄位為 null",
+  "predictions.json 不存在",
+  "predictions.json 缺檔，trends 改由 snapshot market.scores 與 stocks scores 規則產生",
+  "calibration: snapshot 無 prediction_history，calibration=null",
+  "brief 結論為 null，已用 rule_brief 規則早報補齊（無 Claude）"
+ ],
+ "calibration": null,
+ "bottom_candidates": [
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "scale": "mid",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-08",
+   "confirm_date": "2026-12-08",
+   "base_low": 270.5,
+   "higher_lows": [
+    316.0,
+    311.0,
+    358.0,
+    359.5
+   ],
+   "stop_ref": 358.0,
+   "dist_to_stop_pct": 7.96,
+   "last_close": 386.5,
+   "shadow": true
+  },
+  {
+   "code": "2254",
+   "name": "巨鎧精密-創",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-14",
+   "confirm_date": "2026-11-06",
+   "base_low": 57.1,
+   "higher_lows": [
+    91.4,
+    87.2,
+    99.1
+   ],
+   "stop_ref": 99.1,
+   "dist_to_stop_pct": 42.28,
+   "last_close": 141.0,
+   "shadow": true
+  },
+  {
+   "code": "2355",
+   "name": "敬鵬",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-10-12",
+   "confirm_date": "2026-12-01",
+   "base_low": 40.25,
+   "higher_lows": [
+    48.9,
+    43.35,
+    48.3
+   ],
+   "stop_ref": 48.3,
+   "dist_to_stop_pct": 21.33,
+   "last_close": 58.6,
+   "shadow": true
+  },
+  {
+   "code": "2413",
+   "name": "環科",
+   "scale": "long",
+   "stage": "confirmed",
+   "stage_zh": "已確認",
+   "trigger_date": "2026-09-09",
+   "confirm_date": "2026-11-30",
+   "base_low": 34.5,
+   "higher_lows": [
+    47.5,
+    50.7,
+    50.7,
+    40.4
+   ],
+   "stop_ref": 40.45,
+   "dist_to_stop_pct": 18.67,
+   "last_close": 48.0,
+   "shadow": true
+  },
+  {
+   "code": "1597",
+   "name": "直得",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 78.1,
+   "higher_lows": [
+    106.0,
+    94.0
+   ],
+   "stop_ref": 94.0,
+   "dist_to_stop_pct": 31.91,
+   "last_close": 124.0,
+   "shadow": true
+  },
+  {
+   "code": "2344",
+   "name": "華邦電",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 88.2,
+   "higher_lows": [
+    106.5,
+    88.8
+   ],
+   "stop_ref": 88.8,
+   "dist_to_stop_pct": 10.47,
+   "last_close": 98.1,
+   "shadow": true
+  },
+  {
+   "code": "2375",
+   "name": "凱美",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 66.3,
+   "higher_lows": [
+    81.1,
+    68.5
+   ],
+   "stop_ref": 68.5,
+   "dist_to_stop_pct": 11.82,
+   "last_close": 76.6,
+   "shadow": true
+  },
+  {
+   "code": "2455",
+   "name": "全新",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 238.5,
+   "higher_lows": [
+    298.5,
+    256.5
+   ],
+   "stop_ref": 256.5,
+   "dist_to_stop_pct": 4.29,
+   "last_close": 267.5,
+   "shadow": true
+  },
+  {
+   "code": "2484",
+   "name": "希華",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 39.5,
+   "higher_lows": [
+    43.0
+   ],
+   "stop_ref": 43.0,
+   "dist_to_stop_pct": 12.44,
+   "last_close": 48.35,
+   "shadow": true
+  },
+  {
+   "code": "3605",
+   "name": "宏致",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 77.8,
+   "higher_lows": [
+    106.5,
+    91.3
+   ],
+   "stop_ref": 91.3,
+   "dist_to_stop_pct": 6.57,
+   "last_close": 97.3,
+   "shadow": true
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 321.5,
+   "higher_lows": [
+    385.5
+   ],
+   "stop_ref": 385.5,
+   "dist_to_stop_pct": 5.71,
+   "last_close": 407.5,
+   "shadow": true
+  },
+  {
+   "code": "6472",
+   "name": "保瑞",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 264.0,
+   "higher_lows": [
+    294.0
+   ],
+   "stop_ref": 294.0,
+   "dist_to_stop_pct": 29.42,
+   "last_close": 380.5,
+   "shadow": true
+  },
+  {
+   "code": "7788",
+   "name": "松川精密",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-25",
+   "confirm_date": null,
+   "base_low": 158.0,
+   "higher_lows": [
+    212.5,
+    166.0
+   ],
+   "stop_ref": 166.0,
+   "dist_to_stop_pct": 9.04,
+   "last_close": 181.0,
+   "shadow": true
+  },
+  {
+   "code": "8996",
+   "name": "高力",
+   "scale": "short",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 831.0,
+   "higher_lows": [
+    1095.0,
+    990.0
+   ],
+   "stop_ref": 990.0,
+   "dist_to_stop_pct": 22.73,
+   "last_close": 1215.0,
+   "shadow": true
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-03",
+   "confirm_date": null,
+   "base_low": 111.0,
+   "higher_lows": [
+    160.5,
+    139.5
+   ],
+   "stop_ref": 139.5,
+   "dist_to_stop_pct": 35.13,
+   "last_close": 188.5,
+   "shadow": true
+  },
+  {
+   "code": "2485",
+   "name": "兆赫",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-01",
+   "confirm_date": null,
+   "base_low": 22.5,
+   "higher_lows": [
+    33.15,
+    26.6
+   ],
+   "stop_ref": 26.6,
+   "dist_to_stop_pct": 31.77,
+   "last_close": 35.05,
+   "shadow": true
+  },
+  {
+   "code": "3022",
+   "name": "威強電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 63.6,
+   "higher_lows": [
+    74.2
+   ],
+   "stop_ref": 74.2,
+   "dist_to_stop_pct": 26.95,
+   "last_close": 94.2,
+   "shadow": true
+  },
+  {
+   "code": "3715",
+   "name": "定穎投控",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-11-30",
+   "confirm_date": null,
+   "base_low": 93.2,
+   "higher_lows": [
+    139.5,
+    136.0
+   ],
+   "stop_ref": 136.0,
+   "dist_to_stop_pct": 17.28,
+   "last_close": 159.5,
+   "shadow": true
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-08",
+   "confirm_date": null,
+   "base_low": 70.8,
+   "higher_lows": [
+    92.5
+   ],
+   "stop_ref": 92.5,
+   "dist_to_stop_pct": 41.08,
+   "last_close": 130.5,
+   "shadow": true
+  },
+  {
+   "code": "6269",
+   "name": "台郡",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-08-27",
+   "confirm_date": null,
+   "base_low": 46.0,
+   "higher_lows": [
+    64.7,
+    63.0,
+    60.3,
+    58.5
+   ],
+   "stop_ref": 47.4,
+   "dist_to_stop_pct": 9.7,
+   "last_close": 52.0,
+   "shadow": true
+  },
+  {
+   "code": "6919",
+   "name": "康霈*",
+   "scale": "long",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 54.8,
+   "higher_lows": [
+    70.4
+   ],
+   "stop_ref": 70.4,
+   "dist_to_stop_pct": 14.63,
+   "last_close": 80.7,
+   "shadow": true
+  },
+  {
+   "code": "8926",
+   "name": "台汽電",
+   "scale": "mid",
+   "stage": "confirming",
+   "stage_zh": "確認中",
+   "trigger_date": "2026-12-16",
+   "confirm_date": null,
+   "base_low": 41.4,
+   "higher_lows": [
+    54.3
+   ],
+   "stop_ref": 54.3,
+   "dist_to_stop_pct": 6.08,
+   "last_close": 57.6,
+   "shadow": true
+  },
+  {
+   "code": "1795",
+   "name": "美時",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-09",
+   "confirm_date": null,
+   "base_low": 98.7,
+   "higher_lows": [],
+   "stop_ref": 98.7,
+   "dist_to_stop_pct": 85.92,
+   "last_close": 183.5,
+   "shadow": true
+  },
+  {
+   "code": "2323",
+   "name": "中環",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-23",
+   "confirm_date": null,
+   "base_low": 9.35,
+   "higher_lows": [],
+   "stop_ref": 9.35,
+   "dist_to_stop_pct": 16.04,
+   "last_close": 10.85,
+   "shadow": true
+  },
+  {
+   "code": "3714",
+   "name": "富采",
+   "scale": "short",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-04",
+   "confirm_date": null,
+   "base_low": 65.5,
+   "higher_lows": [],
+   "stop_ref": 65.5,
+   "dist_to_stop_pct": 6.56,
+   "last_close": 69.8,
+   "shadow": true
+  },
+  {
+   "code": "1519",
+   "name": "華城",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 390.5,
+   "higher_lows": [],
+   "stop_ref": 390.5,
+   "dist_to_stop_pct": 56.47,
+   "last_close": 611.0,
+   "shadow": true
+  },
+  {
+   "code": "2316",
+   "name": "楠梓電",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-22",
+   "confirm_date": null,
+   "base_low": 97.3,
+   "higher_lows": [],
+   "stop_ref": 97.3,
+   "dist_to_stop_pct": 61.36,
+   "last_close": 157.0,
+   "shadow": true
+  },
+  {
+   "code": "2328",
+   "name": "廣宇",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-22",
+   "confirm_date": null,
+   "base_low": 36.0,
+   "higher_lows": [],
+   "stop_ref": 36.0,
+   "dist_to_stop_pct": 22.08,
+   "last_close": 43.95,
+   "shadow": true
+  },
+  {
+   "code": "3005",
+   "name": "神基",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-16",
+   "confirm_date": null,
+   "base_low": 89.7,
+   "higher_lows": [],
+   "stop_ref": 89.7,
+   "dist_to_stop_pct": 36.57,
+   "last_close": 122.5,
+   "shadow": true
+  },
+  {
+   "code": "3702",
+   "name": "大聯大",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-24",
+   "confirm_date": null,
+   "base_low": 74.6,
+   "higher_lows": [],
+   "stop_ref": 74.6,
+   "dist_to_stop_pct": 26.94,
+   "last_close": 94.7,
+   "shadow": true
+  },
+  {
+   "code": "3706",
+   "name": "神達",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 51.0,
+   "higher_lows": [],
+   "stop_ref": 51.0,
+   "dist_to_stop_pct": 47.25,
+   "last_close": 75.1,
+   "shadow": true
+  },
+  {
+   "code": "4566",
+   "name": "時碩工業",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 48.5,
+   "higher_lows": [],
+   "stop_ref": 48.5,
+   "dist_to_stop_pct": 51.75,
+   "last_close": 73.6,
+   "shadow": true
+  },
+  {
+   "code": "4906",
+   "name": "正文",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 25.1,
+   "higher_lows": [],
+   "stop_ref": 25.1,
+   "dist_to_stop_pct": 44.02,
+   "last_close": 36.15,
+   "shadow": true
+  },
+  {
+   "code": "4919",
+   "name": "新唐",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-21",
+   "confirm_date": null,
+   "base_low": 70.0,
+   "higher_lows": [],
+   "stop_ref": 70.0,
+   "dist_to_stop_pct": 73.57,
+   "last_close": 121.5,
+   "shadow": true
+  },
+  {
+   "code": "6409",
+   "name": "旭隼",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-23",
+   "confirm_date": null,
+   "base_low": 666.0,
+   "higher_lows": [],
+   "stop_ref": 666.0,
+   "dist_to_stop_pct": 16.07,
+   "last_close": 773.0,
+   "shadow": true
+  },
+  {
+   "code": "6414",
+   "name": "樺漢",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 281.0,
+   "higher_lows": [],
+   "stop_ref": 281.0,
+   "dist_to_stop_pct": 30.07,
+   "last_close": 365.5,
+   "shadow": true
+  },
+  {
+   "code": "6753",
+   "name": "龍德造船",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-10",
+   "confirm_date": null,
+   "base_low": 98.6,
+   "higher_lows": [],
+   "stop_ref": 98.6,
+   "dist_to_stop_pct": 28.8,
+   "last_close": 127.0,
+   "shadow": true
+  },
+  {
+   "code": "6949",
+   "name": "沛爾*-創",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-17",
+   "confirm_date": null,
+   "base_low": 32.4,
+   "higher_lows": [],
+   "stop_ref": 32.4,
+   "dist_to_stop_pct": 14.97,
+   "last_close": 37.25,
+   "shadow": true
+  },
+  {
+   "code": "7750",
+   "name": "新代",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-18",
+   "confirm_date": null,
+   "base_low": 1010.0,
+   "higher_lows": [],
+   "stop_ref": 1010.0,
+   "dist_to_stop_pct": 57.43,
+   "last_close": 1590.0,
+   "shadow": true
+  },
+  {
+   "code": "8033",
+   "name": "雷虎",
+   "scale": "mid",
+   "stage": "suspect",
+   "stage_zh": "疑似谷底",
+   "trigger_date": "2026-12-22",
+   "confirm_date": null,
+   "base_low": 103.5,
+   "higher_lows": [],
+   "stop_ref": 103.5,
+   "dist_to_stop_pct": 29.47,
+   "last_close": 134.0,
+   "shadow": true
+  }
+ ],
+ "bottom_note": "谷底候選為影子運行（shadow），僅供追蹤驗證，非買進建議。",
+ "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。"
 }
