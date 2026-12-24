@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:48:36+08:00",
+ "generated_at": "2026-12-24T23:55:04+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -30,6 +30,46 @@
  ],
  "items": [
   {
+   "title": "美中貿易休戰延長提振市場情緒　美股開盤走揚",
+   "link": "https://www.cna.com.tw/news/afe/202612240367.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 24 Dec 2026 22:55:20 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美晶片出口管制　分析：中國DUV製造技術仍遠落後",
+   "link": "https://www.cna.com.tw/news/acn/202612240366.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 24 Dec 2026 22:48:18 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "法媒：從姆巴佩到電影沙丘3　中國式審查走向世界",
+   "link": "https://www.cna.com.tw/news/acn/202612240365.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 24 Dec 2026 22:47:16 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "耶誕老人送祝福　平安夜飛越台灣上空",
+   "link": "https://www.cna.com.tw/news/aopl/202612240364.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 24 Dec 2026 22:46:11 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "北京平安夜聚會警力看守　家庭教會仍受打壓",
+   "link": "https://www.cna.com.tw/news/acn/202612240362.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 24 Dec 2026 22:30:07 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "今彩539第115310期　頭獎2注中獎",
    "link": "https://www.cna.com.tw/news/ahel/202612240360.aspx",
    "source": "中央社財經",
@@ -42,6 +82,22 @@
    "link": "https://www.cna.com.tw/news/ahel/202612240359.aspx",
    "source": "中央社財經",
    "published_at": "Thu, 24 Dec 2026 22:04:00 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
+   "link": "https://www.cna.com.tw/news/aopl/202612240358.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 24 Dec 2026 21:58:58 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "加強海上保安　日本宣布2031年度前增2000億日圓預算",
+   "link": "https://www.cna.com.tw/news/aopl/202612240357.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 24 Dec 2026 21:48:56 +0800",
    "level": null,
    "keyword": null
   },
@@ -98,6 +154,14 @@
    "link": "https://www.cna.com.tw/news/aopl/202612240348.aspx",
    "source": "中央社國際",
    "published_at": "Thu, 24 Dec 2026 21:06:32 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "王鴻薇誹謗案獲判無罪　林飛帆指未經合理查證",
+   "link": "https://www.cna.com.tw/news/aipl/202612240346.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 24 Dec 2026 20:56:28 +0800",
    "level": null,
    "keyword": null
   },
@@ -302,14 +366,6 @@
    "keyword": null
   },
   {
-   "title": "台股反彈外資買超252億元　加碼華南金12萬餘張居冠",
-   "link": "https://www.cna.com.tw/news/afe/202612240300.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 24 Dec 2026 18:43:48 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "4中國海警船侵擾金門水域　海巡巡防艇併航監控",
    "link": "https://www.cna.com.tw/news/acn/202612240299.aspx",
    "source": "中央社兩岸",
@@ -450,62 +506,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612240233.aspx",
    "source": "中央社兩岸",
    "published_at": "Thu, 24 Dec 2026 16:49:23 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "縣市長25日就職　賴總統：中央地方不分政黨團結合作",
-   "link": "https://www.cna.com.tw/news/aipl/202612240232.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 24 Dec 2026 16:48:21 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "元旦起全面禁止廚餘養豬　違者最高開罰100萬元",
-   "link": "https://www.cna.com.tw/news/aipl/202612240231.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 24 Dec 2026 16:48:19 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "第一傳動中國東莞新廠動土　打造智慧綠色製造基地",
-   "link": "https://www.cna.com.tw/news/afe/202612240218.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Thu, 24 Dec 2026 16:13:51 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "巴基斯坦西北部葬禮爆炸　地方當局稱13死25傷",
-   "link": "https://www.cna.com.tw/news/aopl/202612240217.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 24 Dec 2026 16:11:49 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中國官方致信教徒賀耶誕  強調宗教中國化",
-   "link": "https://www.cna.com.tw/news/acn/202612240212.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Thu, 24 Dec 2026 16:06:39 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日本艦隊與海自將縮編　擬「大膽」運用無人機",
-   "link": "https://www.cna.com.tw/news/aopl/202612240204.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 24 Dec 2026 15:47:21 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "金融時報：美企買回1.2兆美元庫藏股　金額創新高",
-   "link": "https://www.cna.com.tw/news/aopl/202612240203.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 24 Dec 2026 15:46:19 +0800",
    "level": null,
    "keyword": null
   }
