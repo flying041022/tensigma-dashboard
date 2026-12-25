@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T11:41:00+08:00",
- "data_date": "2026-12-24",
+ "generated_at": "2026-12-25T11:21:48+08:00",
+ "data_date": "2026-12-25",
  "source": "證交所 ETF e添富配息清單（僅上市 ETF）",
  "note": "最後買進日為除息日前一平日推算，遇休市請以證交所公告為準；金額以投信公告為準。非投資建議。",
  "dividends": [
@@ -12,7 +12,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 5.86,
+   "close": 6.02,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -24,7 +24,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "月配",
-   "close": 20.27,
+   "close": 20.44,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -36,7 +36,7 @@
    "amount": null,
    "last_buy_date": "2027-01-01",
    "frequency": "雙月配",
-   "close": 9.62,
+   "close": 9.64,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -48,7 +48,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 13.25,
+   "close": 13.38,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -60,7 +60,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 9.6,
+   "close": 9.63,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -72,7 +72,7 @@
    "amount": null,
    "last_buy_date": "2027-01-05",
    "frequency": "月配",
-   "close": 10.42,
+   "close": 10.41,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -84,7 +84,7 @@
    "amount": null,
    "last_buy_date": "2027-01-06",
    "frequency": "雙月配",
-   "close": 10.01,
+   "close": 10.31,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   },
@@ -96,7 +96,7 @@
    "amount": null,
    "last_buy_date": "2027-01-06",
    "frequency": "月配",
-   "close": 11.3,
+   "close": 11.4,
    "yield_percent": null,
    "amount_status": "預估（金額待投信公告）"
   }
