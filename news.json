@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:43:17+08:00",
+ "generated_at": "2026-12-25T23:58:17+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -14,10 +14,58 @@
  ],
  "items": [
   {
+   "title": "台灣大尾牙登場　蔡明忠再喊年營收拚兆元",
+   "link": "https://www.cna.com.tw/news/afe/202612250245.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 25 Dec 2026 22:09:29 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "大樂透第115117期　頭獎槓龜",
+   "link": "https://www.cna.com.tw/news/ahel/202612250244.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 25 Dec 2026 22:08:27 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "今彩539第115311期　頭獎槓龜",
+   "link": "https://www.cna.com.tw/news/ahel/202612250243.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 25 Dec 2026 22:07:24 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中國央行續推適度寬鬆貨幣政策  評估債市關注非理性交易",
+   "link": "https://www.cna.com.tw/news/acn/202612250242.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Fri, 25 Dec 2026 22:05:22 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "世界神明聯誼會　劉世芳肯定佛光山投入防災士培訓",
+   "link": "https://www.cna.com.tw/news/aipl/202612250241.aspx",
+   "source": "中央社政治",
+   "published_at": "Fri, 25 Dec 2026 21:49:18 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
    "link": "https://www.cna.com.tw/news/aopl/202612250240.aspx",
    "source": "中央社國際",
    "published_at": "Fri, 25 Dec 2026 21:31:14 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "俄媒：俄羅斯下月啟動遠東天然氣管線　擴大對中供氣",
+   "link": "https://www.cna.com.tw/news/acn/202612250239.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Fri, 25 Dec 2026 21:26:11 +0800",
    "level": null,
    "keyword": null
   },
@@ -150,7 +198,7 @@
    "keyword": null
   },
   {
-   "title": "中國宣稱台灣東部海域執法　吳釗燮批擴張主義",
+   "title": "吳釗燮：中國對台灣東部海域執法為擴張主義、令人憤慨",
    "link": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
    "source": "中央社政治",
    "published_at": "Fri, 25 Dec 2026 18:22:55 +0800",
@@ -430,14 +478,6 @@
    "keyword": null
   },
   {
-   "title": "藍籲賴總統對憲政爭議道歉　綠指國民黨毀憲亂政",
-   "link": "https://www.cna.com.tw/news/aipl/202612250102.aspx",
-   "source": "中央社政治",
-   "published_at": "Fri, 25 Dec 2026 13:33:14 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "上海不合規網約車退場　官方：交通陣痛期多見諒",
    "link": "https://www.cna.com.tw/news/acn/202612250097.aspx",
    "source": "中央社兩岸",
@@ -450,46 +490,6 @@
    "link": "https://www.cna.com.tw/news/afe/202612250074.aspx",
    "source": "中央社財經",
    "published_at": "Fri, 25 Dec 2026 12:14:12 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "OpenAI執行長示警AI發展已到轉捩點　籲美國政府加強監管",
-   "link": "https://www.cna.com.tw/news/ait/202612250070.aspx",
-   "source": "中央社科技",
-   "published_at": "Fri, 25 Dec 2026 12:09:04 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "民間投資降幅持續擴大　中國激發投資活力措施不斷",
-   "link": "https://www.cna.com.tw/news/acn/202612250042.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Fri, 25 Dec 2026 11:10:04 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "釋放穩市訊息　中國央行行長、證監會主席會談",
-   "link": "https://www.cna.com.tw/news/acn/202612250037.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Fri, 25 Dec 2026 10:46:53 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "分析：美晶片管制對台積電影響有限　留意台廠客戶結構",
-   "link": "https://www.cna.com.tw/news/afe/202612250032.aspx",
-   "source": "中央社財經",
-   "published_at": "Fri, 25 Dec 2026 10:33:43 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
-   "link": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
-   "source": "中央社科技",
-   "published_at": "Fri, 25 Dec 2026 09:52:30 +0800",
    "level": null,
    "keyword": null
   }
