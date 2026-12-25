@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-25T23:58:17+08:00",
+ "generated_at": "2026-12-26T03:29:25+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
+  {
+   "title": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
+   "link": "https://www.cna.com.tw/news/aopl/202612260003.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 26 Dec 2026 02:38:52 +0800",
+   "level": "major",
+   "keyword": "戰爭"
+  },
   {
    "title": "戰爭推升燃料成本　能源進口國今年多付6800億美元",
    "link": "https://www.cna.com.tw/news/aopl/202612250231.aspx",
@@ -13,6 +21,46 @@
   }
  ],
  "items": [
+  {
+   "title": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
+   "link": "https://www.cna.com.tw/news/aopl/202612260003.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 26 Dec 2026 02:38:52 +0800",
+   "level": "major",
+   "keyword": "戰爭"
+  },
+  {
+   "title": "奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
+   "link": "https://www.cna.com.tw/news/aopl/202612260002.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 26 Dec 2026 01:31:49 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
+   "link": "https://www.cna.com.tw/news/aopl/202612250249.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 25 Dec 2026 23:47:41 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
+   "link": "https://www.cna.com.tw/news/aopl/202612250248.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 25 Dec 2026 23:42:39 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中國證監會聯手多部門　強化國家隊穩市",
+   "link": "https://www.cna.com.tw/news/acn/202612250247.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Fri, 25 Dec 2026 23:11:36 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "台灣大尾牙登場　蔡明忠再喊年營收拚兆元",
    "link": "https://www.cna.com.tw/news/afe/202612250245.aspx",
@@ -286,14 +334,6 @@
    "keyword": null
   },
   {
-   "title": "雪梨耶誕節異常寒冷　創2012年以來同日最低溫",
-   "link": "https://www.cna.com.tw/news/aopl/202612250172.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 25 Dec 2026 17:04:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "正副議長選舉　國民黨：違紀一律開除黨籍",
    "link": "https://www.cna.com.tw/news/aipl/202612250170.aspx",
    "source": "中央社政治",
@@ -382,14 +422,6 @@
    "keyword": null
   },
   {
-   "title": "日本行政系統My Number遭駭　恐30萬人個資外洩",
-   "link": "https://www.cna.com.tw/news/aopl/202612250133.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 25 Dec 2026 15:04:21 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "耶誕節交投清淡　日股微幅收跌",
    "link": "https://www.cna.com.tw/news/afe/202612250132.aspx",
    "source": "中央社財經",
@@ -410,22 +442,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250130.aspx",
    "source": "中央社政治",
    "published_at": "Fri, 25 Dec 2026 14:57:15 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "韓國海關疑遭AI駭客入侵　恐釀約86萬人個資外洩",
-   "link": "https://www.cna.com.tw/news/aopl/202612250127.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 25 Dec 2026 14:42:08 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美平安夜遇冬季風暴　數千航班大亂20萬戶停電",
-   "link": "https://www.cna.com.tw/news/aopl/202612250122.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 25 Dec 2026 14:25:57 +0800",
    "level": null,
    "keyword": null
   },
@@ -482,14 +498,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612250097.aspx",
    "source": "中央社兩岸",
    "published_at": "Fri, 25 Dec 2026 13:12:02 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美國晶片出口管制趨嚴　台廠帳上庫存與資金壓力漸增",
-   "link": "https://www.cna.com.tw/news/afe/202612250074.aspx",
-   "source": "中央社財經",
-   "published_at": "Fri, 25 Dec 2026 12:14:12 +0800",
    "level": null,
    "keyword": null
   }

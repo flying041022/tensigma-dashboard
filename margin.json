@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T03:40:50+08:00",
+ "generated_at": "2026-12-26T03:28:28+08:00",
  "data_date": "2026-12-24",
  "source": "證交所融資融券 MI_MARGN（上市）",
  "note": "單位：張。連續增加天數由近 7 個交易日歷史回填＋每日快照計算。非投資建議。",
@@ -13,8 +13,8 @@
    "short_balance": 845.0,
    "margin_change": 2147.0,
    "short_change": 345.0,
-   "close": 176.0,
-   "change_percent": -7.85,
+   "close": 188.5,
+   "change_percent": 7.1,
    "margin_streak_up": 1
   },
   {
@@ -26,8 +26,8 @@
    "short_balance": 1537.0,
    "margin_change": 1828.0,
    "short_change": 568.0,
-   "close": 102.0,
-   "change_percent": 9.44,
+   "close": 109.5,
+   "change_percent": 7.35,
    "margin_streak_up": 1
   },
   {
@@ -39,8 +39,8 @@
    "short_balance": 216.0,
    "margin_change": 1692.0,
    "short_change": 19.0,
-   "close": 379.0,
-   "change_percent": -7.79,
+   "close": 394.5,
+   "change_percent": 4.09,
    "margin_streak_up": 3
   },
   {
@@ -53,7 +53,7 @@
    "margin_change": 1302.0,
    "short_change": 0.0,
    "close": 12.7,
-   "change_percent": -1.93,
+   "change_percent": 0.0,
    "margin_streak_up": 4
   },
   {
@@ -65,8 +65,8 @@
    "short_balance": 10.0,
    "margin_change": 1271.0,
    "short_change": 5.0,
-   "close": 33.45,
-   "change_percent": 1.21,
+   "close": 35.0,
+   "change_percent": 4.63,
    "margin_streak_up": 3
   },
   {
@@ -78,8 +78,8 @@
    "short_balance": 2377.0,
    "margin_change": 1130.0,
    "short_change": -287.0,
-   "close": 47.25,
-   "change_percent": -1.15,
+   "close": 46.65,
+   "change_percent": -1.27,
    "margin_streak_up": 2
   },
   {
@@ -92,7 +92,7 @@
    "margin_change": 907.0,
    "short_change": 10449.0,
    "close": 50.0,
-   "change_percent": -5.66,
+   "change_percent": 0.0,
    "margin_streak_up": 1
   },
   {
@@ -104,8 +104,8 @@
    "short_balance": 888.0,
    "margin_change": 882.0,
    "short_change": -279.0,
-   "close": 276.5,
-   "change_percent": -4.16,
+   "close": 270.0,
+   "change_percent": -2.35,
    "margin_streak_up": 3
   },
   {
@@ -117,8 +117,8 @@
    "short_balance": 26.0,
    "margin_change": 842.0,
    "short_change": 0.0,
-   "close": 32.65,
-   "change_percent": -1.06,
+   "close": 32.55,
+   "change_percent": -0.31,
    "margin_streak_up": 4
   },
   {
@@ -130,8 +130,8 @@
    "short_balance": 1763.0,
    "margin_change": 770.0,
    "short_change": 463.0,
-   "close": 117.5,
-   "change_percent": -4.86,
+   "close": 121.5,
+   "change_percent": 3.4,
    "margin_streak_up": 3
   },
   {
@@ -143,8 +143,8 @@
    "short_balance": 72.0,
    "margin_change": 747.0,
    "short_change": 18.0,
-   "close": 49.7,
-   "change_percent": -3.31,
+   "close": 53.1,
+   "change_percent": 6.84,
    "margin_streak_up": 1
   },
   {
@@ -156,8 +156,8 @@
    "short_balance": 497.0,
    "margin_change": 673.0,
    "short_change": -15.0,
-   "close": 107.5,
-   "change_percent": 0.0,
+   "close": 105.5,
+   "change_percent": -1.86,
    "margin_streak_up": 2
   },
   {
@@ -169,8 +169,8 @@
    "short_balance": 58.0,
    "margin_change": 673.0,
    "short_change": 9.0,
-   "close": 30.2,
-   "change_percent": -1.15,
+   "close": 31.0,
+   "change_percent": 2.65,
    "margin_streak_up": 4
   },
   {
@@ -182,8 +182,8 @@
    "short_balance": 491.0,
    "margin_change": 602.0,
    "short_change": 43.0,
-   "close": 82.1,
-   "change_percent": -4.42,
+   "close": 82.3,
+   "change_percent": 0.24,
    "margin_streak_up": 4
   },
   {
@@ -195,8 +195,8 @@
    "short_balance": 335.0,
    "margin_change": 592.0,
    "short_change": 32.0,
-   "close": 66.0,
-   "change_percent": -1.93,
+   "close": 68.1,
+   "change_percent": 3.18,
    "margin_streak_up": 1
   },
   {
@@ -208,8 +208,8 @@
    "short_balance": 469.0,
    "margin_change": 580.0,
    "short_change": -125.0,
-   "close": 392.0,
-   "change_percent": -9.99,
+   "close": 407.5,
+   "change_percent": 3.95,
    "margin_streak_up": 1
   },
   {
@@ -221,8 +221,8 @@
    "short_balance": 192.0,
    "margin_change": 561.0,
    "short_change": 37.0,
-   "close": 28.05,
-   "change_percent": -1.23,
+   "close": 28.65,
+   "change_percent": 2.14,
    "margin_streak_up": 2
   },
   {
@@ -234,8 +234,8 @@
    "short_balance": 633.0,
    "margin_change": 542.0,
    "short_change": 316.0,
-   "close": 111.0,
-   "change_percent": -9.76,
+   "close": 122.0,
+   "change_percent": 9.91,
    "margin_streak_up": 1
   },
   {
@@ -247,8 +247,8 @@
    "short_balance": 235.0,
    "margin_change": 505.0,
    "short_change": 13.0,
-   "close": 59.5,
-   "change_percent": -7.03,
+   "close": 59.7,
+   "change_percent": 0.34,
    "margin_streak_up": 2
   },
   {
@@ -260,8 +260,8 @@
    "short_balance": 130.0,
    "margin_change": 495.0,
    "short_change": 30.0,
-   "close": 24.2,
-   "change_percent": -2.62,
+   "close": 24.6,
+   "change_percent": 1.65,
    "margin_streak_up": 3
   }
  ],
@@ -275,8 +275,8 @@
    "short_balance": 893.0,
    "margin_change": -2040.0,
    "short_change": 45.0,
-   "close": 55.9,
-   "change_percent": 0.18,
+   "close": 54.7,
+   "change_percent": -2.15,
    "margin_streak_up": 0
   },
   {
@@ -288,8 +288,8 @@
    "short_balance": 353.0,
    "margin_change": -1863.0,
    "short_change": -26.0,
-   "close": 143.5,
-   "change_percent": -3.04,
+   "close": 147.0,
+   "change_percent": 2.44,
    "margin_streak_up": 0
   },
   {
@@ -301,8 +301,8 @@
    "short_balance": 676.0,
    "margin_change": -1061.0,
    "short_change": 77.0,
-   "close": 87.05,
-   "change_percent": -3.76,
+   "close": 89.25,
+   "change_percent": 2.53,
    "margin_streak_up": 0
   },
   {
@@ -314,8 +314,8 @@
    "short_balance": 26.0,
    "margin_change": -1032.0,
    "short_change": 4.0,
-   "close": 23.45,
-   "change_percent": -0.85,
+   "close": 24.25,
+   "change_percent": 3.41,
    "margin_streak_up": 0
   },
   {
@@ -327,8 +327,8 @@
    "short_balance": 15376.0,
    "margin_change": -917.0,
    "short_change": 493.0,
-   "close": 21.5,
-   "change_percent": -4.44,
+   "close": 21.2,
+   "change_percent": -1.4,
    "margin_streak_up": 0
   },
   {
@@ -340,8 +340,8 @@
    "short_balance": 2571.0,
    "margin_change": -845.0,
    "short_change": 553.0,
-   "close": 87.5,
-   "change_percent": 2.1,
+   "close": 94.7,
+   "change_percent": 8.23,
    "margin_streak_up": 0
   },
   {
@@ -353,8 +353,8 @@
    "short_balance": 322.0,
    "margin_change": -711.0,
    "short_change": -38.0,
-   "close": 36.55,
-   "change_percent": -3.69,
+   "close": 36.15,
+   "change_percent": -1.09,
    "margin_streak_up": 0
   },
   {
@@ -366,8 +366,8 @@
    "short_balance": 4654.0,
    "margin_change": -696.0,
    "short_change": 2416.0,
-   "close": 73.0,
-   "change_percent": 0.97,
+   "close": 75.1,
+   "change_percent": 2.88,
    "margin_streak_up": 0
   },
   {
@@ -379,8 +379,8 @@
    "short_balance": 551.0,
    "margin_change": -695.0,
    "short_change": -301.0,
-   "close": 102.0,
-   "change_percent": 0.99,
+   "close": 94.3,
+   "change_percent": -7.55,
    "margin_streak_up": 0
   },
   {
@@ -392,8 +392,8 @@
    "short_balance": 113.0,
    "margin_change": -539.0,
    "short_change": 8.0,
-   "close": 55.2,
-   "change_percent": 0.18,
+   "close": 56.4,
+   "change_percent": 2.17,
    "margin_streak_up": 0
   },
   {
@@ -405,8 +405,8 @@
    "short_balance": 4087.0,
    "margin_change": -522.0,
    "short_change": -10.0,
-   "close": 106.5,
-   "change_percent": -5.33,
+   "close": 104.5,
+   "change_percent": -1.88,
    "margin_streak_up": 0
   },
   {
@@ -418,8 +418,8 @@
    "short_balance": 92.0,
    "margin_change": -521.0,
    "short_change": -41.0,
-   "close": 56.9,
-   "change_percent": 0.53,
+   "close": 56.1,
+   "change_percent": -1.41,
    "margin_streak_up": 0
   },
   {
@@ -431,8 +431,8 @@
    "short_balance": 2.0,
    "margin_change": -464.0,
    "short_change": 0.0,
-   "close": 25.65,
-   "change_percent": -5.0,
+   "close": 26.35,
+   "change_percent": 2.73,
    "margin_streak_up": 0
   },
   {
@@ -444,8 +444,8 @@
    "short_balance": 48.0,
    "margin_change": -464.0,
    "short_change": -17.0,
-   "close": 44.0,
-   "change_percent": 3.65,
+   "close": 46.1,
+   "change_percent": 4.77,
    "margin_streak_up": 0
   },
   {
@@ -457,8 +457,8 @@
    "short_balance": 362.0,
    "margin_change": -421.0,
    "short_change": 21.0,
-   "close": 445.0,
-   "change_percent": -9.92,
+   "close": 459.5,
+   "change_percent": 3.26,
    "margin_streak_up": 0
   },
   {
@@ -470,8 +470,8 @@
    "short_balance": 19.0,
    "margin_change": -418.0,
    "short_change": 3.0,
-   "close": 2065.0,
-   "change_percent": -3.73,
+   "close": 2120.0,
+   "change_percent": 2.66,
    "margin_streak_up": 0
   },
   {
@@ -483,8 +483,8 @@
    "short_balance": 13.0,
    "margin_change": -409.0,
    "short_change": -10.0,
-   "close": 128.0,
-   "change_percent": 0.79,
+   "close": 119.0,
+   "change_percent": -7.03,
    "margin_streak_up": 0
   },
   {
@@ -496,8 +496,8 @@
    "short_balance": 874.0,
    "margin_change": -387.0,
    "short_change": 10.0,
-   "close": 70.0,
-   "change_percent": -0.99,
+   "close": 66.4,
+   "change_percent": -5.14,
    "margin_streak_up": 0
   },
   {
@@ -509,8 +509,8 @@
    "short_balance": 339.0,
    "margin_change": -333.0,
    "short_change": 1.0,
-   "close": 25.25,
-   "change_percent": -2.32,
+   "close": 25.45,
+   "change_percent": 0.79,
    "margin_streak_up": 0
   },
   {
@@ -522,8 +522,8 @@
    "short_balance": 317.0,
    "margin_change": -331.0,
    "short_change": -1.0,
-   "close": 85.4,
-   "change_percent": 2.28,
+   "close": 81.2,
+   "change_percent": -4.92,
    "margin_streak_up": 0
   }
  ],
@@ -538,7 +538,7 @@
    "margin_change": 907.0,
    "short_change": 10449.0,
    "close": 50.0,
-   "change_percent": -5.66,
+   "change_percent": 0.0,
    "margin_streak_up": 1
   },
   {
@@ -550,8 +550,8 @@
    "short_balance": 4654.0,
    "margin_change": -696.0,
    "short_change": 2416.0,
-   "close": 73.0,
-   "change_percent": 0.97,
+   "close": 75.1,
+   "change_percent": 2.88,
    "margin_streak_up": 0
   },
   {
@@ -563,8 +563,8 @@
    "short_balance": 2776.0,
    "margin_change": -175.0,
    "short_change": 1349.0,
-   "close": 198.0,
-   "change_percent": 3.39,
+   "close": 214.5,
+   "change_percent": 8.33,
    "margin_streak_up": 0
   },
   {
@@ -576,8 +576,8 @@
    "short_balance": 1141.0,
    "margin_change": -328.0,
    "short_change": 1132.0,
-   "close": 27.7,
-   "change_percent": -0.72,
+   "close": 29.95,
+   "change_percent": 8.12,
    "margin_streak_up": 0
   },
   {
@@ -589,8 +589,8 @@
    "short_balance": 2474.0,
    "margin_change": -321.0,
    "short_change": 1107.0,
-   "close": 30.7,
-   "change_percent": -4.36,
+   "close": 30.4,
+   "change_percent": -0.98,
    "margin_streak_up": 0
   },
   {
@@ -602,8 +602,8 @@
    "short_balance": 1902.0,
    "margin_change": -239.0,
    "short_change": 679.0,
-   "close": 38.0,
-   "change_percent": 4.4,
+   "close": 35.05,
+   "change_percent": -7.76,
    "margin_streak_up": 0
   },
   {
@@ -615,8 +615,8 @@
    "short_balance": 701.0,
    "margin_change": -30.0,
    "short_change": 619.0,
-   "close": 115.0,
-   "change_percent": 4.07,
+   "close": 117.5,
+   "change_percent": 2.17,
    "margin_streak_up": 0
   },
   {
@@ -628,8 +628,8 @@
    "short_balance": 769.0,
    "margin_change": -297.0,
    "short_change": 576.0,
-   "close": 56.3,
-   "change_percent": 0.54,
+   "close": 57.6,
+   "change_percent": 2.31,
    "margin_streak_up": 0
   },
   {
@@ -641,8 +641,8 @@
    "short_balance": 1537.0,
    "margin_change": 1828.0,
    "short_change": 568.0,
-   "close": 102.0,
-   "change_percent": 9.44,
+   "close": 109.5,
+   "change_percent": 7.35,
    "margin_streak_up": 1
   },
   {
@@ -654,8 +654,8 @@
    "short_balance": 2571.0,
    "margin_change": -845.0,
    "short_change": 553.0,
-   "close": 87.5,
-   "change_percent": 2.1,
+   "close": 94.7,
+   "change_percent": 8.23,
    "margin_streak_up": 0
   },
   {
@@ -667,8 +667,8 @@
    "short_balance": 15376.0,
    "margin_change": -917.0,
    "short_change": 493.0,
-   "close": 21.5,
-   "change_percent": -4.44,
+   "close": 21.2,
+   "change_percent": -1.4,
    "margin_streak_up": 0
   },
   {
@@ -680,8 +680,8 @@
    "short_balance": 1763.0,
    "margin_change": 770.0,
    "short_change": 463.0,
-   "close": 117.5,
-   "change_percent": -4.86,
+   "close": 121.5,
+   "change_percent": 3.4,
    "margin_streak_up": 3
   },
   {
@@ -693,8 +693,8 @@
    "short_balance": 1364.0,
    "margin_change": -176.0,
    "short_change": 408.0,
-   "close": 291.5,
-   "change_percent": 1.39,
+   "close": 297.5,
+   "change_percent": 2.06,
    "margin_streak_up": 0
   },
   {
@@ -706,8 +706,8 @@
    "short_balance": 845.0,
    "margin_change": 2147.0,
    "short_change": 345.0,
-   "close": 176.0,
-   "change_percent": -7.85,
+   "close": 188.5,
+   "change_percent": 7.1,
    "margin_streak_up": 1
   },
   {
@@ -719,8 +719,8 @@
    "short_balance": 633.0,
    "margin_change": 542.0,
    "short_change": 316.0,
-   "close": 111.0,
-   "change_percent": -9.76,
+   "close": 122.0,
+   "change_percent": 9.91,
    "margin_streak_up": 1
   },
   {
@@ -732,8 +732,8 @@
    "short_balance": 383.0,
    "margin_change": 19.0,
    "short_change": 298.0,
-   "close": 54.4,
-   "change_percent": -9.48,
+   "close": 53.9,
+   "change_percent": -0.92,
    "margin_streak_up": 1
   },
   {
@@ -745,8 +745,8 @@
    "short_balance": 501.0,
    "margin_change": 138.0,
    "short_change": 288.0,
-   "close": 4.81,
-   "change_percent": 0.42,
+   "close": 5.29,
+   "change_percent": 9.98,
    "margin_streak_up": 1
   },
   {
@@ -758,8 +758,8 @@
    "short_balance": 494.0,
    "margin_change": 224.0,
    "short_change": 284.0,
-   "close": 532.0,
-   "change_percent": -9.22,
+   "close": 561.0,
+   "change_percent": 5.45,
    "margin_streak_up": 1
   },
   {
@@ -771,8 +771,8 @@
    "short_balance": 942.0,
    "margin_change": -33.0,
    "short_change": 217.0,
-   "close": 34.55,
-   "change_percent": -1.71,
+   "close": 35.1,
+   "change_percent": 1.59,
    "margin_streak_up": 0
   },
   {
@@ -784,8 +784,8 @@
    "short_balance": 465.0,
    "margin_change": 145.0,
    "short_change": 193.0,
-   "close": 35.65,
-   "change_percent": -3.12,
+   "close": 36.4,
+   "change_percent": 2.1,
    "margin_streak_up": 2
   }
  ],
@@ -800,7 +800,7 @@
    "margin_change": 302.0,
    "short_change": -889.0,
    "close": 42.7,
-   "change_percent": 1.18,
+   "change_percent": 0.0,
    "margin_streak_up": 1
   },
   {
@@ -812,8 +812,8 @@
    "short_balance": 3413.0,
    "margin_change": -125.0,
    "short_change": -382.0,
-   "close": 18.15,
-   "change_percent": -4.97,
+   "close": 18.05,
+   "change_percent": -0.55,
    "margin_streak_up": 0
   },
   {
@@ -825,8 +825,8 @@
    "short_balance": 4256.0,
    "margin_change": 57.0,
    "short_change": -377.0,
-   "close": 59.0,
-   "change_percent": 0.34,
+   "close": 58.4,
+   "change_percent": -1.02,
    "margin_streak_up": 7
   },
   {
@@ -838,8 +838,8 @@
    "short_balance": 551.0,
    "margin_change": -695.0,
    "short_change": -301.0,
-   "close": 102.0,
-   "change_percent": 0.99,
+   "close": 94.3,
+   "change_percent": -7.55,
    "margin_streak_up": 0
   },
   {
@@ -851,8 +851,8 @@
    "short_balance": 2377.0,
    "margin_change": 1130.0,
    "short_change": -287.0,
-   "close": 47.25,
-   "change_percent": -1.15,
+   "close": 46.65,
+   "change_percent": -1.27,
    "margin_streak_up": 2
   },
   {
@@ -864,8 +864,8 @@
    "short_balance": 888.0,
    "margin_change": 882.0,
    "short_change": -279.0,
-   "close": 276.5,
-   "change_percent": -4.16,
+   "close": 270.0,
+   "change_percent": -2.35,
    "margin_streak_up": 3
   },
   {
@@ -877,8 +877,8 @@
    "short_balance": 465.0,
    "margin_change": 246.0,
    "short_change": -173.0,
-   "close": 45.7,
-   "change_percent": -2.25,
+   "close": 45.6,
+   "change_percent": -0.22,
    "margin_streak_up": 2
   },
   {
@@ -890,8 +890,8 @@
    "short_balance": 104.0,
    "margin_change": -328.0,
    "short_change": -165.0,
-   "close": 11.3,
-   "change_percent": 9.18,
+   "close": 10.85,
+   "change_percent": -3.98,
    "margin_streak_up": 0
   },
   {
@@ -903,8 +903,8 @@
    "short_balance": 156.0,
    "margin_change": 22.0,
    "short_change": -127.0,
-   "close": 856.0,
-   "change_percent": 0.71,
+   "close": 830.0,
+   "change_percent": -3.04,
    "margin_streak_up": 5
   },
   {
@@ -916,8 +916,8 @@
    "short_balance": 469.0,
    "margin_change": 580.0,
    "short_change": -125.0,
-   "close": 392.0,
-   "change_percent": -9.99,
+   "close": 407.5,
+   "change_percent": 3.95,
    "margin_streak_up": 1
   },
   {
@@ -929,8 +929,8 @@
    "short_balance": 3353.0,
    "margin_change": 204.0,
    "short_change": -95.0,
-   "close": 100.0,
-   "change_percent": -3.85,
+   "close": 98.1,
+   "change_percent": -1.9,
    "margin_streak_up": 2
   },
   {
@@ -942,8 +942,8 @@
    "short_balance": 41.0,
    "margin_change": 136.0,
    "short_change": -83.0,
-   "close": 125.5,
-   "change_percent": -1.95,
+   "close": 124.5,
+   "change_percent": -0.8,
    "margin_streak_up": 2
   },
   {
@@ -955,8 +955,8 @@
    "short_balance": 621.0,
    "margin_change": 92.0,
    "short_change": -79.0,
-   "close": 187.0,
-   "change_percent": -3.36,
+   "close": 186.0,
+   "change_percent": -0.53,
    "margin_streak_up": 1
   },
   {
@@ -969,7 +969,7 @@
    "margin_change": -150.0,
    "short_change": -71.0,
    "close": 208.0,
-   "change_percent": 9.76,
+   "change_percent": 0.0,
    "margin_streak_up": 0
   },
   {
@@ -981,8 +981,8 @@
    "short_balance": 98.0,
    "margin_change": -18.0,
    "short_change": -46.0,
-   "close": 99.9,
-   "change_percent": -10.0,
+   "close": 97.3,
+   "change_percent": -2.6,
    "margin_streak_up": 0
   },
   {
@@ -994,8 +994,8 @@
    "short_balance": 92.0,
    "margin_change": -521.0,
    "short_change": -41.0,
-   "close": 56.9,
-   "change_percent": 0.53,
+   "close": 56.1,
+   "change_percent": -1.41,
    "margin_streak_up": 0
   },
   {
@@ -1007,8 +1007,8 @@
    "short_balance": 322.0,
    "margin_change": -711.0,
    "short_change": -38.0,
-   "close": 36.55,
-   "change_percent": -3.69,
+   "close": 36.15,
+   "change_percent": -1.09,
    "margin_streak_up": 0
   },
   {
@@ -1020,8 +1020,8 @@
    "short_balance": 5.0,
    "margin_change": 28.0,
    "short_change": -36.0,
-   "close": 25.05,
-   "change_percent": 2.66,
+   "close": 24.65,
+   "change_percent": -1.6,
    "margin_streak_up": 2
   },
   {
@@ -1033,8 +1033,8 @@
    "short_balance": 816.0,
    "margin_change": 401.0,
    "short_change": -29.0,
-   "close": 59.5,
-   "change_percent": -3.57,
+   "close": 59.4,
+   "change_percent": -0.17,
    "margin_streak_up": 2
   },
   {
@@ -1046,8 +1046,8 @@
    "short_balance": 70.0,
    "margin_change": 3.0,
    "short_change": -29.0,
-   "close": 146.0,
-   "change_percent": -3.31,
+   "close": 147.5,
+   "change_percent": 1.03,
    "margin_streak_up": 1
   }
  ],
@@ -1062,7 +1062,7 @@
    "margin_change": 9.0,
    "short_change": 0.0,
    "close": 52.4,
-   "change_percent": -0.38,
+   "change_percent": 0.0,
    "margin_streak_up": 9
   },
   {
@@ -1074,8 +1074,8 @@
    "short_balance": 41.0,
    "margin_change": 13.0,
    "short_change": -17.0,
-   "close": 30.05,
-   "change_percent": -4.6,
+   "close": 29.95,
+   "change_percent": -0.33,
    "margin_streak_up": 9
   },
   {
@@ -1100,8 +1100,8 @@
    "short_balance": 8.0,
    "margin_change": 26.0,
    "short_change": 0.0,
-   "close": 17.65,
-   "change_percent": 0.57,
+   "close": 17.8,
+   "change_percent": 0.85,
    "margin_streak_up": 9
   },
   {
@@ -1113,8 +1113,8 @@
    "short_balance": 3.0,
    "margin_change": 6.0,
    "short_change": 0.0,
-   "close": 80.0,
-   "change_percent": 1.27,
+   "close": 81.9,
+   "change_percent": 2.38,
    "margin_streak_up": 9
   },
   {
@@ -1126,8 +1126,8 @@
    "short_balance": 17.0,
    "margin_change": 6.0,
    "short_change": 2.0,
-   "close": 31.8,
-   "change_percent": -5.92,
+   "close": 31.55,
+   "change_percent": -0.79,
    "margin_streak_up": 8
   },
   {
@@ -1139,8 +1139,8 @@
    "short_balance": 7.0,
    "margin_change": 10.0,
    "short_change": 0.0,
-   "close": 9.44,
-   "change_percent": -0.94,
+   "close": 9.45,
+   "change_percent": 0.11,
    "margin_streak_up": 7
   },
   {
@@ -1152,8 +1152,8 @@
    "short_balance": 69.0,
    "margin_change": 37.0,
    "short_change": -2.0,
-   "close": 266.5,
-   "change_percent": -9.97,
+   "close": 267.5,
+   "change_percent": 0.38,
    "margin_streak_up": 7
   },
   {
@@ -1165,8 +1165,8 @@
    "short_balance": 4256.0,
    "margin_change": 57.0,
    "short_change": -377.0,
-   "close": 59.0,
-   "change_percent": 0.34,
+   "close": 58.4,
+   "change_percent": -1.02,
    "margin_streak_up": 7
   },
   {
@@ -1178,8 +1178,8 @@
    "short_balance": 41.0,
    "margin_change": 32.0,
    "short_change": -15.0,
-   "close": 9.76,
-   "change_percent": -1.61,
+   "close": 9.71,
+   "change_percent": -0.51,
    "margin_streak_up": 6
   },
   {
@@ -1191,8 +1191,8 @@
    "short_balance": 29.0,
    "margin_change": 73.0,
    "short_change": 0.0,
-   "close": 9.15,
-   "change_percent": -1.19,
+   "close": 9.19,
+   "change_percent": 0.44,
    "margin_streak_up": 6
   },
   {
@@ -1204,8 +1204,8 @@
    "short_balance": 5.0,
    "margin_change": 16.0,
    "short_change": 1.0,
-   "close": 30.0,
-   "change_percent": -8.54,
+   "close": 30.95,
+   "change_percent": 3.17,
    "margin_streak_up": 6
   },
   {
@@ -1217,8 +1217,8 @@
    "short_balance": 2.0,
    "margin_change": 8.0,
    "short_change": 1.0,
-   "close": 33.0,
-   "change_percent": -5.44,
+   "close": 33.6,
+   "change_percent": 1.82,
    "margin_streak_up": 6
   },
   {
@@ -1231,7 +1231,7 @@
    "margin_change": 17.0,
    "short_change": 0.0,
    "close": 13.45,
-   "change_percent": -0.37,
+   "change_percent": 0.0,
    "margin_streak_up": 5
   },
   {
@@ -1243,8 +1243,8 @@
    "short_balance": 38.0,
    "margin_change": 7.0,
    "short_change": 0.0,
-   "close": 18.7,
-   "change_percent": -6.27,
+   "close": 18.85,
+   "change_percent": 0.8,
    "margin_streak_up": 5
   },
   {
@@ -1256,8 +1256,8 @@
    "short_balance": 38.0,
    "margin_change": 77.0,
    "short_change": 5.0,
-   "close": 13.25,
-   "change_percent": -0.75,
+   "close": 13.4,
+   "change_percent": 1.13,
    "margin_streak_up": 5
   },
   {
@@ -1282,8 +1282,8 @@
    "short_balance": 1.0,
    "margin_change": 3.0,
    "short_change": 0.0,
-   "close": 79.7,
-   "change_percent": -3.63,
+   "close": 80.0,
+   "change_percent": 0.38,
    "margin_streak_up": 5
   },
   {
@@ -1295,8 +1295,8 @@
    "short_balance": 156.0,
    "margin_change": 22.0,
    "short_change": -127.0,
-   "close": 856.0,
-   "change_percent": 0.71,
+   "close": 830.0,
+   "change_percent": -3.04,
    "margin_streak_up": 5
   },
   {
@@ -1308,8 +1308,8 @@
    "short_balance": 306.0,
    "margin_change": 77.0,
    "short_change": 171.0,
-   "close": 83.7,
-   "change_percent": -4.56,
+   "close": 84.7,
+   "change_percent": 1.19,
    "margin_streak_up": 5
   },
   {
@@ -1322,7 +1322,7 @@
    "margin_change": 66.0,
    "short_change": 0.0,
    "close": 25.0,
-   "change_percent": -0.2,
+   "change_percent": 0.0,
    "margin_streak_up": 5
   },
   {
@@ -1334,8 +1334,8 @@
    "short_balance": 0.0,
    "margin_change": 3.0,
    "short_change": 0.0,
-   "close": 221.5,
-   "change_percent": -0.89,
+   "close": 222.0,
+   "change_percent": 0.23,
    "margin_streak_up": 5
   },
   {
@@ -1347,7 +1347,7 @@
    "short_balance": 294.0,
    "margin_change": 115.0,
    "short_change": -18.0,
-   "close": 23.0,
+   "close": 22.95,
    "change_percent": -0.22,
    "margin_streak_up": 5
   },
@@ -1360,8 +1360,8 @@
    "short_balance": 47.0,
    "margin_change": 22.0,
    "short_change": 1.0,
-   "close": 37.35,
-   "change_percent": -3.24,
+   "close": 37.6,
+   "change_percent": 0.67,
    "margin_streak_up": 5
   },
   {
@@ -1374,7 +1374,7 @@
    "margin_change": 3.0,
    "short_change": 0.0,
    "close": 29.15,
-   "change_percent": -0.34,
+   "change_percent": 0.0,
    "margin_streak_up": 5
   },
   {
@@ -1386,8 +1386,8 @@
    "short_balance": 0.0,
    "margin_change": 14.0,
    "short_change": 0.0,
-   "close": 81.5,
-   "change_percent": -2.74,
+   "close": 84.5,
+   "change_percent": 3.68,
    "margin_streak_up": 5
   },
   {
@@ -1399,8 +1399,8 @@
    "short_balance": 8.0,
    "margin_change": 10.0,
    "short_change": -1.0,
-   "close": 509.0,
-   "change_percent": 3.35,
+   "close": 499.5,
+   "change_percent": -1.87,
    "margin_streak_up": 5
   },
   {
@@ -1412,8 +1412,8 @@
    "short_balance": 0.0,
    "margin_change": 83.0,
    "short_change": 0.0,
-   "close": 38.5,
-   "change_percent": -4.23,
+   "close": 38.55,
+   "change_percent": 0.13,
    "margin_streak_up": 5
   }
  ],
