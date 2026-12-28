@@ -1,9 +1,33 @@
 {
- "generated_at": "2026-12-29T01:42:18+08:00",
+ "generated_at": "2026-12-29T03:26:23+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [],
  "items": [
+  {
+   "title": "日圓貶至7月以來新低　美襲古巴引發避險潮",
+   "link": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 29 Dec 2026 01:44:31 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "投資人消化美軍打擊古巴行動　歐洲股市多小幅收漲",
+   "link": "https://www.cna.com.tw/news/afe/202612290005.aspx",
+   "source": "中央社財經",
+   "published_at": "Tue, 29 Dec 2026 01:37:29 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
+   "link": "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 01:22:26 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
    "link": "https://www.cna.com.tw/news/aopl/202612290002.aspx",
@@ -237,14 +261,6 @@
    "keyword": null
   },
   {
-   "title": "德國西部公寓大樓爆炸倒塌　至少1死4傷",
-   "link": "https://www.cna.com.tw/news/aopl/202612280288.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 28 Dec 2026 20:24:52 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "政府網路攻防演練揪出近400個弱點　資安署揭5大風險",
    "link": "https://www.cna.com.tw/news/afe/202612280287.aspx",
    "source": "中央社財經",
@@ -265,14 +281,6 @@
    "link": "https://www.cna.com.tw/news/afe/202612280283.aspx",
    "source": "中央社財經",
    "published_at": "Mon, 28 Dec 2026 20:13:41 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "古巴總統駁斥美國動武正當性　願避免軍事情勢升級",
-   "link": "https://www.cna.com.tw/news/aopl/202612280282.aspx",
-   "source": "中央社國際",
-   "published_at": "Mon, 28 Dec 2026 20:13:39 +0800",
    "level": null,
    "keyword": null
   },
@@ -357,26 +365,10 @@
    "keyword": null
   },
   {
-   "title": "VASP合規名單少1家　跨鏈科技遭廢止洗錢防制登記",
-   "link": "https://www.cna.com.tw/news/afe/202612280262.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 28 Dec 2026 19:13:56 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "國軍高階將領履新　顧立雄勉訓練是部隊核心任務",
    "link": "https://www.cna.com.tw/news/aipl/202612280260.aspx",
    "source": "中央社政治",
    "published_at": "Mon, 28 Dec 2026 19:09:52 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "國銀新南向放款　2026年前11月大增6632億創史上新高",
-   "link": "https://www.cna.com.tw/news/afe/202612280257.aspx",
-   "source": "中央社財經",
-   "published_at": "Mon, 28 Dec 2026 19:05:46 +0800",
    "level": null,
    "keyword": null
   },
@@ -481,6 +473,14 @@
    "link": "https://www.cna.com.tw/news/acn/202612280147.aspx",
    "source": "中央社兩岸",
    "published_at": "Mon, 28 Dec 2026 15:24:48 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "嘉義縣立委補選　蔡易餘、陳冠廷籲民進黨徵召翁章梁",
+   "link": "https://www.cna.com.tw/news/aipl/202612280139.aspx",
+   "source": "中央社政治",
+   "published_at": "Mon, 28 Dec 2026 14:58:30 +0800",
    "level": null,
    "keyword": null
   }
