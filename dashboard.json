@@ -2123,20 +2123,20 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-28T12:00:50+08:00",
+    "updated_at": "2026-12-28T12:30:45+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
         "symbol": "006204",
         "name": "豐臺灣",
-        "price": 191.05,
-        "change_pct": 0.87
+        "price": 191.4,
+        "change_pct": 0.18
       },
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 89.15,
-        "change_pct": -0.11
+        "price": 89.25,
+        "change_pct": 0.0
       },
       {
         "symbol": "2330",
@@ -2150,8 +2150,8 @@
       {
         "symbol": "8431",
         "name": "匯鑽科",
-        "price": 46.65,
-        "change_pct": 6.26,
+        "price": 47.0,
+        "change_pct": 7.06,
         "support": "41.35",
         "stop": "40.1",
         "take_profit": "44.85",
@@ -2160,8 +2160,8 @@
       {
         "symbol": "4510",
         "name": "高鋒",
-        "price": 44.1,
-        "change_pct": 7.43,
+        "price": 42.7,
+        "change_pct": 4.02,
         "support": "40.2",
         "stop": "39",
         "take_profit": "41.8",
@@ -2170,8 +2170,8 @@
       {
         "symbol": "4763",
         "name": "材料*-KY",
-        "price": 34.5,
-        "change_pct": -1.0,
+        "price": 34.4,
+        "change_pct": -1.29,
         "support": "33.05",
         "stop": "32.05",
         "take_profit": "35.45",
@@ -2180,8 +2180,8 @@
       {
         "symbol": "9945",
         "name": "潤泰新",
-        "price": 26.25,
-        "change_pct": 0.0,
+        "price": 26.3,
+        "change_pct": 0.19,
         "support": "25.7",
         "stop": "24.9",
         "take_profit": "26.35",
@@ -2190,8 +2190,8 @@
       {
         "symbol": "6669",
         "name": "緯穎",
-        "price": 1590.0,
-        "change_pct": -3.05,
+        "price": 1575.0,
+        "change_pct": -3.96,
         "support": "1,625",
         "stop": "1,575",
         "take_profit": "1,715",
@@ -2200,8 +2200,8 @@
       {
         "symbol": "6890",
         "name": "來億-KY",
-        "price": 119.0,
-        "change_pct": 0.85,
+        "price": 120.5,
+        "change_pct": 2.12,
         "support": "115.5",
         "stop": "112",
         "take_profit": "123",
@@ -2210,8 +2210,8 @@
       {
         "symbol": "6465",
         "name": "威潤",
-        "price": 39.15,
-        "change_pct": -3.81,
+        "price": 39.5,
+        "change_pct": -2.95,
         "support": "39.6",
         "stop": "38.4",
         "take_profit": "41.35",
@@ -2220,8 +2220,8 @@
       {
         "symbol": "9958",
         "name": "世紀鋼",
-        "price": 61.5,
-        "change_pct": -4.35,
+        "price": 61.7,
+        "change_pct": -4.04,
         "support": "62.2",
         "stop": "60.3",
         "take_profit": "65.3",
@@ -2240,8 +2240,8 @@
       {
         "symbol": "3028",
         "name": "增你強",
-        "price": 52.6,
-        "change_pct": 0.19,
+        "price": 53.1,
+        "change_pct": 1.14,
         "support": "51.7",
         "stop": "50.1",
         "take_profit": "53.3",
@@ -2260,8 +2260,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.46,
-        "change_pct": -0.15,
+        "price": 13.47,
+        "change_pct": -0.07,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2270,8 +2270,8 @@
       {
         "symbol": "009819",
         "name": "中信數據及電力",
-        "price": 9.73,
-        "change_pct": -0.31,
+        "price": 9.74,
+        "change_pct": -0.2,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2290,8 +2290,8 @@
       {
         "symbol": "00757",
         "name": "統一FANG+",
-        "price": 138.8,
-        "change_pct": -0.07,
+        "price": 138.7,
+        "change_pct": -0.14,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2300,7 +2300,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 0.5,
+      "score_pct": 0.38,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
