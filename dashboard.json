@@ -2123,7 +2123,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-28T10:30:41+08:00",
+    "updated_at": "2026-12-28T11:30:42+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -2135,14 +2135,14 @@
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 88.65,
-        "change_pct": -0.67
+        "price": 89.1,
+        "change_pct": -0.17
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2110.0,
-        "change_pct": -0.71
+        "price": 2130.0,
+        "change_pct": 0.24
       }
     ],
     "overnight": [],
@@ -2150,8 +2150,8 @@
       {
         "symbol": "8431",
         "name": "匯鑽科",
-        "price": 45.9,
-        "change_pct": 4.56,
+        "price": 47.05,
+        "change_pct": 7.18,
         "support": "41.35",
         "stop": "40.1",
         "take_profit": "44.85",
@@ -2160,8 +2160,8 @@
       {
         "symbol": "4510",
         "name": "高鋒",
-        "price": 43.1,
-        "change_pct": 4.99,
+        "price": 43.85,
+        "change_pct": 6.82,
         "support": "40.2",
         "stop": "39",
         "take_profit": "41.8",
@@ -2170,8 +2170,8 @@
       {
         "symbol": "4763",
         "name": "材料*-KY",
-        "price": 34.15,
-        "change_pct": -2.01,
+        "price": 34.4,
+        "change_pct": -1.29,
         "support": "33.05",
         "stop": "32.05",
         "take_profit": "35.45",
@@ -2180,8 +2180,8 @@
       {
         "symbol": "9945",
         "name": "潤泰新",
-        "price": 26.05,
-        "change_pct": -0.76,
+        "price": 26.3,
+        "change_pct": 0.19,
         "support": "25.7",
         "stop": "24.9",
         "take_profit": "26.35",
@@ -2190,8 +2190,8 @@
       {
         "symbol": "6669",
         "name": "緯穎",
-        "price": 1590.0,
-        "change_pct": -3.05,
+        "price": 1595.0,
+        "change_pct": -2.74,
         "support": "1,625",
         "stop": "1,575",
         "take_profit": "1,715",
@@ -2200,8 +2200,8 @@
       {
         "symbol": "6890",
         "name": "來億-KY",
-        "price": 120.0,
-        "change_pct": 1.69,
+        "price": 117.5,
+        "change_pct": -0.42,
         "support": "115.5",
         "stop": "112",
         "take_profit": "123",
@@ -2210,8 +2210,8 @@
       {
         "symbol": "6465",
         "name": "威潤",
-        "price": 39.15,
-        "change_pct": -3.81,
+        "price": 39.35,
+        "change_pct": -3.32,
         "support": "39.6",
         "stop": "38.4",
         "take_profit": "41.35",
@@ -2220,8 +2220,8 @@
       {
         "symbol": "9958",
         "name": "世紀鋼",
-        "price": 61.6,
-        "change_pct": -4.2,
+        "price": 61.5,
+        "change_pct": -4.35,
         "support": "62.2",
         "stop": "60.3",
         "take_profit": "65.3",
@@ -2240,8 +2240,8 @@
       {
         "symbol": "3028",
         "name": "增你強",
-        "price": 52.1,
-        "change_pct": -0.76,
+        "price": 52.2,
+        "change_pct": -0.57,
         "support": "51.7",
         "stop": "50.1",
         "take_profit": "53.3",
@@ -2250,8 +2250,8 @@
       {
         "symbol": "00965",
         "name": "元大航太防衛科技",
-        "price": 24.59,
-        "change_pct": -0.28,
+        "price": 24.63,
+        "change_pct": -0.12,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2260,8 +2260,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.44,
-        "change_pct": -0.3,
+        "price": 13.45,
+        "change_pct": -0.22,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2270,8 +2270,8 @@
       {
         "symbol": "009819",
         "name": "中信數據及電力",
-        "price": 9.71,
-        "change_pct": -0.51,
+        "price": 9.73,
+        "change_pct": -0.31,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2280,8 +2280,8 @@
       {
         "symbol": "00997A",
         "name": "主動群益美國增長",
-        "price": 9.4,
-        "change_pct": -0.53,
+        "price": 9.41,
+        "change_pct": -0.42,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2290,8 +2290,8 @@
       {
         "symbol": "00757",
         "name": "統一FANG+",
-        "price": 138.6,
-        "change_pct": -0.22,
+        "price": 138.65,
+        "change_pct": -0.18,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2299,8 +2299,8 @@
       }
     ],
     "very_short": {
-      "stance": "中性",
-      "score_pct": 0.03,
+      "stance": "偏多",
+      "score_pct": 0.46,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
