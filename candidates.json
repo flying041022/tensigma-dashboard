@@ -1,409 +1,489 @@
 {
  "version": 1,
- "as_of": "2026-12-28",
- "generated_at": "2026-12-29T07:32:47+08:00",
+ "as_of": "2026-12-29",
+ "generated_at": "2026-12-30T04:59:03+08:00",
  "source_space": "winwinwin 公開版排程",
  "note": "公開市場訊號候選池，僅供 TenSigma 觀察評分與回測記錄，非推薦、非投資建議",
  "candidates": [
   {
-   "code": "1711",
-   "name": "永光",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 9 日，今日增 58 張",
-   "strength": 0.95,
-   "as_of": "2026-12-28"
-  },
-  {
    "code": "3094",
    "name": "聯傑",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 9 日，今日增 4 張",
+   "signal": "融資連續增加 9 日，今日增 28 張",
    "strength": 0.95,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
    "code": "4994",
    "name": "傳奇",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 9 日，今日增 7 張",
+   "signal": "融資連續增加 9 日，今日增 4 張",
    "strength": 0.95,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
    "code": "2515",
    "name": "中工",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 7 日，今日增 77 張",
-   "strength": 0.85,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "2106",
-   "name": "建大",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 1 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "2109",
-   "name": "華豐",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 5 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 8 日，今日增 84 張",
+   "strength": 0.9,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2379",
    "name": "瑞昱",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 371 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 84 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2476",
    "name": "鉅祥",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 33 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 93 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2633",
    "name": "台灣高鐵",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 50 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 70 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2727",
    "name": "王品",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 1 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 2 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2801",
    "name": "彰銀",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 120 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "3059",
-   "name": "華晶科",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 61 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "6794",
-   "name": "向榮生技",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 6 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 258 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "8070",
    "name": "長華*",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 6 日，今日增 79 張",
-   "strength": 0.8,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "2115",
-   "name": "六暉-KY",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 1 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "2303",
-   "name": "聯電",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 176 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "2365",
-   "name": "昆盈",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 318 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 7 日，今日增 128 張",
+   "strength": 0.85,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2427",
    "name": "三商電",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 11 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 155 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2440",
    "name": "太空梭",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 4 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 22 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2905",
    "name": "三商",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 1052 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 42 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "3003",
    "name": "健和興",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 11 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 11 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "3056",
    "name": "富華新",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 173 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "3380",
-   "name": "明泰",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 620 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "4562",
-   "name": "穎漢",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 106 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 82 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "4576",
    "name": "大銀微系統",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 102 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "6215",
-   "name": "和椿",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 237 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
-  },
-  {
-   "code": "6933",
-   "name": "AMAX-KY",
-   "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 10 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 461 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
    "code": "8105",
    "name": "凌巨",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 58 張",
-   "strength": 0.75,
-   "as_of": "2026-12-28"
+   "signal": "融資連續增加 6 日，今日增 2 張",
+   "strength": 0.8,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "9910",
-   "name": "豐泰",
+   "code": "1717",
+   "name": "長興",
    "source": "margin_streak_5d",
-   "signal": "融資連續增加 5 日，今日增 94 張",
+   "signal": "融資連續增加 5 日，今日增 21 張",
    "strength": 0.75,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "4540",
-   "name": "全球傳動",
-   "source": "margin_top20",
-   "signal": "融資單日增加 2094 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2009",
+   "name": "第一銅",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 13 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2105",
-   "name": "正新",
-   "source": "margin_top20",
-   "signal": "融資單日增加 1429 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2025",
+   "name": "千興",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 16 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "3715",
-   "name": "定穎投控",
-   "source": "margin_top20",
-   "signal": "融資單日增加 1053 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2049",
+   "name": "上銀",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 276 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2905",
-   "name": "三商",
-   "source": "margin_top20",
-   "signal": "融資單日增加 1052 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2104",
+   "name": "國際中橡",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 20 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2359",
-   "name": "所羅門",
-   "source": "margin_top20",
-   "signal": "融資單日增加 708 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2231",
+   "name": "為升",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 8 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "1101",
-   "name": "台泥",
-   "source": "margin_top20",
-   "signal": "融資單日增加 665 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2347",
+   "name": "聯強",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 48 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2891",
-   "name": "中信金",
-   "source": "margin_top20",
-   "signal": "融資單日增加 654 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2397",
+   "name": "友通",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 16 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "3380",
-   "name": "明泰",
-   "source": "margin_top20",
-   "signal": "融資單日增加 620 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2493",
+   "name": "揚博",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 17 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "1314",
-   "name": "中石化",
-   "source": "margin_top20",
-   "signal": "融資單日增加 575 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2514",
+   "name": "龍邦",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 3 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2880",
-   "name": "華南金",
-   "source": "margin_top20",
-   "signal": "融資單日增加 508 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2601",
+   "name": "益航",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 45 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2890",
-   "name": "永豐金",
-   "source": "margin_top20",
-   "signal": "融資單日增加 475 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "2610",
+   "name": "華航",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 460 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "3019",
-   "name": "亞光",
-   "source": "margin_top20",
-   "signal": "融資單日增加 463 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "3092",
+   "name": "鴻碩",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 2 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "1597",
-   "name": "直得",
-   "source": "margin_top20",
-   "signal": "融資單日增加 450 張（前20）",
-   "strength": 0.6,
-   "as_of": "2026-12-28"
+   "code": "3543",
+   "name": "州巧",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 2 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2845",
-   "name": "遠東銀",
+   "code": "3714",
+   "name": "富采",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 31 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4108",
+   "name": "懷特",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 174 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4426",
+   "name": "利勤",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 1 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4555",
+   "name": "氣立",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 39 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4763",
+   "name": "材料*-KY",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 90 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "5269",
+   "name": "祥碩",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 37 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "6757",
+   "name": "台灣虎航",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 5 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "6831",
+   "name": "邁科",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 10 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "7730",
+   "name": "暉盛-創",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 4 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "9906",
+   "name": "欣巴巴",
+   "source": "margin_streak_5d",
+   "signal": "融資連續增加 5 日，今日增 1 張",
+   "strength": 0.75,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "1536",
+   "name": "和大",
    "source": "margin_top20",
-   "signal": "融資單日增加 441 張（前20）",
+   "signal": "融資單日增加 1217 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "6213",
+   "name": "聯茂",
+   "source": "margin_top20",
+   "signal": "融資單日增加 1188 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "2471",
+   "name": "資通",
+   "source": "margin_top20",
+   "signal": "融資單日增加 1044 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4958",
+   "name": "臻鼎-KY",
+   "source": "margin_top20",
+   "signal": "融資單日增加 1017 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "2464",
+   "name": "盟立",
+   "source": "margin_top20",
+   "signal": "融資單日增加 937 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "9945",
+   "name": "潤泰新",
+   "source": "margin_top20",
+   "signal": "融資單日增加 921 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
   },
   {
    "code": "3311",
    "name": "閎暉",
    "source": "margin_top20",
-   "signal": "融資單日增加 434 張（前20）",
+   "signal": "融資單日增加 830 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "9935",
-   "name": "慶豐富",
+   "code": "6416",
+   "name": "瑞祺電通",
    "source": "margin_top20",
-   "signal": "融資單日增加 409 張（前20）",
+   "signal": "融資單日增加 750 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "3022",
+   "name": "威強電",
+   "source": "margin_top20",
+   "signal": "融資單日增加 744 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "3704",
+   "name": "合勤控",
+   "source": "margin_top20",
+   "signal": "融資單日增加 694 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "1802",
+   "name": "台玻",
+   "source": "margin_top20",
+   "signal": "融資單日增加 659 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "6166",
+   "name": "凌華",
+   "source": "margin_top20",
+   "signal": "融資單日增加 571 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "4576",
+   "name": "大銀微系統",
+   "source": "margin_top20",
+   "signal": "融資單日增加 461 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
   },
   {
    "code": "2610",
    "name": "華航",
    "source": "margin_top20",
-   "signal": "融資單日增加 401 張（前20）",
+   "signal": "融資單日增加 460 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2379",
-   "name": "瑞昱",
+   "code": "3016",
+   "name": "嘉晶",
    "source": "margin_top20",
-   "signal": "融資單日增加 371 張（前20）",
+   "signal": "融資單日增加 448 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2886",
-   "name": "兆豐金",
+   "code": "2903",
+   "name": "遠百",
    "source": "margin_top20",
-   "signal": "融資單日增加 355 張（前20）",
+   "signal": "融資單日增加 415 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "2365",
-   "name": "昆盈",
+   "code": "1303",
+   "name": "南亞",
    "source": "margin_top20",
-   "signal": "融資單日增加 318 張（前20）",
+   "signal": "融資單日增加 398 張（前20）",
    "strength": 0.6,
-   "as_of": "2026-12-28"
+   "as_of": "2026-12-29"
   },
   {
-   "code": "00885",
-   "name": "富邦越南",
-   "source": "etf_premium",
-   "signal": "ETF 折溢價 +2.49%",
-   "strength": 0.5,
-   "as_of": "2026-12-28"
+   "code": "1605",
+   "name": "華新",
+   "source": "margin_top20",
+   "signal": "融資單日增加 366 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "1102",
+   "name": "亞泥",
+   "source": "margin_top20",
+   "signal": "融資單日增加 311 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
+  },
+  {
+   "code": "8422",
+   "name": "可寧衛*",
+   "source": "margin_top20",
+   "signal": "融資單日增加 293 張（前20）",
+   "strength": 0.6,
+   "as_of": "2026-12-29"
   }
  ]
 }
