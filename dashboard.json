@@ -2111,26 +2111,26 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-29T09:30:44+08:00",
+    "updated_at": "2026-12-29T10:00:51+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
         "symbol": "006204",
         "name": "豐臺灣",
-        "price": 192.2,
-        "change_pct": 0.68
+        "price": 193.7,
+        "change_pct": 1.47
       },
       {
         "symbol": "0050",
         "name": "元大台灣50",
-        "price": 89.9,
-        "change_pct": 1.24
+        "price": 90.05,
+        "change_pct": 1.41
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "price": 2135.0,
-        "change_pct": 0.47
+        "price": 2130.0,
+        "change_pct": 0.24
       }
     ],
     "overnight": [],
@@ -2148,8 +2148,8 @@
       {
         "symbol": "3680",
         "name": "家登",
-        "price": 439.5,
-        "change_pct": 5.14,
+        "price": 435.5,
+        "change_pct": 4.19,
         "support": "383",
         "stop": "371.5",
         "take_profit": "432.5",
@@ -2158,8 +2158,8 @@
       {
         "symbol": "6902",
         "name": "GOGOLOOK",
-        "price": 154.0,
-        "change_pct": 5.12,
+        "price": 153.5,
+        "change_pct": 4.78,
         "support": "137",
         "stop": "133",
         "take_profit": "149",
@@ -2168,8 +2168,8 @@
       {
         "symbol": "7777",
         "name": "能率亞洲",
-        "price": 33.0,
-        "change_pct": 3.77,
+        "price": 32.7,
+        "change_pct": 2.83,
         "support": "30.15",
         "stop": "29.25",
         "take_profit": "32.35",
@@ -2178,8 +2178,8 @@
       {
         "symbol": "6584",
         "name": "南俊國際",
-        "price": 301.5,
-        "change_pct": -4.13,
+        "price": 311.0,
+        "change_pct": -1.11,
         "support": "286.5",
         "stop": "278",
         "take_profit": "331.5",
@@ -2188,18 +2188,18 @@
       {
         "symbol": "3311",
         "name": "閎暉",
-        "price": 37.7,
-        "change_pct": -1.31,
+        "price": 40.1,
+        "change_pct": 4.97,
         "support": "35.7",
         "stop": "34.6",
         "take_profit": "39.6",
-        "position": "支撐之上"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "1597",
         "name": "直得",
-        "price": 137.0,
-        "change_pct": 3.4,
+        "price": 132.0,
+        "change_pct": -0.38,
         "support": "127.5",
         "stop": "124",
         "take_profit": "137.5",
@@ -2208,28 +2208,28 @@
       {
         "symbol": "2033",
         "name": "佳大",
-        "price": 79.5,
-        "change_pct": 1.79,
+        "price": 84.9,
+        "change_pct": 8.71,
         "support": "70.6",
         "stop": "68.5",
         "take_profit": "80.7",
-        "position": "支撐之上"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "4938",
         "name": "和碩",
-        "price": 90.5,
-        "change_pct": 0.67,
+        "price": 92.8,
+        "change_pct": 3.23,
         "support": "85.1",
         "stop": "82.5",
         "take_profit": "92.3",
-        "position": "支撐之上"
+        "position": "已到／超過停利"
       },
       {
         "symbol": "7610",
         "name": "聯友金屬-創",
-        "price": 822.0,
-        "change_pct": 0.49,
+        "price": 830.0,
+        "change_pct": 1.47,
         "support": "783",
         "stop": "759",
         "take_profit": "853",
@@ -2248,8 +2248,8 @@
       {
         "symbol": "00965",
         "name": "元大航太防衛科技",
-        "price": 24.72,
-        "change_pct": 0.61,
+        "price": 24.74,
+        "change_pct": 0.69,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2258,8 +2258,8 @@
       {
         "symbol": "009821",
         "name": "野村稀土關鍵資源",
-        "price": 11.27,
-        "change_pct": 0.18,
+        "price": 11.28,
+        "change_pct": 0.27,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2268,8 +2268,8 @@
       {
         "symbol": "00757",
         "name": "統一FANG+",
-        "price": 138.6,
-        "change_pct": 0.11,
+        "price": 138.5,
+        "change_pct": 0.04,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2278,8 +2278,8 @@
       {
         "symbol": "00983A",
         "name": "主動中信ARK創新",
-        "price": 11.65,
-        "change_pct": -0.6,
+        "price": 11.64,
+        "change_pct": -0.17,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2288,7 +2288,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 0.95,
+      "score_pct": 1.47,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
