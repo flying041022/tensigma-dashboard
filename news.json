@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:45:28+08:00",
+ "generated_at": "2026-12-30T00:47:06+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -22,6 +22,62 @@
  ],
  "items": [
   {
+   "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
+   "link": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 23:47:07 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情",
+   "link": "https://www.cna.com.tw/news/aopl/202612290345.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 23:14:00 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "英相柏南遭跨黨派施壓後　稱英國無法支持美國打擊古巴",
+   "link": "https://www.cna.com.tw/news/aopl/202612290344.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 23:05:58 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
+   "link": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 23:00:56 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中國穩股市  國資委將指導央企加大股票回購增持力度",
+   "link": "https://www.cna.com.tw/news/acn/202612290342.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Tue, 29 Dec 2026 22:52:51 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中國2027年以舊換新不再補貼冰箱手機  新增家庭清潔機器人",
+   "link": "https://www.cna.com.tw/news/acn/202612290341.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Tue, 29 Dec 2026 22:52:49 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "大馬民間團體集會聲援古巴　外交部譴責美國軍事攻擊",
+   "link": "https://www.cna.com.tw/news/aopl/202612290340.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 22:43:47 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "國泰金2027年徵才聚焦3領域　儲備幹部招76人",
    "link": "https://www.cna.com.tw/news/afe/202612290339.aspx",
    "source": "中央社財經",
@@ -34,6 +90,14 @@
    "link": "https://www.cna.com.tw/news/afe/202612290338.aspx",
    "source": "中央社財經",
    "published_at": "Tue, 29 Dec 2026 22:32:42 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+   "link": "https://www.cna.com.tw/news/aopl/202612290337.aspx",
+   "source": "中央社國際",
+   "published_at": "Tue, 29 Dec 2026 22:30:40 +0800",
    "level": null,
    "keyword": null
   },
@@ -334,22 +398,6 @@
    "keyword": null
   },
   {
-   "title": "從下令到轟炸　美軍空襲古巴關鍵32分鐘",
-   "link": "https://www.cna.com.tw/news/aopl/202612290286.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 18:54:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "11歲男童成蒙古國藏傳佛教領袖　恐觸動北京敏感神經",
-   "link": "https://www.cna.com.tw/news/aopl/202612290282.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 18:41:36 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "卓榮泰：食安無從打折　強化農產品農藥殘留源頭管理",
    "link": "https://www.cna.com.tw/news/aipl/202612290279.aspx",
    "source": "中央社政治",
@@ -362,14 +410,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612290272.aspx",
    "source": "中央社政治",
    "published_at": "Tue, 29 Dec 2026 18:19:14 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "韓國出入境網站遭攻擊　近40萬筆外國人個資外洩",
-   "link": "https://www.cna.com.tw/news/aopl/202612290269.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 18:15:08 +0800",
    "level": null,
    "keyword": null
   },
@@ -398,22 +438,6 @@
    "keyword": null
   },
   {
-   "title": "美國軍事打擊古巴　英外相稱英國政府「無法支持」",
-   "link": "https://www.cna.com.tw/news/aopl/202612290262.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 17:59:53 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "黃仁勳夫婦捐出93.3萬股輝達股票　價值約41.5億元",
-   "link": "https://www.cna.com.tw/news/aopl/202612290258.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 17:53:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "前港議員李文浩：台警方示警跨國鎮壓風險　將續發聲",
    "link": "https://www.cna.com.tw/news/acn/202612290250.aspx",
    "source": "中央社政治",
@@ -426,14 +450,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612290244.aspx",
    "source": "中央社政治",
    "published_at": "Tue, 29 Dec 2026 17:15:13 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美軍空襲古巴　北韓前外交官：恐加深平壤對華府不信任",
-   "link": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
-   "source": "中央社國際",
-   "published_at": "Tue, 29 Dec 2026 17:08:54 +0800",
    "level": null,
    "keyword": null
   },
@@ -482,22 +498,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612290152.aspx",
    "source": "中央社政治",
    "published_at": "Tue, 29 Dec 2026 14:22:57 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中芯國際聯合創辦人：中國晶片製造與台積電差距擴大至5、6年",
-   "link": "https://www.cna.com.tw/news/ait/202612290143.aspx",
-   "source": "中央社科技",
-   "published_at": "Tue, 29 Dec 2026 14:11:38 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "白宮指北京利用古巴為據點　監控美國敏感軍事通信和活動",
-   "link": "https://www.cna.com.tw/news/acn/202612290141.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Tue, 29 Dec 2026 14:07:34 +0800",
    "level": null,
    "keyword": null
   }
