@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:02:45+08:00",
+ "generated_at": "2026-12-31T00:30:11+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -14,10 +14,34 @@
  ],
  "items": [
   {
+   "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
+   "link": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
+   "source": "中央社國際",
+   "published_at": "Wed, 30 Dec 2026 23:06:11 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "開雲執行長據報嘲諷客戶　稱花大錢買精品「有毛病」",
+   "link": "https://www.cna.com.tw/news/aopl/202612300321.aspx",
+   "source": "中央社財經",
+   "published_at": "Wed, 30 Dec 2026 22:50:03 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
    "title": "AI股回穩　美股標普500、那指開高",
    "link": "https://www.cna.com.tw/news/afe/202612300320.aspx",
    "source": "中央社財經",
    "published_at": "Wed, 30 Dec 2026 22:44:01 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
+   "link": "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+   "source": "中央社國際",
+   "published_at": "Wed, 30 Dec 2026 22:29:58 +0800",
    "level": null,
    "keyword": null
   },
@@ -374,14 +398,6 @@
    "keyword": null
   },
   {
-   "title": "市場氣氛大致正面迎接2026年底　亞股收盤漲多跌少",
-   "link": "https://www.cna.com.tw/news/afe/202612300250.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 30 Dec 2026 17:50:23 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "立委補選　劉方慈稱可立即上工、蘇治芬允一年後交棒",
    "link": "https://www.cna.com.tw/news/aipl/202612300248.aspx",
    "source": "中央社政治",
@@ -474,22 +490,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612300209.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 30 Dec 2026 16:44:54 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "徵召劉方慈等7人補選立委　賴清德：勝選是唯一目標",
-   "link": "https://www.cna.com.tw/news/aipl/202612300203.aspx",
-   "source": "中央社政治",
-   "published_at": "Wed, 30 Dec 2026 16:25:41 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "MyData資安事件　內政部：個資外洩民眾可變更身分證字號",
-   "link": "https://www.cna.com.tw/news/aipl/202612300198.aspx",
-   "source": "中央社政治",
-   "published_at": "Wed, 30 Dec 2026 16:16:30 +0800",
    "level": null,
    "keyword": null
   }
