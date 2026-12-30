@@ -1,8 +1,16 @@
 {
- "generated_at": "2026-12-31T00:30:11+08:00",
+ "generated_at": "2026-12-31T04:27:24+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
+  {
+   "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+   "link": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 00:22:23 +0800",
+   "level": "major",
+   "keyword": "戰爭"
+  },
   {
    "title": "美媒：美軍打擊加經濟制裁  中國對古巴的能源支持可能難再續",
    "link": "https://www.cna.com.tw/news/aopl/202612300179.aspx",
@@ -13,6 +21,54 @@
   }
  ],
  "items": [
+  {
+   "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+   "link": "https://www.cna.com.tw/news/aopl/202612310009.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 02:56:38 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
+   "link": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 02:55:36 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "市場關注美國利率走向　歐股收高",
+   "link": "https://www.cna.com.tw/news/afe/202612310006.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 01:42:31 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
+   "link": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 01:32:29 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+   "link": "https://www.cna.com.tw/news/aopl/202612310004.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 01:01:26 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+   "link": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 00:22:23 +0800",
+   "level": "major",
+   "keyword": "戰爭"
+  },
   {
    "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
    "link": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
@@ -368,16 +424,8 @@
   {
    "title": "SK海力士砸69億美元採購艾司摩爾DUV設備　2年內分批交付",
    "link": "https://www.cna.com.tw/news/aopl/202612300258.aspx",
-   "source": "中央社財經",
+   "source": "中央社國際",
    "published_at": "Wed, 30 Dec 2026 18:03:40 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "電信三雄備戰跨年　擴充基地台結合AI調度",
-   "link": "https://www.cna.com.tw/news/ahel/202612300257.aspx",
-   "source": "中央社財經",
-   "published_at": "Wed, 30 Dec 2026 18:01:38 +0800",
    "level": null,
    "keyword": null
   },
@@ -386,14 +434,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202612300255.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 30 Dec 2026 17:58:34 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "印尼否認轉出口輝達晶片　擬強化資料中心監管",
-   "link": "https://www.cna.com.tw/news/aopl/202612300253.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 17:57:30 +0800",
    "level": null,
    "keyword": null
   },
@@ -414,34 +454,10 @@
    "keyword": null
   },
   {
-   "title": "金融時報揭中國公司非法交易輝達晶片兼拓合法業務　與科技業關係複雜",
-   "link": "https://www.cna.com.tw/news/aopl/202612300241.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 17:25:04 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "交通部擬專案調查台鐵柳營站出軌　卓榮泰支持盼釐清原因",
    "link": "https://www.cna.com.tw/news/aipl/202612300228.aspx",
    "source": "中央社政治",
    "published_at": "Wed, 30 Dec 2026 17:20:37 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "泰國政府將自推電商平台　盼緩解中小企業營運壓力",
-   "link": "https://www.cna.com.tw/news/aopl/202612300227.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 17:17:34 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
-   "link": "https://www.cna.com.tw/news/aopl/202612300225.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 17:12:30 +0800",
    "level": null,
    "keyword": null
   },
@@ -466,14 +482,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612300219.aspx",
    "source": "中央社兩岸",
    "published_at": "Wed, 30 Dec 2026 17:01:15 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日經指數歲末收盤首度突破6萬點　全年漲幅創高",
-   "link": "https://www.cna.com.tw/news/aopl/202612300216.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 16:54:09 +0800",
    "level": null,
    "keyword": null
   },
