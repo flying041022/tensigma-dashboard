@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:14:35+08:00",
+ "generated_at": "2027-01-01T00:45:20+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -18,17 +18,17 @@
    "published_at": "Thu, 31 Dec 2026 11:01:40 +0800",
    "level": "major",
    "keyword": "制裁"
-  },
-  {
-   "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
-   "link": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 00:22:23 +0800",
-   "level": "major",
-   "keyword": "戰爭"
   }
  ],
  "items": [
+  {
+   "title": "數十年來最強降雪釀災　印控克什米爾山村雪崩至少65死",
+   "link": "https://www.cna.com.tw/news/aopl/202612310317.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 23:19:59 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "美國股市2026年最後交易日　三大指數開盤走低",
    "link": "https://www.cna.com.tw/news/afe/202612310316.aspx",
@@ -498,14 +498,6 @@
    "link": "https://www.cna.com.tw/news/aopl/202612310186.aspx",
    "source": "中央社國際",
    "published_at": "Thu, 31 Dec 2026 15:42:06 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "從難民營走進德國國會　黃台仰為香港民主人權發聲【專訪】",
-   "link": "https://www.cna.com.tw/news/aopl/202612310185.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 15:41:04 +0800",
    "level": null,
    "keyword": null
   }
