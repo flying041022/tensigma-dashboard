@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T15:14:44+08:00",
+ "generated_at": "2026-12-31T20:41:08+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
   {
    "title": "經貿關係回暖  中國對加拿大部分農漁產品取消加徵關稅2年",
    "link": "https://www.cna.com.tw/news/acn/202612310138.aspx",
-   "source": "中央社財經",
+   "source": "中央社兩岸",
    "published_at": "Thu, 31 Dec 2026 13:50:23 +0800",
    "level": "major",
    "keyword": "關稅"
@@ -26,494 +26,486 @@
    "published_at": "Thu, 31 Dec 2026 00:22:23 +0800",
    "level": "major",
    "keyword": "戰爭"
-  },
-  {
-   "title": "美媒：美軍打擊加經濟制裁  中國對古巴的能源支持可能難再續",
-   "link": "https://www.cna.com.tw/news/aopl/202612300179.aspx",
-   "source": "中央社國際",
-   "published_at": "Wed, 30 Dec 2026 15:36:50 +0800",
-   "level": "major",
-   "keyword": "制裁"
   }
  ],
  "items": [
   {
-   "title": "台達電創辦人鄭崇華辭世　享壽92歲",
-   "link": "https://www.cna.com.tw/news/afe/202612310156.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 14:27:02 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "印尼爪哇島外海強震建築受損　峇里島有感",
-   "link": "https://www.cna.com.tw/news/aopl/202612310154.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 14:23:58 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台股全年大漲9871點連3年漲點創高　連4年漲幅逾2成",
-   "link": "https://www.cna.com.tw/news/afe/202612310151.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 14:20:51 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中國公務船頻在釣魚台鄰接區現蹤　航行天數創新高",
-   "link": "https://www.cna.com.tw/news/aopl/202612310150.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 14:17:49 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "川普簽法案 美將禁止中國汽車進口至少到2042年",
-   "link": "https://www.cna.com.tw/news/aopl/202612310149.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 14:17:47 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "印尼能源補貼支出暴增　政府檢討燃油價格",
-   "link": "https://www.cna.com.tw/news/aopl/202612310146.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 14:08:40 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "1月電子期金融期齊跌",
-   "link": "https://www.cna.com.tw/news/afe/202612310143.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 14:05:34 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "1月台股期指跌320點",
-   "link": "https://www.cna.com.tw/news/afe/202612310142.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 14:01:32 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台股跌240.64點",
-   "link": "https://www.cna.com.tw/news/afe/202612310139.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 13:53:25 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "經貿關係回暖  中國對加拿大部分農漁產品取消加徵關稅2年",
-   "link": "https://www.cna.com.tw/news/acn/202612310138.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 13:50:23 +0800",
-   "level": "major",
-   "keyword": "關稅"
-  },
-  {
-   "title": "台泥：張安平明年續任董事長　將在台建置AI算力中心",
-   "link": "https://www.cna.com.tw/news/afe/202612310137.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 13:49:21 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台股封關日下跌240點收38835點　全年大漲近萬點創紀錄",
-   "link": "https://www.cna.com.tw/news/afe/202612310136.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 13:47:19 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "戰火、AI威脅與氣候災難交織　全球告別動盪2026年",
-   "link": "https://www.cna.com.tw/news/aopl/202612310135.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 13:47:17 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "改善內科交通　蔣萬安爭取試辦汐五高架限時開放路肩",
-   "link": "https://www.cna.com.tw/news/aipl/202612310134.aspx",
+   "title": "林宜瑾辭立委　中選會：召開委員會決定補選日期",
+   "link": "https://www.cna.com.tw/news/aipl/202612310297.aspx",
    "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 13:46:17 +0800",
+   "published_at": "Thu, 31 Dec 2026 20:12:08 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "投入台南區域立委補選　王義川跨年夜起跑",
-   "link": "https://www.cna.com.tw/news/aipl/202612310133.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 13:45:14 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "俄烏跨年停火生效　克宮稱最快可能1月阿布達比談判",
-   "link": "https://www.cna.com.tw/news/aopl/202612310131.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 13:37:10 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "5都市長列席行政院會　爭取公車月票、捷運經費",
-   "link": "https://www.cna.com.tw/news/aipl/202612310129.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 13:33:06 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "MyData資安事件　卓榮泰：數發部應個別通知45萬名當事人",
-   "link": "https://www.cna.com.tw/news/aipl/202612310126.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 13:30:59 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "馬來西亞內閣改組延燒　巫統2027年1月9日決定黨籍閣員去留",
-   "link": "https://www.cna.com.tw/news/aopl/202612310125.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 13:22:57 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "賴總統籲速審總預算　盼兒少成長津貼如期推動",
-   "link": "https://www.cna.com.tw/news/aipl/202612310124.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 13:08:53 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "上海強制不合規網約車退場惹議  中國知名經濟學者公開表達不解",
-   "link": "https://www.cna.com.tw/news/acn/202612310119.aspx",
+   "title": "習近平新年賀辭稱中國經濟頂壓前行  對台重彈統一舊調",
+   "link": "https://www.cna.com.tw/news/acn/202612310294.aspx",
    "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 12:57:42 +0800",
+   "published_at": "Thu, 31 Dec 2026 20:09:01 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "台灣自製水下遙控無人載具突破千米海深　明年挑戰1500公尺",
-   "link": "https://www.cna.com.tw/news/afe/202612310118.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 12:50:40 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "黑鷹失事將屆滿7年　顧立雄緬懷沈一鳴等殉職將士",
-   "link": "https://www.cna.com.tw/news/aipl/202612310117.aspx",
+   "title": "林宜瑾辭立委　綠營短時間少8席將強化內部動員",
+   "link": "https://www.cna.com.tw/news/aipl/202612310290.aspx",
    "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 12:45:38 +0800",
+   "published_at": "Thu, 31 Dec 2026 19:53:52 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "美駐中大使館微信年度10大轉發文章  藝術家高兟遭判刑上榜",
-   "link": "https://www.cna.com.tw/news/acn/202612310116.aspx",
+   "title": "智邦獲確認不適用美出口管制　感謝台美協助釐清",
+   "link": "https://www.cna.com.tw/news/afe/202612310287.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 19:34:46 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "台股封關全年大漲34%　金管會2027年推3項新制",
+   "link": "https://www.cna.com.tw/news/afe/202612310286.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 19:33:44 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "俄烏完成新一輪換俘　雙方各移交350人",
+   "link": "https://www.cna.com.tw/news/aopl/202612310284.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 19:28:39 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "櫃買全年漲9.4%　成交值翻倍衝破51兆寫新高",
+   "link": "https://www.cna.com.tw/news/afe/202612310283.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 19:25:37 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "共軍2026無宣布對台大型軍演原因？  中國國防部不正面回應",
+   "link": "https://www.cna.com.tw/news/acn/202612310281.aspx",
    "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 12:43:35 +0800",
+   "published_at": "Thu, 31 Dec 2026 19:21:33 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "保護兒少　Snapchat與美多州達協議、和解金上看165億",
-   "link": "https://www.cna.com.tw/news/aopl/202612310114.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 12:41:31 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "綠：兩蔣遺體處置涉蔣家態度　應循民主機制討論",
-   "link": "https://www.cna.com.tw/news/aipl/202612310112.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 12:31:27 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中國海警跨年前再擾東沙　吳釗燮批霸凌",
-   "link": "https://www.cna.com.tw/news/aipl/202612310109.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 12:25:20 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "外國遊客增與物價漲　熊本觀光消費額創新高",
-   "link": "https://www.cna.com.tw/news/aopl/202612310106.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 12:20:14 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "11月製造業景氣燈號續亮黃紅燈　台經院示警業者面臨3挑戰",
-   "link": "https://www.cna.com.tw/news/afe/202612310103.aspx",
+   "title": "林榮錦更一審獲判無罪　東洋將請求檢方上訴",
+   "link": "https://www.cna.com.tw/news/afe/202612310280.aspx",
    "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 12:10:07 +0800",
+   "published_at": "Thu, 31 Dec 2026 19:17:31 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "川普簽署豪豬法案　外交部：展現台美緊密安全夥伴關係",
-   "link": "https://www.cna.com.tw/news/aipl/202612310102.aspx",
+   "title": "個資外洩頻傳　金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+   "link": "https://www.cna.com.tw/news/afe/202612310278.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 19:11:26 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "MyData資安事件　數發部：未發公文進行調查或索取個資",
+   "link": "https://www.cna.com.tw/news/afe/202612310276.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 18:54:22 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+   "link": "https://www.cna.com.tw/news/aipl/202612310273.aspx",
    "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 12:08:05 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:52:16 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "新台幣午盤貶5分　暫收33.1元",
-   "link": "https://www.cna.com.tw/news/afe/202612310100.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 12:05:01 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "就業優先  中國官方強調2027年落實相關政策",
-   "link": "https://www.cna.com.tw/news/acn/202612310099.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 12:00:59 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中國南海再擴建羚羊礁跑道  專家揭脅迫施壓越南意圖",
-   "link": "https://www.cna.com.tw/news/aopl/202612310097.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 11:57:55 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "印尼爪哇島外海地震　規模6.1未觸發海嘯警報",
-   "link": "https://www.cna.com.tw/news/aopl/202612310094.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 11:51:48 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "AI狂熱退燒及升息陰影籠罩　全球股市震盪迎接2027年",
-   "link": "https://www.cna.com.tw/news/afe/202612310092.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 11:50:44 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美超微晶片走私案爆內幕　訴狀指輝達員工遭收買",
-   "link": "https://www.cna.com.tw/news/aopl/202612310091.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 11:47:42 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "外交部提供衛星訊號　台北101跨年煙火閃亮全球",
-   "link": "https://www.cna.com.tw/news/aipl/202612310089.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 11:46:38 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "伊朗官媒發AI暗殺川普影片　再掀兩國敵對交鋒",
-   "link": "https://www.cna.com.tw/news/aopl/202612310086.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 11:39:31 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "領先全球　斯里蘭卡預計開放空中計程車載客觀光",
-   "link": "https://www.cna.com.tw/news/ait/202612310085.aspx",
+   "title": "馬斯克淡化SpaceX疑用Anthropic模型訓練Grok",
+   "link": "https://www.cna.com.tw/news/ait/202612310272.aspx",
    "source": "中央社科技",
-   "published_at": "Thu, 31 Dec 2026 11:38:29 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:51:13 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "日本提防風雪亂新年交通　新潟1天降雪恐達1公尺",
-   "link": "https://www.cna.com.tw/news/aopl/202612310082.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 11:31:23 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "習近平：2027年願和普丁保持密切交往",
-   "link": "https://www.cna.com.tw/news/acn/202612310068.aspx",
+   "title": "陸委會：中華民國與各國正常往來是正當權利  中共無權置喙",
+   "link": "https://www.cna.com.tw/news/acn/202612310270.aspx",
    "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 11:11:53 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:44:09 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "總統府元旦開放參觀　國防特展無人機艇亮相",
-   "link": "https://www.cna.com.tw/news/aipl/202612310064.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 11:05:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "秘魯東南部土石流釀災　駐處助4名受困台灣旅客撤離",
-   "link": "https://www.cna.com.tw/news/aipl/202612310063.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 11:01:43 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "川普簽法輪功保護法案　美將制裁涉中國強摘器官人士",
-   "link": "https://www.cna.com.tw/news/aopl/202612310062.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 11:01:40 +0800",
-   "level": "major",
-   "keyword": "制裁"
-  },
-  {
-   "title": "台積電攜94家供應商聯合徵才　今年共錄取1002人",
-   "link": "https://www.cna.com.tw/news/afe/202612310057.aspx",
+   "title": "台塑三寶公告處分南電南亞科實際結果　共變現206億元",
+   "link": "https://www.cna.com.tw/news/afe/202612310268.aspx",
    "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:50:30 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:40:05 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "防外賣補貼大戰再起　中國祭出「規範10條」",
-   "link": "https://www.cna.com.tw/news/acn/202612310055.aspx",
+   "title": "菲律賓迎新年爆竹傷害增35%　逾6成傷者未成年",
+   "link": "https://www.cna.com.tw/news/aopl/202612310267.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 18:36:03 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "經部新增無人機零組件專屬貨號　提升進出口管理精準度",
+   "link": "https://www.cna.com.tw/news/afe/202612310265.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 18:30:58 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "傳美國擬再對伊朗動武　國際油價聞訊飆漲逾5%",
+   "link": "https://www.cna.com.tw/news/aopl/202612310264.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 18:28:56 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "福建新規台灣民眾能以醫保價買罕病藥　陸委會提醒風險",
+   "link": "https://www.cna.com.tw/news/acn/202612310263.aspx",
    "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 10:47:25 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:22:54 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "AI攻擊威脅升溫　誠雲科技推自主研發PQC加密平台",
-   "link": "https://www.cna.com.tw/news/afe/202612310054.aspx",
+   "title": "債券ETF停徵證交稅延長10年　納入主動式債券ETF",
+   "link": "https://www.cna.com.tw/news/afe/202612310261.aspx",
    "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:47:23 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:08:49 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "因應AI時代網路威脅　金總邀14金控成立資安論壇",
-   "link": "https://www.cna.com.tw/news/afe/202612310051.aspx",
+   "title": "新台幣重貶1.65元封關　匯市史上10大天量紀錄今年占8筆",
+   "link": "https://www.cna.com.tw/news/afe/202612310260.aspx",
    "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:46:17 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:07:47 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
-   "link": "https://www.cna.com.tw/news/acn/202612310050.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 10:44:15 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台股下跌逾500點失守39000點大關　上櫃指數率先翻紅",
-   "link": "https://www.cna.com.tw/news/afe/202612310049.aspx",
+   "title": "地緣政治與AI疑慮環伺　亞股2026年封關中港台日韓表現不一",
+   "link": "https://www.cna.com.tw/news/afe/202612310259.aspx",
    "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:42:13 +0800",
+   "published_at": "Thu, 31 Dec 2026 18:04:45 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "96歲索羅斯規劃交棒　280億美元家族辦公室納基金會",
-   "link": "https://www.cna.com.tw/news/aopl/202612310046.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 10:35:06 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "美餐飲業破產潮創新高 2026年至少790家餐廳聲請破產",
-   "link": "https://www.cna.com.tw/news/afe/202612310041.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:22:56 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "長榮海運前3季賺逾3股本　年終獎金傳平均18個月",
-   "link": "https://www.cna.com.tw/news/afe/202612310038.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 10:20:49 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "川普正式知會國會　稱對古巴軍事行動有限審慎減平民傷亡",
-   "link": "https://www.cna.com.tw/news/aopl/202612310036.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 10:18:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "民眾提案兩蔣遺體火化安葬　內政部：將與國防部會商",
-   "link": "https://www.cna.com.tw/news/aipl/202612310034.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 10:15:41 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "普丁稱俄飛彈侵入芬蘭為誤闖　愛沙尼亞國防專家籲勿輕信",
-   "link": "https://www.cna.com.tw/news/aopl/202612310033.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 10:12:39 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "台灣晶片若斷供　美媒：恐對美國GDP造成6.6%影響",
-   "link": "https://www.cna.com.tw/news/aopl/202612310031.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 09:49:34 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "質疑藥酒虛假宣傳醫生病逝  中國民間掀悼念潮",
-   "link": "https://www.cna.com.tw/news/acn/202612310030.aspx",
+   "title": "中國將推行反間諜實施條例  陸委會提醒赴陸風險",
+   "link": "https://www.cna.com.tw/news/acn/202612310256.aspx",
    "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 09:38:32 +0800",
+   "published_at": "Thu, 31 Dec 2026 17:58:38 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "川普簽署豪豬法案　加速對台軍售流程",
-   "link": "https://www.cna.com.tw/news/aipl/202612310016.aspx",
+   "title": "擬制遺產子法　配偶差額請求權最長延5年交付逾期須補稅",
+   "link": "https://www.cna.com.tw/news/afe/202612310255.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:57:36 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "台股2026年前30大飆股不只AI　生技資安擺尾出線",
+   "link": "https://www.cna.com.tw/news/afe/202612310254.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:56:34 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "新台幣封關價33.088元寫23年新低　全年重貶1.65元",
+   "link": "https://www.cna.com.tw/news/afe/202612310252.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:51:30 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "印度克什米爾偏遠村莊遭雪崩掩埋　恐逾60死",
+   "link": "https://www.cna.com.tw/news/aopl/202612310251.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 17:51:28 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中油1月民生與工業天然氣價凍漲　電業調降11.38%",
+   "link": "https://www.cna.com.tw/news/ahel/202612310250.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:45:25 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普簽署豪豬法案　北京重彈舊調反對美台軍事聯繫",
+   "link": "https://www.cna.com.tw/news/acn/202612310248.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 17:40:21 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "土耳其東部發生巴士墜谷事故　至少23死25傷",
+   "link": "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 17:38:19 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "林宜瑾宣布辭立委：好好面對官司並尊重最終判決",
+   "link": "https://www.cna.com.tw/news/aipl/202612310246.aspx",
    "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 05:52:56 +0800",
+   "published_at": "Thu, 31 Dec 2026 17:33:17 +0800",
    "level": null,
    "keyword": null
   },
   {
-   "title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
-   "link": "https://www.cna.com.tw/news/ait/202612310013.aspx",
+   "title": "超商搶跨年商機　加派人力備貨、拆門迎客",
+   "link": "https://www.cna.com.tw/news/ahel/202612310245.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:32:14 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "陸委會：政府兩岸政策一貫  持續與友盟國家加強溝通合作",
+   "link": "https://www.cna.com.tw/news/acn/202612310242.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 17:23:08 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "鄭崇華為台灣產業界永續環保教父　打造台達電成全球電源龍頭",
+   "link": "https://www.cna.com.tw/news/afe/202612310241.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:23:06 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "吳克群出席中國文聯  陸委會：若無退出會持續開罰",
+   "link": "https://www.cna.com.tw/news/acn/202612310227.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 17:13:36 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美晶片管制法將上路　路透揭中國晶片廠仰賴外國設備面臨挑戰",
+   "link": "https://www.cna.com.tw/news/aopl/202612310225.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:07:32 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "國防部：兩蔣安葬依國葬法辦理　將配合內政部研議",
+   "link": "https://www.cna.com.tw/news/aipl/202612310223.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 17:06:28 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "馬斯克：SpaceX資料中心現用120萬顆Blackwell",
+   "link": "https://www.cna.com.tw/news/ait/202612310221.aspx",
    "source": "中央社科技",
-   "published_at": "Thu, 31 Dec 2026 05:32:49 +0800",
+   "published_at": "Thu, 31 Dec 2026 17:02:21 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "研調：光通訊零件缺貨　光模組成本大增醞釀漲價",
+   "link": "https://www.cna.com.tw/news/afe/202612310220.aspx",
+   "source": "中央社財經",
+   "published_at": "Thu, 31 Dec 2026 17:01:19 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "MyData資安事件　民眾黨團要林宜敬知所進退",
+   "link": "https://www.cna.com.tw/news/aipl/202612310218.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 16:58:15 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "台中第7選區立委補選　國民黨中市黨部決議不推人選",
+   "link": "https://www.cna.com.tw/news/aipl/202612310216.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 16:51:11 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "歲末大雪擾北海道航班　日本恐現警報級大雪",
+   "link": "https://www.cna.com.tw/news/aopl/202612310212.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 16:38:02 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "陸媒：第三方支付加緊防範AI攻擊  中國多地收到監管風險提示",
+   "link": "https://www.cna.com.tw/news/acn/202612310209.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 16:28:56 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "聯合國：2026年全球海上移民路線至少4400人死亡或失蹤",
+   "link": "https://www.cna.com.tw/news/aopl/202612310205.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 16:16:47 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普簽法案禁中國汽車輸美至少15年  中國表強烈不滿揚言維權",
+   "link": "https://www.cna.com.tw/news/acn/202612310204.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 16:15:45 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "明起禁廚餘養豬　中央將挹注14.66億補助去化措施",
+   "link": "https://www.cna.com.tw/news/aipl/202612310202.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 16:14:41 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "吳宗憲參選國民黨團書記長　拋「回應民聲、注重民生」",
+   "link": "https://www.cna.com.tw/news/aipl/202612310200.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 16:12:36 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "從旺角街頭到柏林　黃台仰流亡德國夢回飛鵝山【專訪】",
+   "link": "https://www.cna.com.tw/news/aopl/202612310191.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 15:51:17 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "中國2027年全國「兩會」 3月4日登場",
+   "link": "https://www.cna.com.tw/news/acn/202612310189.aspx",
+   "source": "中央社兩岸",
+   "published_at": "Thu, 31 Dec 2026 15:49:13 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "外國人申請日本配偶簽證時間變長　平均120天",
+   "link": "https://www.cna.com.tw/news/aopl/202612310186.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 15:42:06 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "從難民營走進德國國會　黃台仰為香港民主人權發聲【專訪】",
+   "link": "https://www.cna.com.tw/news/aopl/202612310185.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 15:41:04 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "公務員育兒每日減工時不扣薪　116年元旦上路",
+   "link": "https://www.cna.com.tw/news/aipl/202612310184.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 15:41:02 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "民進黨：今年總預算拖351天　籲藍白新年勿重蹈覆轍",
+   "link": "https://www.cna.com.tw/news/aipl/202612310181.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 15:36:56 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "誰流亡誰坐牢？魚蛋革命領袖黃台仰回望香港抗爭世代【專訪】",
+   "link": "https://www.cna.com.tw/news/aopl/202612310179.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 15:35:51 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "吳克群、明道出席中國文聯　文化部發函要求限期說明",
+   "link": "https://www.cna.com.tw/news/aipl/202612310175.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 15:19:43 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "MyData資安事件　國民黨團擬修法提高賠償上限",
+   "link": "https://www.cna.com.tw/news/aipl/202612310173.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 15:16:39 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普簽署豪豬法案　行政院：與民主友盟確保區域和平",
+   "link": "https://www.cna.com.tw/news/aipl/202612310163.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 14:52:17 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "資安威脅不斷　數發部：將體檢掃描數百政府機關",
+   "link": "https://www.cna.com.tw/news/aipl/202612310161.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 14:45:13 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "MyData事件波及45.8萬戶　數發部：寄紙本通知當事人",
+   "link": "https://www.cna.com.tw/news/aipl/202612310160.aspx",
+   "source": "中央社政治",
+   "published_at": "Thu, 31 Dec 2026 14:39:11 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "控Meta裁員納AI評分　前員工提告歧視求復職遭駁回",
+   "link": "https://www.cna.com.tw/news/aopl/202612310159.aspx",
+   "source": "中央社國際",
+   "published_at": "Thu, 31 Dec 2026 14:33:08 +0800",
    "level": null,
    "keyword": null
   }
