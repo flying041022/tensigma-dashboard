@@ -2195,7 +2195,7 @@
   "disclaimer": "試行中，僅供參考，非投資建議。預測為機率判斷，附翻轉條件與停損。",
   "intraday": {
     "mode": "intraday",
-    "updated_at": "2026-12-31T10:00:49+08:00",
+    "updated_at": "2026-12-31T10:30:35+08:00",
     "delay_note": "公開行情延遲約 15–20 分鐘，非即時報價、非投資建議",
     "proxies": [
       {
@@ -2222,8 +2222,8 @@
       {
         "symbol": "4953",
         "name": "緯致",
-        "price": 134.0,
-        "change_pct": 0.75,
+        "price": 135.0,
+        "change_pct": 1.5,
         "support": "123",
         "stop": "119.5",
         "take_profit": "138",
@@ -2242,8 +2242,8 @@
       {
         "symbol": "6706",
         "name": "惠特",
-        "price": 111.5,
-        "change_pct": -0.45,
+        "price": 112.5,
+        "change_pct": 0.45,
         "support": "94.7",
         "stop": "91.9",
         "take_profit": "114",
@@ -2252,8 +2252,8 @@
       {
         "symbol": "6505",
         "name": "台塑化",
-        "price": 79.1,
-        "change_pct": -3.54,
+        "price": 79.0,
+        "change_pct": -3.66,
         "support": "77",
         "stop": "74.7",
         "take_profit": "84.1",
@@ -2272,8 +2272,8 @@
       {
         "symbol": "2466",
         "name": "冠西電",
-        "price": 459.0,
-        "change_pct": 2.8,
+        "price": 460.0,
+        "change_pct": 3.02,
         "support": "392",
         "stop": "380",
         "take_profit": "464.5",
@@ -2302,8 +2302,8 @@
       {
         "symbol": "6588",
         "name": "東典光電",
-        "price": 103.5,
-        "change_pct": 4.33,
+        "price": 103.0,
+        "change_pct": 3.83,
         "support": "93.7",
         "stop": "90.9",
         "take_profit": "100",
@@ -2312,8 +2312,8 @@
       {
         "symbol": "6811",
         "name": "宏碁資訊",
-        "price": 341.5,
-        "change_pct": 8.59,
+        "price": 341.0,
+        "change_pct": 8.43,
         "support": "288.5",
         "stop": "279.5",
         "take_profit": "326.5",
@@ -2322,8 +2322,8 @@
       {
         "symbol": "00875",
         "name": "國泰網路資安",
-        "price": 82.0,
-        "change_pct": 4.46,
+        "price": 81.85,
+        "change_pct": 4.27,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2332,8 +2332,8 @@
       {
         "symbol": "00882",
         "name": "中信中國高股息",
-        "price": 16.12,
-        "change_pct": 0.31,
+        "price": 16.03,
+        "change_pct": -0.25,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2342,8 +2342,8 @@
       {
         "symbol": "00965",
         "name": "元大航太防衛科技",
-        "price": 24.96,
-        "change_pct": -0.04,
+        "price": 24.9,
+        "change_pct": -0.28,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2362,8 +2362,8 @@
       {
         "symbol": "00988A",
         "name": "主動統一全球創新",
-        "price": 13.81,
-        "change_pct": 1.25,
+        "price": 13.83,
+        "change_pct": 1.39,
         "support": null,
         "stop": null,
         "take_profit": null,
@@ -2372,7 +2372,7 @@
     ],
     "very_short": {
       "stance": "偏多",
-      "score_pct": 0.53,
+      "score_pct": 0.54,
       "basis": "大盤代理60%＋推薦股40%（推薦股 15/15 檔有價）"
     }
   }
