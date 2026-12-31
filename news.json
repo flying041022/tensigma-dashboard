@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T00:45:20+08:00",
+ "generated_at": "2027-01-01T04:42:32+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -21,6 +21,62 @@
   }
  ],
  "items": [
+  {
+   "title": "全球歡慶2027年到來　韓日依傳統敲鐘迎新年",
+   "link": "https://www.cna.com.tw/news/aopl/202701010013.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 01 Jan 2027 03:18:35 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "馬來西亞歡慶跨年　國油雙峰塔璀璨煙火秀點亮夜空",
+   "link": "https://www.cna.com.tw/news/aopl/202701010012.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 01 Jan 2027 02:49:32 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "川普簽署NASA授權法案　擴大美台太空與先進製造合作",
+   "link": "https://www.cna.com.tw/news/aipl/202701010011.aspx",
+   "source": "中央社政治",
+   "published_at": "Fri, 01 Jan 2027 02:20:30 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "歐股收盤漲跌互見　告別2026震盪年",
+   "link": "https://www.cna.com.tw/news/afe/202701010010.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 01 Jan 2027 01:43:27 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "新加坡濱海灣跨年煙火秀迎2027　國際遊客嗨慶新年",
+   "link": "https://www.cna.com.tw/news/aopl/202701010009.aspx",
+   "source": "中央社國際",
+   "published_at": "Fri, 01 Jan 2027 01:09:24 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "投入台南立委補選跨年夜起跑　王義川：努力守住席次",
+   "link": "https://www.cna.com.tw/news/aipl/202701010004.aspx",
+   "source": "中央社政治",
+   "published_at": "Fri, 01 Jan 2027 00:25:13 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "台北101跨年煙火迎2027　五大章節點亮夜空",
+   "link": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
+   "source": "中央社財經",
+   "published_at": "Fri, 01 Jan 2027 00:09:08 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "數十年來最強降雪釀災　印控克什米爾山村雪崩至少65死",
    "link": "https://www.cna.com.tw/news/aopl/202612310317.aspx",
@@ -318,26 +374,10 @@
    "keyword": null
   },
   {
-   "title": "地緣政治與AI疑慮環伺　亞股2026年封關中港台日韓表現不一",
-   "link": "https://www.cna.com.tw/news/afe/202612310259.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 18:04:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "中國將推行反間諜實施條例  陸委會提醒赴陸風險",
    "link": "https://www.cna.com.tw/news/acn/202612310256.aspx",
    "source": "中央社兩岸",
    "published_at": "Thu, 31 Dec 2026 17:58:38 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "擬制遺產子法　配偶差額請求權最長延5年交付逾期須補稅",
-   "link": "https://www.cna.com.tw/news/afe/202612310255.aspx",
-   "source": "中央社財經",
-   "published_at": "Thu, 31 Dec 2026 17:57:36 +0800",
    "level": null,
    "keyword": null
   },
@@ -458,46 +498,6 @@
    "link": "https://www.cna.com.tw/news/acn/202612310204.aspx",
    "source": "中央社兩岸",
    "published_at": "Thu, 31 Dec 2026 16:15:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "明起禁廚餘養豬　中央將挹注14.66億補助去化措施",
-   "link": "https://www.cna.com.tw/news/aipl/202612310202.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 16:14:41 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "吳宗憲參選國民黨團書記長　拋「回應民聲、注重民生」",
-   "link": "https://www.cna.com.tw/news/aipl/202612310200.aspx",
-   "source": "中央社政治",
-   "published_at": "Thu, 31 Dec 2026 16:12:36 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "從旺角街頭到柏林　黃台仰流亡德國夢回飛鵝山【專訪】",
-   "link": "https://www.cna.com.tw/news/aopl/202612310191.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 15:51:17 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "中國2027年全國「兩會」 3月4日登場",
-   "link": "https://www.cna.com.tw/news/acn/202612310189.aspx",
-   "source": "中央社兩岸",
-   "published_at": "Thu, 31 Dec 2026 15:49:13 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "外國人申請日本配偶簽證時間變長　平均120天",
-   "link": "https://www.cna.com.tw/news/aopl/202612310186.aspx",
-   "source": "中央社國際",
-   "published_at": "Thu, 31 Dec 2026 15:42:06 +0800",
    "level": null,
    "keyword": null
   }
