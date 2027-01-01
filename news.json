@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:55:20+08:00",
+ "generated_at": "2027-01-02T05:01:50+08:00",
  "source": "中央社 RSS（財經/國際/政治/兩岸/科技五頻道）",
  "note": "突發監控為關鍵字掃描標記，依排程更新、有延遲，非即時推播。標題連結至原文。非投資建議。",
  "alerts": [
@@ -45,6 +45,38 @@
   }
  ],
  "items": [
+  {
+   "title": "紐約曼哈頓東村發生卡車爆炸事件　至少3人受傷送醫",
+   "link": "https://www.cna.com.tw/news/aopl/202701020005.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 02 Jan 2027 03:59:00 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "印度克什米爾雪崩死亡人數增至72人　另有10人失蹤",
+   "link": "https://www.cna.com.tw/news/aopl/202701020004.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 02 Jan 2027 03:31:57 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "美國跨年慶祝活動變調　槍擊事件頻傳多人死傷",
+   "link": "https://www.cna.com.tw/news/aopl/202701020003.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 02 Jan 2027 02:29:54 +0800",
+   "level": null,
+   "keyword": null
+  },
+  {
+   "title": "古巴首度帶國際媒體查看空襲現場　稱無人機僅供防禦",
+   "link": "https://www.cna.com.tw/news/aopl/202701020002.aspx",
+   "source": "中央社國際",
+   "published_at": "Sat, 02 Jan 2027 01:26:51 +0800",
+   "level": null,
+   "keyword": null
+  },
   {
    "title": "美馬里蘭州購物廣場新年爆槍擊　釀1死多傷",
    "link": "https://www.cna.com.tw/news/aopl/202701010228.aspx",
@@ -342,14 +374,6 @@
    "keyword": null
   },
   {
-   "title": "以色列攻擊加薩釀10死　2兒童罹難",
-   "link": "https://www.cna.com.tw/news/aopl/202701010164.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 01 Jan 2027 16:44:13 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "竹市元旦升旗　高虹安：6000元消費金估首季發放",
    "link": "https://www.cna.com.tw/news/aipl/202701010163.aspx",
    "source": "中央社政治",
@@ -366,26 +390,10 @@
    "keyword": null
   },
   {
-   "title": "烏克蘭：俄違反停火協議　新年期間6名平民喪生",
-   "link": "https://www.cna.com.tw/news/aopl/202701010159.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 01 Jan 2027 16:30:02 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
    "title": "中油1月桶裝瓦斯價格不調整　去年累計吸收逾184億元",
    "link": "https://www.cna.com.tw/news/ahel/202701010158.aspx",
    "source": "中央社財經",
    "published_at": "Fri, 01 Jan 2027 16:25:00 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "日本元旦強風釀災　東京明治神宮樹倒釀5傷",
-   "link": "https://www.cna.com.tw/news/aopl/202701010157.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 01 Jan 2027 16:21:58 +0800",
    "level": null,
    "keyword": null
   },
@@ -402,14 +410,6 @@
    "link": "https://www.cna.com.tw/news/aipl/202701010151.aspx",
    "source": "中央社政治",
    "published_at": "Fri, 01 Jan 2027 15:50:45 +0800",
-   "level": null,
-   "keyword": null
-  },
-  {
-   "title": "冬季風暴襲南加州釀洪災　跨年活動取消山區降暴雪",
-   "link": "https://www.cna.com.tw/news/aopl/202701010149.aspx",
-   "source": "中央社國際",
-   "published_at": "Fri, 01 Jan 2027 15:41:40 +0800",
    "level": null,
    "keyword": null
   },
