@@ -1,19 +1,18 @@
 {
- "generated_at": "2027-01-01T04:42:16+08:00",
- "data_date": "2026-12-30",
+ "generated_at": "2027-01-01T23:46:22+08:00",
+ "data_date": "2026-12-31",
  "source": "證交所 STOCK_DAY_ALL 依產業別彙總",
  "note": "流向＝成交值占比變化（百分點），非法人淨買賣；歷史近 7 個交易日回填＋每日累積。非投資建議。",
  "sectors": [
   {
    "sector": "半導體",
-   "share_percent": 29.09,
-   "value_yi": 1291.8,
-   "change_percent": 0.82,
+   "share_percent": 26.18,
+   "value_yi": 1355.9,
+   "change_percent": 0.08,
    "margin_change_lots": 3930.0,
-   "stocks": 97,
-   "share_change_pt": 0.29,
+   "stocks": 96,
+   "share_change_pt": -2.91,
    "share_history": [
-    36.52,
     37.36,
     34.07,
     31.43,
@@ -22,19 +21,19 @@
     27.32,
     29.26,
     28.8,
-    29.09
+    29.09,
+    26.18
    ]
   },
   {
    "sector": "電子零組件",
-   "share_percent": 22.67,
-   "value_yi": 1006.7,
-   "change_percent": 0.19,
+   "share_percent": 16.18,
+   "value_yi": 838.0,
+   "change_percent": -0.36,
    "margin_change_lots": 2845.0,
    "stocks": 105,
-   "share_change_pt": 0.97,
+   "share_change_pt": -6.49,
    "share_history": [
-    20.76,
     22.89,
     19.69,
     17.58,
@@ -43,19 +42,19 @@
     20.13,
     19.24,
     21.7,
-    22.67
+    22.67,
+    16.18
    ]
   },
   {
    "sector": "通信網路",
-   "share_percent": 8.91,
-   "value_yi": 395.7,
-   "change_percent": 2.08,
+   "share_percent": 8.82,
+   "value_yi": 457.0,
+   "change_percent": 4.84,
    "margin_change_lots": 734.0,
    "stocks": 46,
-   "share_change_pt": 1.38,
+   "share_change_pt": -0.09,
    "share_history": [
-    4.31,
     4.82,
     4.88,
     5.68,
@@ -64,103 +63,19 @@
     8.1,
     7.28,
     7.53,
-    8.91
-   ]
-  },
-  {
-   "sector": "電腦及週邊設備",
-   "share_percent": 7.56,
-   "value_yi": 335.7,
-   "change_percent": -1.22,
-   "margin_change_lots": 1579.0,
-   "stocks": 65,
-   "share_change_pt": -0.51,
-   "share_history": [
-    6.37,
-    7.67,
-    9.23,
-    9.21,
-    8.74,
-    7.4,
-    8.31,
-    8.38,
-    8.07,
-    7.56
-   ]
-  },
-  {
-   "sector": "其他電子",
-   "share_percent": 5.52,
-   "value_yi": 245.1,
-   "change_percent": 0.27,
-   "margin_change_lots": -1767.0,
-   "stocks": 47,
-   "share_change_pt": -0.78,
-   "share_history": [
-    4.19,
-    3.11,
-    4.02,
-    5.82,
-    4.25,
-    3.81,
-    4.57,
-    6.64,
-    6.3,
-    5.52
-   ]
-  },
-  {
-   "sector": "電機機械",
-   "share_percent": 3.73,
-   "value_yi": 165.4,
-   "change_percent": -0.81,
-   "margin_change_lots": 640.0,
-   "stocks": 49,
-   "share_change_pt": -1.78,
-   "share_history": [
-    2.2,
-    2.21,
-    3.88,
-    5.25,
-    5.26,
-    3.62,
-    4.69,
-    4.32,
-    5.51,
-    3.73
-   ]
-  },
-  {
-   "sector": "光電業",
-   "share_percent": 3.44,
-   "value_yi": 152.9,
-   "change_percent": 1.42,
-   "margin_change_lots": 1195.0,
-   "stocks": 68,
-   "share_change_pt": -0.66,
-   "share_history": [
-    3.59,
-    2.92,
-    2.98,
-    2.67,
-    2.48,
-    2.73,
-    2.92,
-    3.78,
-    4.1,
-    3.44
+    8.91,
+    8.82
    ]
   },
   {
    "sector": "金融保險",
-   "share_percent": 3.12,
-   "value_yi": 138.8,
-   "change_percent": 0.78,
+   "share_percent": 7.31,
+   "value_yi": 378.5,
+   "change_percent": -1.04,
    "margin_change_lots": 2360.0,
    "stocks": 31,
-   "share_change_pt": 0.41,
+   "share_change_pt": 4.19,
    "share_history": [
-    4.75,
     3.93,
     5.85,
     6.76,
@@ -169,19 +84,82 @@
     6.45,
     4.51,
     2.71,
-    3.12
+    3.12,
+    7.31
+   ]
+  },
+  {
+   "sector": "電腦及週邊設備",
+   "share_percent": 6.73,
+   "value_yi": 348.5,
+   "change_percent": -0.01,
+   "margin_change_lots": 1579.0,
+   "stocks": 65,
+   "share_change_pt": -0.83,
+   "share_history": [
+    7.67,
+    9.23,
+    9.21,
+    8.74,
+    7.4,
+    8.31,
+    8.38,
+    8.07,
+    7.56,
+    6.73
+   ]
+  },
+  {
+   "sector": "其他電子",
+   "share_percent": 6.58,
+   "value_yi": 341.0,
+   "change_percent": 1.75,
+   "margin_change_lots": -1767.0,
+   "stocks": 47,
+   "share_change_pt": 1.06,
+   "share_history": [
+    3.11,
+    4.02,
+    5.82,
+    4.25,
+    3.81,
+    4.57,
+    6.64,
+    6.3,
+    5.52,
+    6.58
+   ]
+  },
+  {
+   "sector": "電機機械",
+   "share_percent": 5.38,
+   "value_yi": 278.8,
+   "change_percent": 3.69,
+   "margin_change_lots": 640.0,
+   "stocks": 49,
+   "share_change_pt": 1.65,
+   "share_history": [
+    2.21,
+    3.88,
+    5.25,
+    5.26,
+    3.62,
+    4.69,
+    4.32,
+    5.51,
+    3.73,
+    5.38
    ]
   },
   {
    "sector": "資訊服務",
-   "share_percent": 2.74,
-   "value_yi": 121.9,
-   "change_percent": 8.07,
+   "share_percent": 3.79,
+   "value_yi": 196.1,
+   "change_percent": 6.97,
    "margin_change_lots": 2187.0,
    "stocks": 11,
-   "share_change_pt": 1.61,
+   "share_change_pt": 1.05,
    "share_history": [
-    1.63,
     1.88,
     1.05,
     1.47,
@@ -190,40 +168,40 @@
     1.37,
     0.83,
     1.13,
-    2.74
+    2.74,
+    3.79
    ]
   },
   {
-   "sector": "其他",
-   "share_percent": 2.33,
-   "value_yi": 103.4,
-   "change_percent": 0.71,
-   "margin_change_lots": -676.0,
-   "stocks": 61,
-   "share_change_pt": 0.17,
+   "sector": "光電業",
+   "share_percent": 3.74,
+   "value_yi": 194.0,
+   "change_percent": 0.74,
+   "margin_change_lots": 1195.0,
+   "stocks": 68,
+   "share_change_pt": 0.3,
    "share_history": [
-    4.31,
-    2.47,
-    2.25,
-    2.65,
-    2.03,
+    2.92,
+    2.98,
+    2.67,
+    2.48,
+    2.73,
+    2.92,
+    3.78,
+    4.1,
     3.44,
-    1.82,
-    2.39,
-    2.16,
-    2.33
+    3.74
    ]
   },
   {
    "sector": "塑膠工業",
-   "share_percent": 2.26,
-   "value_yi": 100.2,
-   "change_percent": 1.88,
+   "share_percent": 3.42,
+   "value_yi": 177.4,
+   "change_percent": -6.2,
    "margin_change_lots": 679.0,
    "stocks": 21,
-   "share_change_pt": -0.57,
+   "share_change_pt": 1.16,
    "share_history": [
-    2.96,
     2.47,
     3.58,
     3.07,
@@ -232,19 +210,19 @@
     3.38,
     1.95,
     2.83,
-    2.26
+    2.26,
+    3.42
    ]
   },
   {
    "sector": "航運業",
-   "share_percent": 1.82,
-   "value_yi": 80.9,
-   "change_percent": 2.8,
+   "share_percent": 2.7,
+   "value_yi": 139.7,
+   "change_percent": 2.18,
    "margin_change_lots": -2457.0,
    "stocks": 28,
-   "share_change_pt": 0.95,
+   "share_change_pt": 0.88,
    "share_history": [
-    1.56,
     1.07,
     1.2,
     1.76,
@@ -253,19 +231,40 @@
     1.09,
     1.19,
     0.87,
-    1.82
+    1.82,
+    2.7
+   ]
+  },
+  {
+   "sector": "其他",
+   "share_percent": 1.97,
+   "value_yi": 102.3,
+   "change_percent": -0.08,
+   "margin_change_lots": -676.0,
+   "stocks": 60,
+   "share_change_pt": -0.36,
+   "share_history": [
+    2.47,
+    2.25,
+    2.65,
+    2.03,
+    3.44,
+    1.82,
+    2.39,
+    2.16,
+    2.33,
+    1.97
    ]
   },
   {
    "sector": "電子通路",
-   "share_percent": 1.49,
-   "value_yi": 66.2,
-   "change_percent": -2.58,
+   "share_percent": 1.47,
+   "value_yi": 76.0,
+   "change_percent": -1.55,
    "margin_change_lots": 81.0,
    "stocks": 22,
-   "share_change_pt": -0.01,
+   "share_change_pt": -0.02,
    "share_history": [
-    0.87,
     1.67,
     1.26,
     1.25,
@@ -274,19 +273,19 @@
     1.85,
     2.67,
     1.5,
-    1.49
+    1.49,
+    1.47
    ]
   },
   {
    "sector": "生技醫療",
-   "share_percent": 1.29,
-   "value_yi": 57.4,
-   "change_percent": -0.77,
+   "share_percent": 1.14,
+   "value_yi": 59.2,
+   "change_percent": 2.67,
    "margin_change_lots": -351.0,
-   "stocks": 61,
-   "share_change_pt": 0.24,
+   "stocks": 62,
+   "share_change_pt": -0.15,
    "share_history": [
-    0.88,
     1.03,
     0.69,
     0.72,
@@ -295,19 +294,19 @@
     2.23,
     1.97,
     1.05,
-    1.29
+    1.29,
+    1.14
    ]
   },
   {
    "sector": "玻璃陶瓷",
-   "share_percent": 0.7,
-   "value_yi": 31.1,
-   "change_percent": -0.2,
+   "share_percent": 0.76,
+   "value_yi": 39.4,
+   "change_percent": -0.54,
    "margin_change_lots": 2399.0,
    "stocks": 5,
-   "share_change_pt": -0.31,
+   "share_change_pt": 0.06,
    "share_history": [
-    1.26,
     0.47,
     1.41,
     0.74,
@@ -316,19 +315,19 @@
     0.81,
     0.88,
     1.01,
-    0.7
+    0.7,
+    0.76
    ]
   },
   {
    "sector": "數位雲端",
-   "share_percent": 0.66,
-   "value_yi": 29.1,
-   "change_percent": 8.15,
+   "share_percent": 0.74,
+   "value_yi": 38.1,
+   "change_percent": 8.77,
    "margin_change_lots": -10.0,
    "stocks": 13,
-   "share_change_pt": -1.5,
+   "share_change_pt": 0.08,
    "share_history": [
-    1.63,
     1.51,
     1.15,
     0.55,
@@ -337,19 +336,19 @@
     1.96,
     2.01,
     2.16,
-    0.66
+    0.66,
+    0.74
    ]
   },
   {
    "sector": "汽車工業",
-   "share_percent": 0.32,
-   "value_yi": 14.2,
-   "change_percent": -2.04,
+   "share_percent": 0.5,
+   "value_yi": 25.7,
+   "change_percent": 5.59,
    "margin_change_lots": 620.0,
-   "stocks": 43,
-   "share_change_pt": -0.13,
+   "stocks": 44,
+   "share_change_pt": 0.18,
    "share_history": [
-    0.16,
     0.17,
     0.2,
     0.25,
@@ -358,103 +357,19 @@
     0.19,
     0.25,
     0.45,
-    0.32
-   ]
-  },
-  {
-   "sector": "鋼鐵工業",
-   "share_percent": 0.3,
-   "value_yi": 13.3,
-   "change_percent": -1.9,
-   "margin_change_lots": 550.0,
-   "stocks": 31,
-   "share_change_pt": 0.07,
-   "share_history": [
-    0.23,
-    0.28,
-    0.3,
-    0.25,
-    0.19,
-    0.24,
-    0.27,
-    0.28,
-    0.23,
-    0.3
-   ]
-  },
-  {
-   "sector": "油電燃氣",
-   "share_percent": 0.28,
-   "value_yi": 12.3,
-   "change_percent": 4.33,
-   "margin_change_lots": -39.0,
-   "stocks": 8,
-   "share_change_pt": 0.0,
-   "share_history": [
-    0.28,
-    0.25,
-    0.41,
-    0.51,
-    0.47,
-    0.6,
-    0.6,
     0.32,
-    0.28,
-    0.28
-   ]
-  },
-  {
-   "sector": "造紙工業",
-   "share_percent": 0.26,
-   "value_yi": 11.5,
-   "change_percent": 0.83,
-   "margin_change_lots": -11.0,
-   "stocks": 7,
-   "share_change_pt": 0.25,
-   "share_history": [
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.01,
-    0.26
-   ]
-  },
-  {
-   "sector": "綠能環保",
-   "share_percent": 0.26,
-   "value_yi": 11.4,
-   "change_percent": -1.37,
-   "margin_change_lots": 243.0,
-   "stocks": 27,
-   "share_change_pt": -0.02,
-   "share_history": [
-    0.14,
-    0.18,
-    0.18,
-    0.11,
-    0.1,
-    0.13,
-    0.17,
-    0.22,
-    0.28,
-    0.26
+    0.5
    ]
   },
   {
    "sector": "紡織纖維",
-   "share_percent": 0.21,
-   "value_yi": 9.2,
-   "change_percent": 0.56,
+   "share_percent": 0.35,
+   "value_yi": 18.3,
+   "change_percent": 2.46,
    "margin_change_lots": 312.0,
-   "stocks": 41,
-   "share_change_pt": -0.04,
+   "stocks": 40,
+   "share_change_pt": 0.14,
    "share_history": [
-    0.28,
     0.38,
     0.24,
     0.29,
@@ -463,19 +378,82 @@
     0.28,
     0.29,
     0.25,
-    0.21
+    0.21,
+    0.35
+   ]
+  },
+  {
+   "sector": "油電燃氣",
+   "share_percent": 0.32,
+   "value_yi": 16.8,
+   "change_percent": -2.73,
+   "margin_change_lots": -39.0,
+   "stocks": 9,
+   "share_change_pt": 0.04,
+   "share_history": [
+    0.25,
+    0.41,
+    0.51,
+    0.47,
+    0.6,
+    0.6,
+    0.32,
+    0.28,
+    0.28,
+    0.32
+   ]
+  },
+  {
+   "sector": "電器電纜",
+   "share_percent": 0.3,
+   "value_yi": 15.3,
+   "change_percent": 3.71,
+   "margin_change_lots": 3191.0,
+   "stocks": 16,
+   "share_change_pt": 0.2,
+   "share_history": [
+    0.1,
+    0.07,
+    0.06,
+    0.05,
+    0.05,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.3
+   ]
+  },
+  {
+   "sector": "貿易百貨",
+   "share_percent": 0.3,
+   "value_yi": 15.5,
+   "change_percent": 1.68,
+   "margin_change_lots": 567.0,
+   "stocks": 17,
+   "share_change_pt": 0.2,
+   "share_history": [
+    0.23,
+    0.11,
+    0.09,
+    0.06,
+    0.07,
+    0.08,
+    0.1,
+    0.1,
+    0.1,
+    0.3
    ]
   },
   {
    "sector": "建材營造",
-   "share_percent": 0.19,
-   "value_yi": 8.4,
-   "change_percent": -0.01,
+   "share_percent": 0.26,
+   "value_yi": 13.2,
+   "change_percent": -0.44,
    "margin_change_lots": 401.0,
    "stocks": 55,
-   "share_change_pt": 0.02,
+   "share_change_pt": 0.07,
    "share_history": [
-    0.24,
     0.23,
     0.48,
     0.89,
@@ -484,19 +462,82 @@
     0.35,
     0.32,
     0.17,
-    0.19
+    0.19,
+    0.26
+   ]
+  },
+  {
+   "sector": "鋼鐵工業",
+   "share_percent": 0.24,
+   "value_yi": 12.5,
+   "change_percent": 0.09,
+   "margin_change_lots": 550.0,
+   "stocks": 31,
+   "share_change_pt": -0.06,
+   "share_history": [
+    0.28,
+    0.3,
+    0.25,
+    0.19,
+    0.24,
+    0.27,
+    0.28,
+    0.23,
+    0.3,
+    0.24
+   ]
+  },
+  {
+   "sector": "化學工業",
+   "share_percent": 0.17,
+   "value_yi": 8.7,
+   "change_percent": 0.29,
+   "margin_change_lots": 647.0,
+   "stocks": 28,
+   "share_change_pt": 0.03,
+   "share_history": [
+    0.18,
+    0.15,
+    0.15,
+    0.14,
+    0.17,
+    0.19,
+    0.2,
+    0.18,
+    0.14,
+    0.17
+   ]
+  },
+  {
+   "sector": "綠能環保",
+   "share_percent": 0.17,
+   "value_yi": 8.7,
+   "change_percent": -2.35,
+   "margin_change_lots": 243.0,
+   "stocks": 27,
+   "share_change_pt": -0.09,
+   "share_history": [
+    0.18,
+    0.18,
+    0.11,
+    0.1,
+    0.13,
+    0.17,
+    0.22,
+    0.28,
+    0.26,
+    0.17
    ]
   },
   {
    "sector": "食品工業",
-   "share_percent": 0.18,
-   "value_yi": 8.0,
-   "change_percent": 1.2,
+   "share_percent": 0.15,
+   "value_yi": 7.8,
+   "change_percent": 0.63,
    "margin_change_lots": -156.0,
    "stocks": 23,
-   "share_change_pt": 0.03,
+   "share_change_pt": -0.03,
    "share_history": [
-    0.2,
     0.19,
     0.21,
     0.22,
@@ -505,40 +546,19 @@
     0.19,
     0.17,
     0.15,
-    0.18
-   ]
-  },
-  {
-   "sector": "化學工業",
-   "share_percent": 0.14,
-   "value_yi": 6.2,
-   "change_percent": -0.2,
-   "margin_change_lots": 647.0,
-   "stocks": 28,
-   "share_change_pt": -0.04,
-   "share_history": [
-    0.21,
     0.18,
-    0.15,
-    0.15,
-    0.14,
-    0.17,
-    0.19,
-    0.2,
-    0.18,
-    0.14
+    0.15
    ]
   },
   {
    "sector": "運動休閒",
-   "share_percent": 0.13,
-   "value_yi": 5.9,
-   "change_percent": -2.3,
+   "share_percent": 0.1,
+   "value_yi": 5.2,
+   "change_percent": 0.01,
    "margin_change_lots": -33.0,
-   "stocks": 17,
-   "share_change_pt": -0.01,
+   "stocks": 18,
+   "share_change_pt": -0.03,
    "share_history": [
-    0.12,
     0.15,
     0.16,
     0.23,
@@ -547,61 +567,19 @@
     0.19,
     0.16,
     0.14,
-    0.13
-   ]
-  },
-  {
-   "sector": "電器電纜",
-   "share_percent": 0.1,
-   "value_yi": 4.6,
-   "change_percent": 1.24,
-   "margin_change_lots": 3191.0,
-   "stocks": 16,
-   "share_change_pt": 0.02,
-   "share_history": [
-    0.08,
-    0.1,
-    0.07,
-    0.06,
-    0.05,
-    0.05,
-    0.04,
-    0.06,
-    0.08,
-    0.1
-   ]
-  },
-  {
-   "sector": "貿易百貨",
-   "share_percent": 0.1,
-   "value_yi": 4.2,
-   "change_percent": 0.33,
-   "margin_change_lots": 567.0,
-   "stocks": 18,
-   "share_change_pt": 0.0,
-   "share_history": [
-    0.1,
-    0.23,
-    0.11,
-    0.09,
-    0.06,
-    0.07,
-    0.08,
-    0.1,
-    0.1,
+    0.13,
     0.1
    ]
   },
   {
    "sector": "水泥工業",
-   "share_percent": 0.07,
-   "value_yi": 2.9,
-   "change_percent": -0.14,
+   "share_percent": 0.08,
+   "value_yi": 4.3,
+   "change_percent": 0.21,
    "margin_change_lots": 78.0,
    "stocks": 7,
-   "share_change_pt": -0.02,
+   "share_change_pt": 0.01,
    "share_history": [
-    0.09,
     0.09,
     0.11,
     0.09,
@@ -610,19 +588,40 @@
     0.12,
     0.09,
     0.09,
-    0.07
+    0.07,
+    0.08
+   ]
+  },
+  {
+   "sector": "居家生活",
+   "share_percent": 0.06,
+   "value_yi": 3.3,
+   "change_percent": 2.97,
+   "margin_change_lots": -17.0,
+   "stocks": 11,
+   "share_change_pt": 0.01,
+   "share_history": [
+    0.02,
+    0.02,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.03,
+    0.04,
+    0.05,
+    0.06
    ]
   },
   {
    "sector": "橡膠工業",
-   "share_percent": 0.06,
-   "value_yi": 2.7,
-   "change_percent": -0.31,
+   "share_percent": 0.04,
+   "value_yi": 1.9,
+   "change_percent": -0.12,
    "margin_change_lots": -135.0,
    "stocks": 11,
-   "share_change_pt": -0.01,
+   "share_change_pt": -0.02,
    "share_history": [
-    0.03,
     0.03,
     0.13,
     0.19,
@@ -631,40 +630,19 @@
     0.28,
     0.17,
     0.07,
-    0.06
-   ]
-  },
-  {
-   "sector": "居家生活",
-   "share_percent": 0.05,
-   "value_yi": 2.4,
-   "change_percent": -0.5,
-   "margin_change_lots": -17.0,
-   "stocks": 12,
-   "share_change_pt": 0.01,
-   "share_history": [
-    0.02,
-    0.02,
-    0.02,
-    0.03,
-    0.03,
-    0.03,
-    0.03,
-    0.03,
-    0.04,
-    0.05
+    0.06,
+    0.04
    ]
   },
   {
    "sector": "觀光餐旅",
-   "share_percent": 0.02,
-   "value_yi": 1.1,
-   "change_percent": 0.62,
+   "share_percent": 0.04,
+   "value_yi": 1.9,
+   "change_percent": 0.54,
    "margin_change_lots": -7.0,
-   "stocks": 19,
-   "share_change_pt": -0.01,
+   "stocks": 18,
+   "share_change_pt": 0.02,
    "share_history": [
-    0.03,
     0.01,
     0.02,
     0.02,
@@ -673,19 +651,40 @@
     0.01,
     0.02,
     0.03,
-    0.02
+    0.02,
+    0.04
+   ]
+  },
+  {
+   "sector": "造紙工業",
+   "share_percent": 0.01,
+   "value_yi": 0.7,
+   "change_percent": -0.34,
+   "margin_change_lots": -11.0,
+   "stocks": 7,
+   "share_change_pt": -0.25,
+   "share_history": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.26,
+    0.01
    ]
   },
   {
    "sector": "存託憑證",
-   "share_percent": 0.01,
-   "value_yi": 0.3,
-   "change_percent": -2.23,
+   "share_percent": 0.0,
+   "value_yi": 0.2,
+   "change_percent": -0.01,
    "margin_change_lots": -1.0,
    "stocks": 4,
-   "share_change_pt": 0.0,
+   "share_change_pt": -0.01,
    "share_history": [
-    0.01,
     0.01,
     0.0,
     0.01,
@@ -694,46 +693,12 @@
     0.01,
     0.01,
     0.01,
-    0.01
+    0.01,
+    0.0
    ]
   }
  ],
  "history": {
-  "2026-12-16": {
-   "其他": 4.31,
-   "水泥工業": 0.09,
-   "食品工業": 0.2,
-   "塑膠工業": 2.96,
-   "建材營造": 0.24,
-   "汽車工業": 0.16,
-   "紡織纖維": 0.28,
-   "運動休閒": 0.12,
-   "電子零組件": 20.76,
-   "電機機械": 2.2,
-   "電器電纜": 0.08,
-   "生技醫療": 0.88,
-   "化學工業": 0.21,
-   "玻璃陶瓷": 1.26,
-   "造紙工業": 0.01,
-   "鋼鐵工業": 0.23,
-   "居家生活": 0.02,
-   "綠能環保": 0.14,
-   "橡膠工業": 0.03,
-   "航運業": 1.56,
-   "電腦及週邊設備": 6.37,
-   "半導體": 36.52,
-   "其他電子": 4.19,
-   "通信網路": 4.31,
-   "光電業": 3.59,
-   "電子通路": 0.87,
-   "資訊服務": 1.63,
-   "油電燃氣": 0.28,
-   "觀光餐旅": 0.03,
-   "金融保險": 4.75,
-   "貿易百貨": 0.1,
-   "數位雲端": 1.63,
-   "存託憑證": 0.01
-  },
   "2026-12-17": {
    "其他": 2.47,
    "水泥工業": 0.09,
@@ -1048,6 +1013,41 @@
    "貿易百貨": 0.1,
    "數位雲端": 0.66,
    "存託憑證": 0.01
+  },
+  "2026-12-31": {
+   "其他": 1.97,
+   "水泥工業": 0.08,
+   "食品工業": 0.15,
+   "塑膠工業": 3.42,
+   "建材營造": 0.26,
+   "汽車工業": 0.5,
+   "紡織纖維": 0.35,
+   "運動休閒": 0.1,
+   "電子零組件": 16.18,
+   "電機機械": 5.38,
+   "電器電纜": 0.3,
+   "生技醫療": 1.14,
+   "化學工業": 0.17,
+   "玻璃陶瓷": 0.76,
+   "造紙工業": 0.01,
+   "鋼鐵工業": 0.24,
+   "居家生活": 0.06,
+   "綠能環保": 0.17,
+   "橡膠工業": 0.04,
+   "航運業": 2.7,
+   "電腦及週邊設備": 6.73,
+   "半導體": 26.18,
+   "其他電子": 6.58,
+   "通信網路": 8.82,
+   "光電業": 3.74,
+   "電子通路": 1.47,
+   "資訊服務": 3.79,
+   "油電燃氣": 0.32,
+   "觀光餐旅": 0.04,
+   "金融保險": 7.31,
+   "貿易百貨": 0.3,
+   "數位雲端": 0.74,
+   "存託憑證": 0.0
   }
  }
 }
